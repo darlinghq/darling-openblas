@@ -82,8 +82,11 @@ function(_openblas_object out dir line suffix prologue epilogue flags)
 		string(APPEND text "#define ${definition}\n")
 	endforeach ()
 	if ("CBLAS" IN_LIST definitions AND NOT name MATCHES "^cblas_[sd]gemv$")
-		# OpenBLAS has a fourth transposition, conjugation alone. In Accelerate its value is a wrong argument,
-		# except to the two functions left out here.
+		# OpenBLAS has a fourth transposition, conjugation alone.
+		#
+		# QUIRK: in Accelerate that value (114) is a wrong argument, but cblas_sgemv() and cblas_dgemv() take it as
+		# no transposition. Not documented. Evidence: black-box observation on macOS 26.7.3 (tier 2).
+		# Test: testWrongArguments() in tests/src/accelerate_blas_interface.c of Darling
 		string(APPEND text "#include \"cblas.h\"\n#define CblasConjNoTrans ((enum CBLAS_TRANSPOSE)-1)\n")
 	endif ()
 	string(APPEND text "#include \"${source}\"\n${epilogue}")

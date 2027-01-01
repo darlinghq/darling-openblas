@@ -4283,7 +4283,7 @@ Until then, just keep it different than DGEMM_DEFAULT_UNROLL_N to keep copy rout
 
 
 
-#ifdef ARCH_MIPS
+#if defined(ARCH_MIPS) || (defined(ARCH_POWER) && !defined(__64BIT__))
 #define SGEMM_DEFAULT_P  128
 #define DGEMM_DEFAULT_P  128
 #define CGEMM_DEFAULT_P  96

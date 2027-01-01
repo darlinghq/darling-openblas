@@ -1,0 +1,411 @@
+# Written by darling/tools/import-upstream.py
+# flags: -msse -msse2 -msse3
+camax_k	kernel/x86/zamax.S	USE_ABS COMPLEX
+camin_k	kernel/x86/zamax.S	USE_ABS USE_MIN COMPLEX
+casum_k	kernel/x86/zasum.S	COMPLEX
+caxpby_k	kernel/arm/zaxpby.c	COMPLEX
+caxpy_k	kernel/x86/zaxpy.S	COMPLEX
+caxpyc_k	kernel/x86/zaxpy.S	CONJ COMPLEX
+ccopy_k	kernel/x86/zcopy.S	C_INTERFACE COMPLEX
+cdotc_k	kernel/arm/zdot.c	CONJ COMPLEX
+cdotu_k	kernel/arm/zdot.c	COMPLEX
+cgeadd_k	kernel/generic/zgeadd.c	COMPLEX
+cgemm_beta	kernel/generic/zgemm_beta.c	COMPLEX
+cgemm_kernel_b	kernel/x86/zgemm_kernel_2x2_sse3.S	CC COMPLEX
+cgemm_kernel_l	kernel/x86/zgemm_kernel_2x2_sse3.S	CN COMPLEX
+cgemm_kernel_n	kernel/x86/zgemm_kernel_2x2_sse3.S	NN COMPLEX
+cgemm_kernel_r	kernel/x86/zgemm_kernel_2x2_sse3.S	NC COMPLEX
+cgemm_oncopy	kernel/generic/zgemm_ncopy_2.c	COMPLEX COMPLEX
+cgemm_otcopy	kernel/generic/zgemm_tcopy_2.c	COMPLEX COMPLEX
+cgemv_c	kernel/x86/zgemv_t.S	CONJ TRANSA COMPLEX
+cgemv_d	kernel/x86/zgemv_t.S	XCONJ CONJ TRANSA COMPLEX
+cgemv_n	kernel/x86/zgemv_n.S	COMPLEX
+cgemv_o	kernel/x86/zgemv_n.S	XCONJ COMPLEX
+cgemv_r	kernel/x86/zgemv_n.S	CONJ COMPLEX
+cgemv_s	kernel/x86/zgemv_n.S	XCONJ CONJ COMPLEX
+cgemv_t	kernel/x86/zgemv_t.S	TRANSA COMPLEX
+cgemv_u	kernel/x86/zgemv_t.S	XCONJ TRANSA COMPLEX
+cger_k	kernel/generic/zger.c	COMPLEX
+cgerc_k	kernel/generic/zger.c	CONJ COMPLEX
+cgerd_k	kernel/generic/zger.c	CONJ XCONJ COMPLEX
+cgeru_k	kernel/generic/zger.c	COMPLEX
+cgerv_k	kernel/generic/zger.c	XCONJ COMPLEX
+chemm_iltcopy	kernel/generic/zhemm_ltcopy_2.c	LOWER COMPLEX
+chemm_iutcopy	kernel/generic/zhemm_utcopy_2.c	COMPLEX
+chemm_oltcopy	kernel/generic/zhemm_ltcopy_2.c	OUTER LOWER COMPLEX
+chemm_outcopy	kernel/generic/zhemm_utcopy_2.c	OUTER COMPLEX
+chemv_L	kernel/generic/zhemv_k.c	HEMV LOWER COMPLEX
+chemv_M	kernel/generic/zhemv_k.c	HEMV HEMVREV LOWER COMPLEX
+chemv_U	kernel/generic/zhemv_k.c	HEMV COMPLEX
+chemv_V	kernel/generic/zhemv_k.c	HEMV HEMVREV COMPLEX
+cimatcopy_k_cn	kernel/generic/zimatcopy_cn.c	COMPLEX
+cimatcopy_k_cnc	kernel/generic/zimatcopy_cnc.c	CONJ COMPLEX
+cimatcopy_k_ct	kernel/generic/zimatcopy_ct.c	COMPLEX
+cimatcopy_k_ctc	kernel/generic/zimatcopy_ctc.c	CONJ COMPLEX
+cimatcopy_k_rn	kernel/generic/zimatcopy_rn.c	ROWM COMPLEX
+cimatcopy_k_rnc	kernel/generic/zimatcopy_rnc.c	CONJ ROWM COMPLEX
+cimatcopy_k_rt	kernel/generic/zimatcopy_rt.c	ROWM COMPLEX
+cimatcopy_k_rtc	kernel/generic/zimatcopy_rtc.c	CONJ ROWM COMPLEX
+claswp_ncopy	kernel/generic/laswp_ncopy_2.c	COMPLEX
+cneg_tcopy	kernel/generic/neg_tcopy_2.c	COMPLEX
+cnrm2_k	kernel/x86/znrm2.S	COMPLEX
+comatcopy_k_cn	kernel/arm/zomatcopy_cn.c	COMPLEX
+comatcopy_k_cnc	kernel/arm/zomatcopy_cnc.c	CONJ COMPLEX
+comatcopy_k_ct	kernel/arm/zomatcopy_ct.c	COMPLEX
+comatcopy_k_ctc	kernel/arm/zomatcopy_ctc.c	CONJ COMPLEX
+comatcopy_k_rn	kernel/arm/zomatcopy_rn.c	ROWM COMPLEX
+comatcopy_k_rnc	kernel/arm/zomatcopy_rnc.c	CONJ ROWM COMPLEX
+comatcopy_k_rt	kernel/arm/zomatcopy_rt.c	ROWM COMPLEX
+comatcopy_k_rtc	kernel/arm/zomatcopy_rtc.c	CONJ ROWM COMPLEX
+crot_k	kernel/x86/zrot.S	COMPLEX
+cscal_k	kernel/arm/zscal.c	COMPLEX
+csrot_k	kernel/x86/zrot.S	COMPLEX
+csum_k	kernel/x86/zsum.S	COMPLEX
+cswap_k	kernel/x86/zswap.S	COMPLEX
+csymm_iltcopy	kernel/generic/zsymm_lcopy_2.c	LOWER COMPLEX
+csymm_iutcopy	kernel/generic/zsymm_ucopy_2.c	COMPLEX
+csymm_oltcopy	kernel/generic/zsymm_lcopy_2.c	LOWER OUTER COMPLEX
+csymm_outcopy	kernel/generic/zsymm_ucopy_2.c	OUTER COMPLEX
+csymv_L	kernel/generic/zsymv_k.c	LOWER COMPLEX
+csymv_U	kernel/generic/zsymv_k.c	COMPLEX
+ctrmm_ilnncopy	kernel/generic/ztrmm_lncopy_2.c	LOWER COMPLEX
+ctrmm_ilnucopy	kernel/generic/ztrmm_lncopy_2.c	LOWER UNIT COMPLEX
+ctrmm_iltncopy	kernel/generic/ztrmm_ltcopy_2.c	LOWER COMPLEX
+ctrmm_iltucopy	kernel/generic/ztrmm_ltcopy_2.c	LOWER UNIT COMPLEX
+ctrmm_iunncopy	kernel/generic/ztrmm_uncopy_2.c	COMPLEX
+ctrmm_iunucopy	kernel/generic/ztrmm_uncopy_2.c	UNIT COMPLEX
+ctrmm_iutncopy	kernel/generic/ztrmm_utcopy_2.c	COMPLEX
+ctrmm_iutucopy	kernel/generic/ztrmm_utcopy_2.c	UNIT COMPLEX
+ctrmm_kernel_LC	kernel/x86/zgemm_kernel_2x2_sse3.S	TRMMKERNEL LEFT TRANSA CONJ CN COMPLEX
+ctrmm_kernel_LN	kernel/x86/zgemm_kernel_2x2_sse3.S	TRMMKERNEL LEFT NN COMPLEX
+ctrmm_kernel_LR	kernel/x86/zgemm_kernel_2x2_sse3.S	TRMMKERNEL LEFT CONJ CN COMPLEX
+ctrmm_kernel_LT	kernel/x86/zgemm_kernel_2x2_sse3.S	TRMMKERNEL LEFT TRANSA NN COMPLEX
+ctrmm_kernel_RC	kernel/x86/zgemm_kernel_2x2_sse3.S	TRMMKERNEL TRANSA CONJ NC COMPLEX
+ctrmm_kernel_RN	kernel/x86/zgemm_kernel_2x2_sse3.S	TRMMKERNEL NN COMPLEX
+ctrmm_kernel_RR	kernel/x86/zgemm_kernel_2x2_sse3.S	TRMMKERNEL CONJ NC COMPLEX
+ctrmm_kernel_RT	kernel/x86/zgemm_kernel_2x2_sse3.S	TRMMKERNEL TRANSA NN COMPLEX
+ctrmm_olnncopy	kernel/generic/ztrmm_lncopy_2.c	OUTER LOWER COMPLEX
+ctrmm_olnucopy	kernel/generic/ztrmm_lncopy_2.c	OUTER LOWER UNIT COMPLEX
+ctrmm_oltncopy	kernel/generic/ztrmm_ltcopy_2.c	OUTER LOWER COMPLEX
+ctrmm_oltucopy	kernel/generic/ztrmm_ltcopy_2.c	OUTER LOWER UNIT COMPLEX
+ctrmm_ounncopy	kernel/generic/ztrmm_uncopy_2.c	OUTER COMPLEX
+ctrmm_ounucopy	kernel/generic/ztrmm_uncopy_2.c	OUTER UNIT COMPLEX
+ctrmm_outncopy	kernel/generic/ztrmm_utcopy_2.c	OUTER COMPLEX
+ctrmm_outucopy	kernel/generic/ztrmm_utcopy_2.c	OUTER UNIT COMPLEX
+ctrsm_ilnncopy	kernel/generic/ztrsm_lncopy_2.c	LOWER COMPLEX
+ctrsm_ilnucopy	kernel/generic/ztrsm_lncopy_2.c	LOWER UNIT COMPLEX
+ctrsm_iltncopy	kernel/generic/ztrsm_ltcopy_2.c	LOWER COMPLEX
+ctrsm_iltucopy	kernel/generic/ztrsm_ltcopy_2.c	LOWER UNIT COMPLEX
+ctrsm_iunncopy	kernel/generic/ztrsm_uncopy_2.c	COMPLEX
+ctrsm_iunucopy	kernel/generic/ztrsm_uncopy_2.c	UNIT COMPLEX
+ctrsm_iutncopy	kernel/generic/ztrsm_utcopy_2.c	COMPLEX
+ctrsm_iutucopy	kernel/generic/ztrsm_utcopy_2.c	UNIT COMPLEX
+ctrsm_kernel_LC	kernel/x86/ztrsm_kernel_LT_2x2_sse.S	LT TRSMKERNEL CONJ COMPLEX
+ctrsm_kernel_LN	kernel/x86/ztrsm_kernel_LN_2x2_sse.S	UPPER LN TRSMKERNEL COMPLEX
+ctrsm_kernel_LR	kernel/x86/ztrsm_kernel_LN_2x2_sse.S	UPPER LN TRSMKERNEL CONJ COMPLEX
+ctrsm_kernel_LT	kernel/x86/ztrsm_kernel_LT_2x2_sse.S	LT TRSMKERNEL COMPLEX
+ctrsm_kernel_RC	kernel/x86/ztrsm_kernel_RT_2x2_sse.S	RT TRSMKERNEL CONJ COMPLEX
+ctrsm_kernel_RN	kernel/x86/ztrsm_kernel_LT_2x2_sse.S	UPPER RN TRSMKERNEL COMPLEX
+ctrsm_kernel_RR	kernel/x86/ztrsm_kernel_LT_2x2_sse.S	UPPER RN TRSMKERNEL CONJ COMPLEX
+ctrsm_kernel_RT	kernel/x86/ztrsm_kernel_RT_2x2_sse.S	RT TRSMKERNEL COMPLEX
+ctrsm_olnncopy	kernel/generic/ztrsm_lncopy_2.c	OUTER LOWER COMPLEX
+ctrsm_olnucopy	kernel/generic/ztrsm_lncopy_2.c	OUTER LOWER UNIT COMPLEX
+ctrsm_oltncopy	kernel/generic/ztrsm_ltcopy_2.c	OUTER LOWER COMPLEX
+ctrsm_oltucopy	kernel/generic/ztrsm_ltcopy_2.c	OUTER LOWER UNIT COMPLEX
+ctrsm_ounncopy	kernel/generic/ztrsm_uncopy_2.c	OUTER COMPLEX
+ctrsm_ounucopy	kernel/generic/ztrsm_uncopy_2.c	OUTER UNIT COMPLEX
+ctrsm_outncopy	kernel/generic/ztrsm_utcopy_2.c	OUTER COMPLEX
+ctrsm_outucopy	kernel/generic/ztrsm_utcopy_2.c	OUTER UNIT COMPLEX
+damax_k	kernel/x86/amax.S	USE_ABS DOUBLE
+damin_k	kernel/x86/amax.S	USE_ABS USE_MIN DOUBLE
+dasum_k	kernel/x86/asum.S	DOUBLE
+daxpby_k	kernel/arm/axpby.c	DOUBLE
+daxpy_k	kernel/x86/axpy.S	DOUBLE
+dcopy_k	kernel/x86/copy.S	C_INTERFACE DOUBLE
+ddot_k	kernel/x86/dot.S	DOUBLE
+dgeadd_k	kernel/generic/geadd.c	DOUBLE
+dgemm_beta	kernel/generic/gemm_beta.c	DOUBLE
+dgemm_incopy	kernel/x86/gemm_ncopy_2.S	DOUBLE DOUBLE
+dgemm_itcopy	kernel/x86/gemm_tcopy_2.S	DOUBLE DOUBLE
+dgemm_kernel	kernel/x86/gemm_kernel_2x4_sse3.S	DOUBLE
+dgemm_oncopy	kernel/generic/gemm_ncopy_4.c	DOUBLE DOUBLE
+dgemm_otcopy	kernel/generic/gemm_tcopy_4.c	DOUBLE DOUBLE
+dgemv_n	kernel/arm/gemv_n.c	DOUBLE
+dgemv_t	kernel/arm/gemv_t.c	TRANS DOUBLE
+dger_k	kernel/generic/ger.c	DOUBLE
+dimatcopy_k_cn	kernel/generic/imatcopy_cn.c	DOUBLE
+dimatcopy_k_ct	kernel/generic/imatcopy_ct.c	DOUBLE
+dimatcopy_k_rn	kernel/generic/imatcopy_rn.c	ROWM DOUBLE
+dimatcopy_k_rt	kernel/generic/imatcopy_rt.c	ROWM DOUBLE
+dlaswp_ncopy	kernel/generic/laswp_ncopy_4.c	DOUBLE
+dmax_k	kernel/x86/amax.S	DOUBLE
+dmin_k	kernel/x86/amax.S	USE_MIN DOUBLE
+dneg_tcopy	kernel/generic/neg_tcopy_2.c	DOUBLE
+dnrm2_k	kernel/x86/nrm2.S	DOUBLE
+domatcopy_k_cn	kernel/arm/omatcopy_cn.c	DOUBLE
+domatcopy_k_ct	kernel/arm/omatcopy_ct.c	DOUBLE
+domatcopy_k_rn	kernel/arm/omatcopy_rn.c	ROWM DOUBLE
+domatcopy_k_rt	kernel/arm/omatcopy_rt.c	ROWM DOUBLE
+drot_k	kernel/x86/rot.S	DOUBLE
+drotm_k	kernel/generic/rotm.c	DOUBLE
+dscal_k	kernel/x86/scal.S	DOUBLE
+dsdot_k	kernel/generic/dot.c	DSDOT
+dsum_k	kernel/x86/sum.S	DOUBLE
+dswap_k	kernel/x86/swap.S	DOUBLE
+dsymm_iltcopy	kernel/generic/symm_lcopy_2.c	LOWER DOUBLE
+dsymm_iutcopy	kernel/generic/symm_ucopy_2.c	DOUBLE
+dsymm_oltcopy	kernel/generic/symm_lcopy_4.c	LOWER OUTER DOUBLE
+dsymm_outcopy	kernel/generic/symm_ucopy_4.c	OUTER DOUBLE
+dsymv_L	kernel/generic/symv_k.c	LOWER DOUBLE
+dsymv_U	kernel/generic/symv_k.c	DOUBLE
+dtrmm_ilnncopy	kernel/generic/trmm_lncopy_2.c	LOWER DOUBLE
+dtrmm_ilnucopy	kernel/generic/trmm_lncopy_2.c	LOWER UNIT DOUBLE
+dtrmm_iltncopy	kernel/generic/trmm_ltcopy_2.c	LOWER DOUBLE
+dtrmm_iltucopy	kernel/generic/trmm_ltcopy_2.c	LOWER UNIT DOUBLE
+dtrmm_iunncopy	kernel/generic/trmm_uncopy_2.c	DOUBLE
+dtrmm_iunucopy	kernel/generic/trmm_uncopy_2.c	UNIT DOUBLE
+dtrmm_iutncopy	kernel/generic/trmm_utcopy_2.c	DOUBLE
+dtrmm_iutucopy	kernel/generic/trmm_utcopy_2.c	UNIT DOUBLE
+dtrmm_kernel_LN	kernel/x86/gemm_kernel_2x4_sse3.S	LEFT TRMMKERNEL DOUBLE
+dtrmm_kernel_LT	kernel/x86/gemm_kernel_2x4_sse3.S	LEFT TRANSA TRMMKERNEL DOUBLE
+dtrmm_kernel_RN	kernel/x86/gemm_kernel_2x4_sse3.S	TRMMKERNEL DOUBLE
+dtrmm_kernel_RT	kernel/x86/gemm_kernel_2x4_sse3.S	TRANSA TRMMKERNEL DOUBLE
+dtrmm_olnncopy	kernel/generic/trmm_lncopy_4.c	OUTER LOWER DOUBLE
+dtrmm_olnucopy	kernel/generic/trmm_lncopy_4.c	OUTER LOWER UNIT DOUBLE
+dtrmm_oltncopy	kernel/generic/trmm_ltcopy_4.c	OUTER LOWER DOUBLE
+dtrmm_oltucopy	kernel/generic/trmm_ltcopy_4.c	OUTER LOWER UNIT DOUBLE
+dtrmm_ounncopy	kernel/generic/trmm_uncopy_4.c	OUTER DOUBLE
+dtrmm_ounucopy	kernel/generic/trmm_uncopy_4.c	OUTER UNIT DOUBLE
+dtrmm_outncopy	kernel/generic/trmm_utcopy_4.c	OUTER DOUBLE
+dtrmm_outucopy	kernel/generic/trmm_utcopy_4.c	OUTER UNIT DOUBLE
+dtrsm_ilnncopy	kernel/generic/trsm_lncopy_2.c	LOWER DOUBLE
+dtrsm_ilnucopy	kernel/generic/trsm_lncopy_2.c	LOWER UNIT DOUBLE
+dtrsm_iltncopy	kernel/generic/trsm_ltcopy_2.c	LOWER DOUBLE
+dtrsm_iltucopy	kernel/generic/trsm_ltcopy_2.c	LOWER UNIT DOUBLE
+dtrsm_iunncopy	kernel/generic/trsm_uncopy_2.c	DOUBLE
+dtrsm_iunucopy	kernel/generic/trsm_uncopy_2.c	UNIT DOUBLE
+dtrsm_iutncopy	kernel/generic/trsm_utcopy_2.c	DOUBLE
+dtrsm_iutucopy	kernel/generic/trsm_utcopy_2.c	UNIT DOUBLE
+dtrsm_kernel_LN	kernel/x86/trsm_kernel_LN_2x4_sse3.S	UPPER LN TRSMKERNEL DOUBLE
+dtrsm_kernel_LT	kernel/x86/trsm_kernel_LT_2x4_sse3.S	LT TRSMKERNEL DOUBLE
+dtrsm_kernel_RN	kernel/x86/trsm_kernel_LT_2x4_sse3.S	UPPER RN TRSMKERNEL DOUBLE
+dtrsm_kernel_RT	kernel/x86/trsm_kernel_RT_2x4_sse3.S	RT TRSMKERNEL DOUBLE
+dtrsm_olnncopy	kernel/generic/trsm_lncopy_4.c	OUTER LOWER DOUBLE
+dtrsm_olnucopy	kernel/generic/trsm_lncopy_4.c	OUTER LOWER UNIT DOUBLE
+dtrsm_oltncopy	kernel/generic/trsm_ltcopy_4.c	OUTER LOWER DOUBLE
+dtrsm_oltucopy	kernel/generic/trsm_ltcopy_4.c	OUTER LOWER UNIT DOUBLE
+dtrsm_ounncopy	kernel/generic/trsm_uncopy_4.c	OUTER DOUBLE
+dtrsm_ounucopy	kernel/generic/trsm_uncopy_4.c	OUTER UNIT DOUBLE
+dtrsm_outncopy	kernel/generic/trsm_utcopy_4.c	OUTER DOUBLE
+dtrsm_outucopy	kernel/generic/trsm_utcopy_4.c	OUTER UNIT DOUBLE
+icamax_k	kernel/x86/izamax.S	USE_ABS COMPLEX
+icamin_k	kernel/x86/izamax.S	USE_ABS USE_MIN COMPLEX
+idamax_k	kernel/x86/iamax.S	USE_ABS DOUBLE
+idamin_k	kernel/x86/iamax.S	USE_ABS USE_MIN DOUBLE
+idmax_k	kernel/x86/iamax.S	DOUBLE
+idmin_k	kernel/x86/iamax.S	USE_MIN DOUBLE
+isamax_k	kernel/x86/iamax.S	USE_ABS
+isamin_k	kernel/x86/iamax.S	USE_ABS USE_MIN
+ismax_k	kernel/x86/iamax.S	
+ismin_k	kernel/x86/iamax.S	USE_MIN
+izamax_k	kernel/x86/izamax.S	USE_ABS DOUBLE COMPLEX
+izamin_k	kernel/x86/izamax.S	USE_ABS USE_MIN DOUBLE COMPLEX
+samax_k	kernel/x86/amax.S	USE_ABS
+samin_k	kernel/x86/amax.S	USE_ABS USE_MIN
+sasum_k	kernel/x86/asum.S	
+saxpby_k	kernel/arm/axpby.c	
+saxpy_k	kernel/x86/axpy.S	
+scopy_k	kernel/x86/copy.S	C_INTERFACE
+sdot_k	kernel/x86/dot.S	
+sdsdot_k	kernel/generic/dot.c	DSDOT
+setparam	kernel/setparam-ref.c	
+sgeadd_k	kernel/generic/geadd.c	
+sgemm_beta	kernel/generic/gemm_beta.c	
+sgemm_kernel	kernel/x86/gemm_kernel_4x4_sse3.S	
+sgemm_oncopy	kernel/generic/gemm_ncopy_4.c	SINGLE
+sgemm_otcopy	kernel/generic/gemm_tcopy_4.c	SINGLE
+sgemv_n	kernel/arm/gemv_n.c	
+sgemv_t	kernel/arm/gemv_t.c	TRANS
+sger_k	kernel/generic/ger.c	
+simatcopy_k_cn	kernel/generic/imatcopy_cn.c	
+simatcopy_k_ct	kernel/generic/imatcopy_ct.c	
+simatcopy_k_rn	kernel/generic/imatcopy_rn.c	ROWM
+simatcopy_k_rt	kernel/generic/imatcopy_rt.c	ROWM
+slaswp_ncopy	kernel/generic/laswp_ncopy_4.c	
+smax_k	kernel/x86/amax.S	
+smin_k	kernel/x86/amax.S	USE_MIN
+sneg_tcopy	kernel/generic/neg_tcopy_4.c	
+snrm2_k	kernel/x86/nrm2.S	
+somatcopy_k_cn	kernel/arm/omatcopy_cn.c	
+somatcopy_k_ct	kernel/arm/omatcopy_ct.c	
+somatcopy_k_rn	kernel/arm/omatcopy_rn.c	ROWM
+somatcopy_k_rt	kernel/arm/omatcopy_rt.c	ROWM
+srot_k	kernel/x86/rot.S	
+srotm_k	kernel/generic/rotm.c	
+sscal_k	kernel/x86/scal.S	
+ssum_k	kernel/x86/sum.S	
+sswap_k	kernel/x86/swap.S	
+ssymm_iltcopy	kernel/generic/symm_lcopy_4.c	LOWER
+ssymm_iutcopy	kernel/generic/symm_ucopy_4.c	
+ssymm_oltcopy	kernel/generic/symm_lcopy_4.c	LOWER OUTER
+ssymm_outcopy	kernel/generic/symm_ucopy_4.c	OUTER
+ssymv_L	kernel/generic/symv_k.c	LOWER
+ssymv_U	kernel/generic/symv_k.c	
+strmm_ilnncopy	kernel/generic/trmm_lncopy_4.c	LOWER
+strmm_ilnucopy	kernel/generic/trmm_lncopy_4.c	LOWER UNIT
+strmm_iltncopy	kernel/generic/trmm_ltcopy_4.c	LOWER
+strmm_iltucopy	kernel/generic/trmm_ltcopy_4.c	LOWER UNIT
+strmm_iunncopy	kernel/generic/trmm_uncopy_4.c	
+strmm_iunucopy	kernel/generic/trmm_uncopy_4.c	UNIT
+strmm_iutncopy	kernel/generic/trmm_utcopy_4.c	
+strmm_iutucopy	kernel/generic/trmm_utcopy_4.c	UNIT
+strmm_kernel_LN	kernel/x86/gemm_kernel_4x4_sse3.S	LEFT TRMMKERNEL
+strmm_kernel_LT	kernel/x86/gemm_kernel_4x4_sse3.S	LEFT TRANSA TRMMKERNEL
+strmm_kernel_RN	kernel/x86/gemm_kernel_4x4_sse3.S	TRMMKERNEL
+strmm_kernel_RT	kernel/x86/gemm_kernel_4x4_sse3.S	TRANSA TRMMKERNEL
+strmm_olnncopy	kernel/generic/trmm_lncopy_4.c	OUTER LOWER
+strmm_olnucopy	kernel/generic/trmm_lncopy_4.c	OUTER LOWER UNIT
+strmm_oltncopy	kernel/generic/trmm_ltcopy_4.c	OUTER LOWER
+strmm_oltucopy	kernel/generic/trmm_ltcopy_4.c	OUTER LOWER UNIT
+strmm_ounncopy	kernel/generic/trmm_uncopy_4.c	OUTER
+strmm_ounucopy	kernel/generic/trmm_uncopy_4.c	OUTER UNIT
+strmm_outncopy	kernel/generic/trmm_utcopy_4.c	OUTER
+strmm_outucopy	kernel/generic/trmm_utcopy_4.c	OUTER UNIT
+strsm_ilnncopy	kernel/generic/trsm_lncopy_4.c	LOWER
+strsm_ilnucopy	kernel/generic/trsm_lncopy_4.c	LOWER UNIT
+strsm_iltncopy	kernel/generic/trsm_ltcopy_4.c	LOWER
+strsm_iltucopy	kernel/generic/trsm_ltcopy_4.c	LOWER UNIT
+strsm_iunncopy	kernel/generic/trsm_uncopy_4.c	
+strsm_iunucopy	kernel/generic/trsm_uncopy_4.c	UNIT
+strsm_iutncopy	kernel/generic/trsm_utcopy_4.c	
+strsm_iutucopy	kernel/generic/trsm_utcopy_4.c	UNIT
+strsm_kernel_LN	kernel/x86/trsm_kernel_LN_4x4_sse.S	UPPER LN TRSMKERNEL
+strsm_kernel_LT	kernel/x86/trsm_kernel_LT_4x4_sse.S	LT TRSMKERNEL
+strsm_kernel_RN	kernel/x86/trsm_kernel_LT_4x4_sse.S	UPPER RN TRSMKERNEL
+strsm_kernel_RT	kernel/x86/trsm_kernel_RT_4x4_sse.S	RT TRSMKERNEL
+strsm_olnncopy	kernel/generic/trsm_lncopy_4.c	OUTER LOWER
+strsm_olnucopy	kernel/generic/trsm_lncopy_4.c	OUTER LOWER UNIT
+strsm_oltncopy	kernel/generic/trsm_ltcopy_4.c	OUTER LOWER
+strsm_oltucopy	kernel/generic/trsm_ltcopy_4.c	OUTER LOWER UNIT
+strsm_ounncopy	kernel/generic/trsm_uncopy_4.c	OUTER
+strsm_ounucopy	kernel/generic/trsm_uncopy_4.c	OUTER UNIT
+strsm_outncopy	kernel/generic/trsm_utcopy_4.c	OUTER
+strsm_outucopy	kernel/generic/trsm_utcopy_4.c	OUTER UNIT
+zamax_k	kernel/x86/zamax.S	USE_ABS DOUBLE COMPLEX
+zamin_k	kernel/x86/zamax.S	USE_ABS USE_MIN DOUBLE COMPLEX
+zasum_k	kernel/x86/zasum.S	DOUBLE COMPLEX
+zaxpby_k	kernel/arm/zaxpby.c	DOUBLE COMPLEX
+zaxpy_k	kernel/x86/zaxpy.S	DOUBLE COMPLEX
+zaxpyc_k	kernel/x86/zaxpy.S	CONJ DOUBLE COMPLEX
+zcopy_k	kernel/x86/zcopy.S	C_INTERFACE DOUBLE COMPLEX
+zdotc_k	kernel/arm/zdot.c	CONJ DOUBLE COMPLEX
+zdotu_k	kernel/arm/zdot.c	DOUBLE COMPLEX
+zdrot_k	kernel/x86/zrot.S	DOUBLE COMPLEX
+zgeadd_k	kernel/generic/zgeadd.c	DOUBLE COMPLEX
+zgemm_beta	kernel/generic/zgemm_beta.c	DOUBLE COMPLEX
+zgemm_incopy	kernel/generic/zgemm_ncopy_1.c	ZCOMPLEX DOUBLE COMPLEX
+zgemm_itcopy	kernel/generic/zgemm_tcopy_1.c	ZCOMPLEX DOUBLE COMPLEX
+zgemm_kernel_b	kernel/x86/zgemm_kernel_1x2_sse3.S	CC DOUBLE COMPLEX
+zgemm_kernel_l	kernel/x86/zgemm_kernel_1x2_sse3.S	CN DOUBLE COMPLEX
+zgemm_kernel_n	kernel/x86/zgemm_kernel_1x2_sse3.S	NN DOUBLE COMPLEX
+zgemm_kernel_r	kernel/x86/zgemm_kernel_1x2_sse3.S	NC DOUBLE COMPLEX
+zgemm_oncopy	kernel/generic/zgemm_ncopy_2.c	ZCOMPLEX DOUBLE COMPLEX
+zgemm_otcopy	kernel/generic/zgemm_tcopy_2.c	ZCOMPLEX DOUBLE COMPLEX
+zgemv_c	kernel/arm/zgemv_t.c	CONJ TRANSA DOUBLE COMPLEX
+zgemv_d	kernel/arm/zgemv_t.c	XCONJ CONJ TRANSA DOUBLE COMPLEX
+zgemv_n	kernel/x86/zgemv_n.S	DOUBLE COMPLEX
+zgemv_o	kernel/x86/zgemv_n.S	XCONJ DOUBLE COMPLEX
+zgemv_r	kernel/x86/zgemv_n.S	CONJ DOUBLE COMPLEX
+zgemv_s	kernel/x86/zgemv_n.S	XCONJ CONJ DOUBLE COMPLEX
+zgemv_t	kernel/arm/zgemv_t.c	TRANSA DOUBLE COMPLEX
+zgemv_u	kernel/arm/zgemv_t.c	XCONJ TRANSA DOUBLE COMPLEX
+zger_k	kernel/generic/zger.c	DOUBLE COMPLEX
+zgerc_k	kernel/generic/zger.c	CONJ DOUBLE COMPLEX
+zgerd_k	kernel/generic/zger.c	CONJ XCONJ DOUBLE COMPLEX
+zgeru_k	kernel/generic/zger.c	DOUBLE COMPLEX
+zgerv_k	kernel/generic/zger.c	XCONJ DOUBLE COMPLEX
+zhemm_iltcopy	kernel/generic/zhemm_ltcopy_1.c	LOWER DOUBLE COMPLEX
+zhemm_iutcopy	kernel/generic/zhemm_utcopy_1.c	DOUBLE COMPLEX
+zhemm_oltcopy	kernel/generic/zhemm_ltcopy_2.c	OUTER LOWER DOUBLE COMPLEX
+zhemm_outcopy	kernel/generic/zhemm_utcopy_2.c	OUTER DOUBLE COMPLEX
+zhemv_L	kernel/generic/zhemv_k.c	HEMV LOWER DOUBLE COMPLEX
+zhemv_M	kernel/generic/zhemv_k.c	HEMV HEMVREV LOWER DOUBLE COMPLEX
+zhemv_U	kernel/generic/zhemv_k.c	HEMV DOUBLE COMPLEX
+zhemv_V	kernel/generic/zhemv_k.c	HEMV HEMVREV DOUBLE COMPLEX
+zimatcopy_k_cn	kernel/generic/zimatcopy_cn.c	DOUBLE COMPLEX
+zimatcopy_k_cnc	kernel/generic/zimatcopy_cnc.c	CONJ DOUBLE COMPLEX
+zimatcopy_k_ct	kernel/generic/zimatcopy_ct.c	DOUBLE COMPLEX
+zimatcopy_k_ctc	kernel/generic/zimatcopy_ctc.c	CONJ DOUBLE COMPLEX
+zimatcopy_k_rn	kernel/generic/zimatcopy_rn.c	ROWM DOUBLE COMPLEX
+zimatcopy_k_rnc	kernel/generic/zimatcopy_rnc.c	CONJ ROWM DOUBLE COMPLEX
+zimatcopy_k_rt	kernel/generic/zimatcopy_rt.c	ROWM DOUBLE COMPLEX
+zimatcopy_k_rtc	kernel/generic/zimatcopy_rtc.c	CONJ ROWM DOUBLE COMPLEX
+zlaswp_ncopy	kernel/generic/laswp_ncopy_2.c	DOUBLE COMPLEX
+zneg_tcopy	kernel/generic/neg_tcopy_1.c	DOUBLE COMPLEX
+znrm2_k	kernel/arm/znrm2.c	DOUBLE COMPLEX
+zomatcopy_k_cn	kernel/arm/zomatcopy_cn.c	DOUBLE COMPLEX
+zomatcopy_k_cnc	kernel/arm/zomatcopy_cnc.c	CONJ DOUBLE COMPLEX
+zomatcopy_k_ct	kernel/arm/zomatcopy_ct.c	DOUBLE COMPLEX
+zomatcopy_k_ctc	kernel/arm/zomatcopy_ctc.c	CONJ DOUBLE COMPLEX
+zomatcopy_k_rn	kernel/arm/zomatcopy_rn.c	ROWM DOUBLE COMPLEX
+zomatcopy_k_rnc	kernel/arm/zomatcopy_rnc.c	CONJ ROWM DOUBLE COMPLEX
+zomatcopy_k_rt	kernel/arm/zomatcopy_rt.c	ROWM DOUBLE COMPLEX
+zomatcopy_k_rtc	kernel/arm/zomatcopy_rtc.c	CONJ ROWM DOUBLE COMPLEX
+zrot_k	kernel/x86/zrot.S	DOUBLE COMPLEX
+zscal_k	kernel/arm/zscal.c	DOUBLE COMPLEX
+zsum_k	kernel/x86/zsum.S	DOUBLE COMPLEX
+zswap_k	kernel/x86/zswap.S	DOUBLE COMPLEX
+zsymm_iltcopy	kernel/generic/zsymm_lcopy_1.c	LOWER DOUBLE COMPLEX
+zsymm_iutcopy	kernel/generic/zsymm_ucopy_1.c	DOUBLE COMPLEX
+zsymm_oltcopy	kernel/generic/zsymm_lcopy_2.c	LOWER OUTER DOUBLE COMPLEX
+zsymm_outcopy	kernel/generic/zsymm_ucopy_2.c	OUTER DOUBLE COMPLEX
+zsymv_L	kernel/generic/zsymv_k.c	LOWER DOUBLE COMPLEX
+zsymv_U	kernel/generic/zsymv_k.c	DOUBLE COMPLEX
+ztrmm_ilnncopy	kernel/generic/ztrmm_lncopy_1.c	LOWER DOUBLE COMPLEX
+ztrmm_ilnucopy	kernel/generic/ztrmm_lncopy_1.c	LOWER UNIT DOUBLE COMPLEX
+ztrmm_iltncopy	kernel/generic/ztrmm_ltcopy_1.c	LOWER DOUBLE COMPLEX
+ztrmm_iltucopy	kernel/generic/ztrmm_ltcopy_1.c	LOWER UNIT DOUBLE COMPLEX
+ztrmm_iunncopy	kernel/generic/ztrmm_uncopy_1.c	DOUBLE COMPLEX
+ztrmm_iunucopy	kernel/generic/ztrmm_uncopy_1.c	UNIT DOUBLE COMPLEX
+ztrmm_iutncopy	kernel/generic/ztrmm_utcopy_1.c	DOUBLE COMPLEX
+ztrmm_iutucopy	kernel/generic/ztrmm_utcopy_1.c	UNIT DOUBLE COMPLEX
+ztrmm_kernel_LC	kernel/x86/zgemm_kernel_1x2_sse3.S	TRMMKERNEL LEFT TRANSA CONJ CN DOUBLE COMPLEX
+ztrmm_kernel_LN	kernel/x86/zgemm_kernel_1x2_sse3.S	TRMMKERNEL LEFT NN DOUBLE COMPLEX
+ztrmm_kernel_LR	kernel/x86/zgemm_kernel_1x2_sse3.S	TRMMKERNEL LEFT CONJ CN DOUBLE COMPLEX
+ztrmm_kernel_LT	kernel/x86/zgemm_kernel_1x2_sse3.S	TRMMKERNEL LEFT TRANSA NN DOUBLE COMPLEX
+ztrmm_kernel_RC	kernel/x86/zgemm_kernel_1x2_sse3.S	TRMMKERNEL TRANSA CONJ NC DOUBLE COMPLEX
+ztrmm_kernel_RN	kernel/x86/zgemm_kernel_1x2_sse3.S	TRMMKERNEL NN DOUBLE COMPLEX
+ztrmm_kernel_RR	kernel/x86/zgemm_kernel_1x2_sse3.S	TRMMKERNEL CONJ NC DOUBLE COMPLEX
+ztrmm_kernel_RT	kernel/x86/zgemm_kernel_1x2_sse3.S	TRMMKERNEL TRANSA NN DOUBLE COMPLEX
+ztrmm_olnncopy	kernel/generic/ztrmm_lncopy_2.c	OUTER LOWER DOUBLE COMPLEX
+ztrmm_olnucopy	kernel/generic/ztrmm_lncopy_2.c	OUTER LOWER UNIT DOUBLE COMPLEX
+ztrmm_oltncopy	kernel/generic/ztrmm_ltcopy_2.c	OUTER LOWER DOUBLE COMPLEX
+ztrmm_oltucopy	kernel/generic/ztrmm_ltcopy_2.c	OUTER LOWER UNIT DOUBLE COMPLEX
+ztrmm_ounncopy	kernel/generic/ztrmm_uncopy_2.c	OUTER DOUBLE COMPLEX
+ztrmm_ounucopy	kernel/generic/ztrmm_uncopy_2.c	OUTER UNIT DOUBLE COMPLEX
+ztrmm_outncopy	kernel/generic/ztrmm_utcopy_2.c	OUTER DOUBLE COMPLEX
+ztrmm_outucopy	kernel/generic/ztrmm_utcopy_2.c	OUTER UNIT DOUBLE COMPLEX
+ztrsm_ilnncopy	kernel/generic/ztrsm_lncopy_1.c	LOWER DOUBLE COMPLEX
+ztrsm_ilnucopy	kernel/generic/ztrsm_lncopy_1.c	LOWER UNIT DOUBLE COMPLEX
+ztrsm_iltncopy	kernel/generic/ztrsm_ltcopy_1.c	LOWER DOUBLE COMPLEX
+ztrsm_iltucopy	kernel/generic/ztrsm_ltcopy_1.c	LOWER UNIT DOUBLE COMPLEX
+ztrsm_iunncopy	kernel/generic/ztrsm_uncopy_1.c	DOUBLE COMPLEX
+ztrsm_iunucopy	kernel/generic/ztrsm_uncopy_1.c	UNIT DOUBLE COMPLEX
+ztrsm_iutncopy	kernel/generic/ztrsm_utcopy_1.c	DOUBLE COMPLEX
+ztrsm_iutucopy	kernel/generic/ztrsm_utcopy_1.c	UNIT DOUBLE COMPLEX
+ztrsm_kernel_LC	kernel/x86/ztrsm_kernel_LT_1x2_sse3.S	LT TRSMKERNEL CONJ DOUBLE COMPLEX
+ztrsm_kernel_LN	kernel/x86/ztrsm_kernel_LT_1x2_sse3.S	UPPER LN TRSMKERNEL DOUBLE COMPLEX
+ztrsm_kernel_LR	kernel/x86/ztrsm_kernel_LT_1x2_sse3.S	UPPER LN TRSMKERNEL CONJ DOUBLE COMPLEX
+ztrsm_kernel_LT	kernel/x86/ztrsm_kernel_LT_1x2_sse3.S	LT TRSMKERNEL DOUBLE COMPLEX
+ztrsm_kernel_RC	kernel/x86/ztrsm_kernel_RT_1x2_sse3.S	RT TRSMKERNEL CONJ DOUBLE COMPLEX
+ztrsm_kernel_RN	kernel/x86/ztrsm_kernel_LT_1x2_sse3.S	UPPER RN TRSMKERNEL DOUBLE COMPLEX
+ztrsm_kernel_RR	kernel/x86/ztrsm_kernel_LT_1x2_sse3.S	UPPER RN TRSMKERNEL CONJ DOUBLE COMPLEX
+ztrsm_kernel_RT	kernel/x86/ztrsm_kernel_RT_1x2_sse3.S	RT TRSMKERNEL DOUBLE COMPLEX
+ztrsm_olnncopy	kernel/generic/ztrsm_lncopy_2.c	OUTER LOWER DOUBLE COMPLEX
+ztrsm_olnucopy	kernel/generic/ztrsm_lncopy_2.c	OUTER LOWER UNIT DOUBLE COMPLEX
+ztrsm_oltncopy	kernel/generic/ztrsm_ltcopy_2.c	OUTER LOWER DOUBLE COMPLEX
+ztrsm_oltucopy	kernel/generic/ztrsm_ltcopy_2.c	OUTER LOWER UNIT DOUBLE COMPLEX
+ztrsm_ounncopy	kernel/generic/ztrsm_uncopy_2.c	OUTER DOUBLE COMPLEX
+ztrsm_ounucopy	kernel/generic/ztrsm_uncopy_2.c	OUTER UNIT DOUBLE COMPLEX
+ztrsm_outncopy	kernel/generic/ztrsm_utcopy_2.c	OUTER DOUBLE COMPLEX
+ztrsm_outucopy	kernel/generic/ztrsm_utcopy_2.c	OUTER UNIT DOUBLE COMPLEX

@@ -1,0 +1,2056 @@
+# The LAPACK routines that Accelerate has. old: the CLAPACK interface (clapack.h), new: the one of ACCELERATE_NEW_LAPACK (lapack.h).
+# Not here, as OpenBLAS has no source for them: dlasd9, slasd9 (LAPACK 3.1), smaxloc
+cbbcsd	new
+cbdsqr	old new
+cgbbrd	old new
+cgbcon	old new
+cgbequ	old new
+cgbequb	old new
+cgbrfs	old new
+cgbsv	old new
+cgbsvx	old new
+cgbtf2	old new
+cgbtrf	old new
+cgbtrs	old new
+cgebak	old new
+cgebal	old new
+cgebd2	old new
+cgebrd	old new
+cgecon	old new
+cgedmd	new
+cgedmdq	new
+cgeequ	old new
+cgeequb	old new
+cgees	old new
+cgeesx	old new
+cgeev	old new
+cgeevx	old new
+cgegs	old new
+cgegv	old new
+cgehd2	old new
+cgehrd	old new
+cgejsv	new
+cgelq	new
+cgelq2	old new
+cgelqf	old new
+cgelqt	new
+cgelqt3	new
+cgels	old new
+cgelsd	old new
+cgelss	old new
+cgelst	new
+cgelsx	old new
+cgelsy	old new
+cgemlq	new
+cgemlqt	new
+cgemqr	new
+cgemqrt	new
+cgeql2	old new
+cgeqlf	old new
+cgeqp3	old new
+cgeqp3rk	new
+cgeqpf	old new
+cgeqr	new
+cgeqr2	old new
+cgeqr2p	new
+cgeqrf	old new
+cgeqrfp	new
+cgeqrt	new
+cgeqrt2	new
+cgeqrt3	new
+cgerfs	old new
+cgerq2	old new
+cgerqf	old new
+cgesc2	old new
+cgesdd	old new
+cgesv	old new
+cgesvd	old new
+cgesvdq	new
+cgesvdx	new
+cgesvj	new
+cgesvx	old new
+cgetc2	old new
+cgetf2	old new
+cgetrf	old new
+cgetrf2	new
+cgetri	old new
+cgetrs	old new
+cgetsls	new
+cgetsqrhrt	new
+cggbak	old new
+cggbal	old new
+cgges	old new
+cgges3	new
+cggesx	old new
+cggev	old new
+cggev3	new
+cggevx	old new
+cggglm	old new
+cgghd3	new
+cgghrd	old new
+cgglse	old new
+cggqrf	old new
+cggrqf	old new
+cggsvd	old new
+cggsvd3	new
+cggsvp	old new
+cggsvp3	new
+cgsvj0	new
+cgsvj1	new
+cgtcon	old new
+cgtrfs	old new
+cgtsv	old new
+cgtsvx	old new
+cgttrf	old new
+cgttrs	old new
+cgtts2	old new
+chb2st_kernels	new
+chbev	old new
+chbev_2stage	new
+chbevd	old new
+chbevd_2stage	new
+chbevx	old new
+chbevx_2stage	new
+chbgst	old new
+chbgv	old new
+chbgvd	old new
+chbgvx	old new
+chbtrd	old new
+checon	old new
+checon_3	new
+checon_rook	new
+cheequb	old new
+cheev	old new
+cheev_2stage	new
+cheevd	old new
+cheevd_2stage	new
+cheevr	old new
+cheevr_2stage	new
+cheevx	old new
+cheevx_2stage	new
+chegs2	old new
+chegst	old new
+chegv	old new
+chegv_2stage	new
+chegvd	old new
+chegvx	old new
+cherfs	old new
+chesv	old new
+chesv_aa	new
+chesv_aa_2stage	new
+chesv_rk	new
+chesv_rook	new
+chesvx	old new
+cheswapr	new
+chetd2	old new
+chetf2	old new
+chetf2_rk	new
+chetf2_rook	new
+chetrd	old new
+chetrd_2stage	new
+chetrd_hb2st	new
+chetrd_he2hb	new
+chetrf	old new
+chetrf_aa	new
+chetrf_aa_2stage	new
+chetrf_rk	new
+chetrf_rook	new
+chetri	old new
+chetri2	new
+chetri2x	new
+chetri_3	new
+chetri_3x	new
+chetri_rook	new
+chetrs	old new
+chetrs2	new
+chetrs_3	new
+chetrs_aa	new
+chetrs_aa_2stage	new
+chetrs_rook	new
+chfrk	old new
+chgeqz	old new
+chla_transtype	old new
+chpcon	old new
+chpev	old new
+chpevd	old new
+chpevx	old new
+chpgst	old new
+chpgv	old new
+chpgvd	old new
+chpgvx	old new
+chprfs	old new
+chpsv	old new
+chpsvx	old new
+chptrd	old new
+chptrf	old new
+chptri	old new
+chptrs	old new
+chsein	old new
+chseqr	old new
+cla_gbamv	new
+cla_gbrcond_c	new
+cla_gbrcond_x	new
+cla_gbrpvgrw	new
+cla_geamv	new
+cla_gercond_c	new
+cla_gercond_x	new
+cla_gerpvgrw	new
+cla_heamv	new
+cla_hercond_c	new
+cla_hercond_x	new
+cla_herpvgrw	new
+cla_lin_berr	new
+cla_porcond_c	new
+cla_porcond_x	new
+cla_porpvgrw	new
+cla_syamv	new
+cla_syrcond_c	new
+cla_syrcond_x	new
+cla_syrpvgrw	new
+cla_wwaddw	new
+clabrd	old new
+clacgv	old new
+clacn2	old new
+clacon	old new
+clacp2	old new
+clacpy	old new
+clacrm	old new
+clacrt	old new
+cladiv	old new
+claed0	old new
+claed7	old new
+claed8	old new
+claein	old new
+claesy	old new
+claev2	old new
+clag2z	old new
+clags2	old new
+clagtm	old new
+clahef	old new
+clahef_aa	new
+clahef_rk	new
+clahef_rook	new
+clahqr	old new
+clahr2	old new
+clahrd	old new
+claic1	old new
+clals0	old new
+clalsa	old new
+clalsd	old new
+clamswlq	new
+clamtsqr	new
+clangb	old new
+clange	old new
+clangt	old new
+clanhb	old new
+clanhe	old new
+clanhf	old new
+clanhp	old new
+clanhs	old new
+clanht	old new
+clansb	old new
+clansp	old new
+clansy	old new
+clantb	old new
+clantp	old new
+clantr	old new
+clapll	old new
+clapmr	new
+clapmt	old new
+claqgb	old new
+claqge	old new
+claqhb	old new
+claqhe	old new
+claqhp	old new
+claqp2	old new
+claqp2rk	new
+claqp3rk	new
+claqps	old new
+claqr0	old new
+claqr1	old new
+claqr2	old new
+claqr3	old new
+claqr4	old new
+claqr5	old new
+claqsb	old new
+claqsp	old new
+claqsy	old new
+claqz0	new
+claqz1	new
+claqz2	new
+claqz3	new
+clar1v	old new
+clar2v	old new
+clarcm	old new
+clarf	old new
+clarfb	old new
+clarfb_gett	new
+clarfg	old new
+clarfgp	new
+clarfp	old new
+clarft	old new
+clarfx	old new
+clarfy	new
+clargv	old new
+clarnv	old new
+clarrv	old new
+clarscl2	old new
+clartg	old new
+clartv	old new
+clarz	old new
+clarzb	old new
+clarzt	old new
+clascl	old new
+clascl2	old new
+claset	old new
+clasr	old new
+classq	old new
+claswlq	new
+claswp	old new
+clasyf	old new
+clasyf_aa	new
+clasyf_rk	new
+clasyf_rook	new
+clatbs	old new
+clatdf	old new
+clatps	old new
+clatrd	old new
+clatrs	old new
+clatrs3	new
+clatrz	old new
+clatsqr	new
+clatzm	old new
+claunhr_col_getrfnp	new
+claunhr_col_getrfnp2	new
+clauu2	old new
+clauum	old new
+cpbcon	old new
+cpbequ	old new
+cpbrfs	old new
+cpbstf	old new
+cpbsv	old new
+cpbsvx	old new
+cpbtf2	old new
+cpbtrf	old new
+cpbtrs	old new
+cpftrf	old new
+cpftri	old new
+cpftrs	old new
+cpocon	old new
+cpoequ	old new
+cpoequb	old new
+cporfs	old new
+cposv	old new
+cposvx	old new
+cpotf2	old new
+cpotrf	old new
+cpotrf2	new
+cpotri	old new
+cpotrs	old new
+cppcon	old new
+cppequ	old new
+cpprfs	old new
+cppsv	old new
+cppsvx	old new
+cpptrf	old new
+cpptri	old new
+cpptrs	old new
+cpstf2	old new
+cpstrf	old new
+cptcon	old new
+cpteqr	old new
+cptrfs	old new
+cptsv	old new
+cptsvx	old new
+cpttrf	old new
+cpttrs	old new
+cptts2	old new
+crot	old new
+crscl	new
+cspcon	old new
+cspmv	old new
+cspr	old new
+csprfs	old new
+cspsv	old new
+cspsvx	old new
+csptrf	old new
+csptri	old new
+csptrs	old new
+csrscl	old new
+cstedc	old new
+cstegr	old new
+cstein	old new
+cstemr	old new
+csteqr	old new
+csycon	old new
+csycon_3	new
+csycon_rook	new
+csyconv	new
+csyconvf	new
+csyconvf_rook	new
+csyequb	old new
+csymv	old new
+csyr	old new
+csyrfs	old new
+csysv	old new
+csysv_aa	new
+csysv_aa_2stage	new
+csysv_rk	new
+csysv_rook	new
+csysvx	old new
+csyswapr	new
+csytf2	old new
+csytf2_rk	new
+csytf2_rook	new
+csytrf	old new
+csytrf_aa	new
+csytrf_aa_2stage	new
+csytrf_rk	new
+csytrf_rook	new
+csytri	old new
+csytri2	new
+csytri2x	new
+csytri_3	new
+csytri_3x	new
+csytri_rook	new
+csytrs	old new
+csytrs2	new
+csytrs_3	new
+csytrs_aa	new
+csytrs_aa_2stage	new
+csytrs_rook	new
+ctbcon	old new
+ctbrfs	old new
+ctbtrs	old new
+ctfsm	old new
+ctftri	old new
+ctfttp	old new
+ctfttr	old new
+ctgevc	old new
+ctgex2	old new
+ctgexc	old new
+ctgsen	old new
+ctgsja	old new
+ctgsna	old new
+ctgsy2	old new
+ctgsyl	old new
+ctpcon	old new
+ctplqt	new
+ctplqt2	new
+ctpmlqt	new
+ctpmqrt	new
+ctpqrt	new
+ctpqrt2	new
+ctprfb	new
+ctprfs	old new
+ctptri	old new
+ctptrs	old new
+ctpttf	old new
+ctpttr	old new
+ctrcon	old new
+ctrevc	old new
+ctrevc3	new
+ctrexc	old new
+ctrrfs	old new
+ctrsen	old new
+ctrsna	old new
+ctrsyl	old new
+ctrsyl3	new
+ctrti2	old new
+ctrtri	old new
+ctrtrs	old new
+ctrttf	old new
+ctrttp	old new
+ctzrqf	old new
+ctzrzf	old new
+cunbdb	new
+cunbdb1	new
+cunbdb2	new
+cunbdb3	new
+cunbdb4	new
+cunbdb5	new
+cunbdb6	new
+cuncsd	new
+cuncsd2by1	new
+cung2l	old new
+cung2r	old new
+cungbr	old new
+cunghr	old new
+cungl2	old new
+cunglq	old new
+cungql	old new
+cungqr	old new
+cungr2	old new
+cungrq	old new
+cungtr	old new
+cungtsqr	new
+cungtsqr_row	new
+cunhr_col	new
+cunm22	new
+cunm2l	old new
+cunm2r	old new
+cunmbr	old new
+cunmhr	old new
+cunml2	old new
+cunmlq	old new
+cunmql	old new
+cunmqr	old new
+cunmr2	old new
+cunmr3	old new
+cunmrq	old new
+cunmrz	old new
+cunmtr	old new
+cupgtr	old new
+cupmtr	old new
+dbbcsd	new
+dbdsdc	old new
+dbdsqr	old new
+dbdsvdx	new
+dcombssq	new
+ddisna	old new
+dgbbrd	old new
+dgbcon	old new
+dgbequ	old new
+dgbequb	old new
+dgbrfs	old new
+dgbsv	old new
+dgbsvx	old new
+dgbtf2	old new
+dgbtrf	old new
+dgbtrs	old new
+dgebak	old new
+dgebal	old new
+dgebd2	old new
+dgebrd	old new
+dgecon	old new
+dgedmd	new
+dgedmdq	new
+dgeequ	old new
+dgeequb	old new
+dgees	old new
+dgeesx	old new
+dgeev	old new
+dgeevx	old new
+dgegs	old new
+dgegv	old new
+dgehd2	old new
+dgehrd	old new
+dgejsv	old new
+dgelq	new
+dgelq2	old new
+dgelqf	old new
+dgelqt	new
+dgelqt3	new
+dgels	old new
+dgelsd	old new
+dgelss	old new
+dgelst	new
+dgelsx	old new
+dgelsy	old new
+dgemlq	new
+dgemlqt	new
+dgemqr	new
+dgemqrt	new
+dgeql2	old new
+dgeqlf	old new
+dgeqp3	old new
+dgeqp3rk	new
+dgeqpf	old new
+dgeqr	new
+dgeqr2	old new
+dgeqr2p	new
+dgeqrf	old new
+dgeqrfp	new
+dgeqrt	new
+dgeqrt2	new
+dgeqrt3	new
+dgerfs	old new
+dgerq2	old new
+dgerqf	old new
+dgesc2	old new
+dgesdd	old new
+dgesv	old new
+dgesvd	old new
+dgesvdq	new
+dgesvdx	new
+dgesvj	old new
+dgesvx	old new
+dgetc2	old new
+dgetf2	old new
+dgetrf	old new
+dgetrf2	new
+dgetri	old new
+dgetrs	old new
+dgetsls	new
+dgetsqrhrt	new
+dggbak	old new
+dggbal	old new
+dgges	old new
+dgges3	new
+dggesx	old new
+dggev	old new
+dggev3	new
+dggevx	old new
+dggglm	old new
+dgghd3	new
+dgghrd	old new
+dgglse	old new
+dggqrf	old new
+dggrqf	old new
+dggsvd	old new
+dggsvd3	new
+dggsvp	old new
+dggsvp3	new
+dgsvj0	old new
+dgsvj1	old new
+dgtcon	old new
+dgtrfs	old new
+dgtsv	old new
+dgtsvx	old new
+dgttrf	old new
+dgttrs	old new
+dgtts2	old new
+dhgeqz	old new
+dhsein	old new
+dhseqr	old new
+disnan	old new
+dla_gbamv	new
+dla_gbrcond	new
+dla_gbrpvgrw	new
+dla_geamv	new
+dla_gercond	new
+dla_gerpvgrw	new
+dla_lin_berr	new
+dla_porcond	new
+dla_porpvgrw	new
+dla_syamv	new
+dla_syrcond	new
+dla_syrpvgrw	new
+dla_wwaddw	new
+dlabad	old new
+dlabrd	old new
+dlacn2	old new
+dlacon	old new
+dlacpy	old new
+dladiv	old new
+dladiv1	new
+dladiv2	new
+dlae2	old new
+dlaebz	old new
+dlaed0	old new
+dlaed1	old new
+dlaed2	old new
+dlaed3	old new
+dlaed4	old new
+dlaed5	old new
+dlaed6	old new
+dlaed7	old new
+dlaed8	old new
+dlaed9	old new
+dlaeda	old new
+dlaein	old new
+dlaev2	old new
+dlaexc	old new
+dlag2	old new
+dlag2s	old new
+dlags2	old new
+dlagtf	old new
+dlagtm	old new
+dlagts	old new
+dlagv2	old new
+dlahqr	old new
+dlahr2	old new
+dlahrd	old new
+dlaic1	old new
+dlaisnan	old new
+dlaln2	old new
+dlals0	old new
+dlalsa	old new
+dlalsd	old new
+dlamc1	old new
+dlamc2	old new
+dlamc3	old new
+dlamc4	old new
+dlamc5	old new
+dlamch	old new
+dlamrg	old new
+dlamswlq	new
+dlamtsqr	new
+dlaneg	old new
+dlangb	old new
+dlange	old new
+dlangt	old new
+dlanhs	old new
+dlansb	old new
+dlansf	old new
+dlansp	old new
+dlanst	old new
+dlansy	old new
+dlantb	old new
+dlantp	old new
+dlantr	old new
+dlanv2	old new
+dlaorhr_col_getrfnp	new
+dlaorhr_col_getrfnp2	new
+dlapll	old new
+dlapmr	new
+dlapmt	old new
+dlapy2	old new
+dlapy3	old new
+dlaqgb	old new
+dlaqge	old new
+dlaqp2	old new
+dlaqp2rk	new
+dlaqp3rk	new
+dlaqps	old new
+dlaqr0	old new
+dlaqr1	old new
+dlaqr2	old new
+dlaqr3	old new
+dlaqr4	old new
+dlaqr5	old new
+dlaqsb	old new
+dlaqsp	old new
+dlaqsy	old new
+dlaqtr	old new
+dlaqz0	new
+dlaqz1	new
+dlaqz2	new
+dlaqz3	new
+dlaqz4	new
+dlar1v	old new
+dlar2v	old new
+dlarf	old new
+dlarfb	old new
+dlarfb_gett	new
+dlarfg	old new
+dlarfgp	new
+dlarfp	old new
+dlarft	old new
+dlarfx	old new
+dlarfy	new
+dlargv	old new
+dlarmm	new
+dlarnv	old new
+dlarra	old new
+dlarrb	old new
+dlarrc	old new
+dlarrd	old new
+dlarre	old new
+dlarrf	old new
+dlarrj	old new
+dlarrk	old new
+dlarrr	old new
+dlarrv	old new
+dlarscl2	old new
+dlartg	old new
+dlartgp	new
+dlartgs	new
+dlartv	old new
+dlaruv	old new
+dlarz	old new
+dlarzb	old new
+dlarzt	old new
+dlas2	old new
+dlascl	old new
+dlascl2	old new
+dlasd0	old new
+dlasd1	old new
+dlasd2	old new
+dlasd3	old new
+dlasd4	old new
+dlasd5	old new
+dlasd6	old new
+dlasd7	old new
+dlasd8	old new
+dlasda	old new
+dlasdq	old new
+dlasdt	old new
+dlaset	old new
+dlasq1	old new
+dlasq2	old new
+dlasq3	old new
+dlasq4	old new
+dlasq5	old new
+dlasq6	old new
+dlasr	old new
+dlasrt	old new
+dlassq	old new
+dlasv2	old new
+dlaswlq	new
+dlaswp	old new
+dlasy2	old new
+dlasyf	old new
+dlasyf_aa	new
+dlasyf_rk	new
+dlasyf_rook	new
+dlat2s	old new
+dlatbs	old new
+dlatdf	old new
+dlatps	old new
+dlatrd	old new
+dlatrs	old new
+dlatrs3	new
+dlatrz	old new
+dlatsqr	new
+dlatzm	old new
+dlauu2	old new
+dlauum	old new
+dopgtr	old new
+dopmtr	old new
+dorbdb	new
+dorbdb1	new
+dorbdb2	new
+dorbdb3	new
+dorbdb4	new
+dorbdb5	new
+dorbdb6	new
+dorcsd	new
+dorcsd2by1	new
+dorg2l	old new
+dorg2r	old new
+dorgbr	old new
+dorghr	old new
+dorgl2	old new
+dorglq	old new
+dorgql	old new
+dorgqr	old new
+dorgr2	old new
+dorgrq	old new
+dorgtr	old new
+dorgtsqr	new
+dorgtsqr_row	new
+dorhr_col	new
+dorm22	new
+dorm2l	old new
+dorm2r	old new
+dormbr	old new
+dormhr	old new
+dorml2	old new
+dormlq	old new
+dormql	old new
+dormqr	old new
+dormr2	old new
+dormr3	old new
+dormrq	old new
+dormrz	old new
+dormtr	old new
+dpbcon	old new
+dpbequ	old new
+dpbrfs	old new
+dpbstf	old new
+dpbsv	old new
+dpbsvx	old new
+dpbtf2	old new
+dpbtrf	old new
+dpbtrs	old new
+dpftrf	old new
+dpftri	old new
+dpftrs	old new
+dpocon	old new
+dpoequ	old new
+dpoequb	old new
+dporfs	old new
+dposv	old new
+dposvx	old new
+dpotf2	old new
+dpotrf	old new
+dpotrf2	new
+dpotri	old new
+dpotrs	old new
+dppcon	old new
+dppequ	old new
+dpprfs	old new
+dppsv	old new
+dppsvx	old new
+dpptrf	old new
+dpptri	old new
+dpptrs	old new
+dpstf2	old new
+dpstrf	old new
+dptcon	old new
+dpteqr	old new
+dptrfs	old new
+dptsv	old new
+dptsvx	old new
+dpttrf	old new
+dpttrs	old new
+dptts2	old new
+drscl	old new
+dsb2st_kernels	new
+dsbev	old new
+dsbev_2stage	new
+dsbevd	old new
+dsbevd_2stage	new
+dsbevx	old new
+dsbevx_2stage	new
+dsbgst	old new
+dsbgv	old new
+dsbgvd	old new
+dsbgvx	old new
+dsbtrd	old new
+dsfrk	old new
+dsgesv	old new
+dspcon	old new
+dspev	old new
+dspevd	old new
+dspevx	old new
+dspgst	old new
+dspgv	old new
+dspgvd	old new
+dspgvx	old new
+dsposv	old new
+dsprfs	old new
+dspsv	old new
+dspsvx	old new
+dsptrd	old new
+dsptrf	old new
+dsptri	old new
+dsptrs	old new
+dstebz	old new
+dstedc	old new
+dstegr	old new
+dstein	old new
+dstemr	old new
+dsteqr	old new
+dsterf	old new
+dstev	old new
+dstevd	old new
+dstevr	old new
+dstevx	old new
+dsycon	old new
+dsycon_3	new
+dsycon_rook	new
+dsyconv	new
+dsyconvf	new
+dsyconvf_rook	new
+dsyequb	old new
+dsyev	old new
+dsyev_2stage	new
+dsyevd	old new
+dsyevd_2stage	new
+dsyevr	old new
+dsyevr_2stage	new
+dsyevx	old new
+dsyevx_2stage	new
+dsygs2	old new
+dsygst	old new
+dsygv	old new
+dsygv_2stage	new
+dsygvd	old new
+dsygvx	old new
+dsyrfs	old new
+dsysv	old new
+dsysv_aa	new
+dsysv_aa_2stage	new
+dsysv_rk	new
+dsysv_rook	new
+dsysvx	old new
+dsyswapr	new
+dsytd2	old new
+dsytf2	old new
+dsytf2_rk	new
+dsytf2_rook	new
+dsytrd	old new
+dsytrd_2stage	new
+dsytrd_sb2st	new
+dsytrd_sy2sb	new
+dsytrf	old new
+dsytrf_aa	new
+dsytrf_aa_2stage	new
+dsytrf_rk	new
+dsytrf_rook	new
+dsytri	old new
+dsytri2	new
+dsytri2x	new
+dsytri_3	new
+dsytri_3x	new
+dsytri_rook	new
+dsytrs	old new
+dsytrs2	new
+dsytrs_3	new
+dsytrs_aa	new
+dsytrs_aa_2stage	new
+dsytrs_rook	new
+dtbcon	old new
+dtbrfs	old new
+dtbtrs	old new
+dtfsm	old new
+dtftri	old new
+dtfttp	old new
+dtfttr	old new
+dtgevc	old new
+dtgex2	old new
+dtgexc	old new
+dtgsen	old new
+dtgsja	old new
+dtgsna	old new
+dtgsy2	old new
+dtgsyl	old new
+dtpcon	old new
+dtplqt	new
+dtplqt2	new
+dtpmlqt	new
+dtpmqrt	new
+dtpqrt	new
+dtpqrt2	new
+dtprfb	new
+dtprfs	old new
+dtptri	old new
+dtptrs	old new
+dtpttf	old new
+dtpttr	old new
+dtrcon	old new
+dtrevc	old new
+dtrevc3	new
+dtrexc	old new
+dtrrfs	old new
+dtrsen	old new
+dtrsna	old new
+dtrsyl	old new
+dtrsyl3	new
+dtrti2	old new
+dtrtri	old new
+dtrtrs	old new
+dtrttf	old new
+dtrttp	old new
+dtzrqf	old new
+dtzrzf	old new
+dzsum1	old new
+icmax1	old new
+ieeeck	old new
+ilaclc	old new
+ilaclr	old new
+iladiag	old new
+iladlc	old new
+iladlr	old new
+ilaenv	old new
+ilaenv2stage	new
+ilaprec	old new
+ilaslc	old new
+ilaslr	old new
+ilatrans	old new
+ilauplo	old new
+ilaver	old new
+ilazlc	old new
+ilazlr	old new
+iparam2stage	new
+iparmq	old new
+izmax1	old new
+lsamen	old new
+sbbcsd	new
+sbdsdc	old new
+sbdsqr	old new
+sbdsvdx	new
+scombssq	new
+scsum1	old new
+sdisna	old new
+sgbbrd	old new
+sgbcon	old new
+sgbequ	old new
+sgbequb	old new
+sgbrfs	old new
+sgbsv	old new
+sgbsvx	old new
+sgbtf2	old new
+sgbtrf	old new
+sgbtrs	old new
+sgebak	old new
+sgebal	old new
+sgebd2	old new
+sgebrd	old new
+sgecon	old new
+sgedmd	new
+sgedmdq	new
+sgeequ	old new
+sgeequb	old new
+sgees	old new
+sgeesx	old new
+sgeev	old new
+sgeevx	old new
+sgegs	old new
+sgegv	old new
+sgehd2	old new
+sgehrd	old new
+sgejsv	old new
+sgelq	new
+sgelq2	old new
+sgelqf	old new
+sgelqt	new
+sgelqt3	new
+sgels	old new
+sgelsd	old new
+sgelss	old new
+sgelst	new
+sgelsx	old new
+sgelsy	old new
+sgemlq	new
+sgemlqt	new
+sgemqr	new
+sgemqrt	new
+sgeql2	old new
+sgeqlf	old new
+sgeqp3	old new
+sgeqp3rk	new
+sgeqpf	old new
+sgeqr	new
+sgeqr2	old new
+sgeqr2p	new
+sgeqrf	old new
+sgeqrfp	new
+sgeqrt	new
+sgeqrt2	new
+sgeqrt3	new
+sgerfs	old new
+sgerq2	old new
+sgerqf	old new
+sgesc2	old new
+sgesdd	old new
+sgesv	old new
+sgesvd	old new
+sgesvdq	new
+sgesvdx	new
+sgesvj	old new
+sgesvx	old new
+sgetc2	old new
+sgetf2	old new
+sgetrf	old new
+sgetrf2	new
+sgetri	old new
+sgetrs	old new
+sgetsls	new
+sgetsqrhrt	new
+sggbak	old new
+sggbal	old new
+sgges	old new
+sgges3	new
+sggesx	old new
+sggev	old new
+sggev3	new
+sggevx	old new
+sggglm	old new
+sgghd3	new
+sgghrd	old new
+sgglse	old new
+sggqrf	old new
+sggrqf	old new
+sggsvd	old new
+sggsvd3	new
+sggsvp	old new
+sggsvp3	new
+sgsvj0	old new
+sgsvj1	old new
+sgtcon	old new
+sgtrfs	old new
+sgtsv	old new
+sgtsvx	old new
+sgttrf	old new
+sgttrs	old new
+sgtts2	old new
+shgeqz	old new
+shsein	old new
+shseqr	old new
+sisnan	old new
+sla_gbamv	new
+sla_gbrcond	new
+sla_gbrpvgrw	new
+sla_geamv	new
+sla_gercond	new
+sla_gerpvgrw	new
+sla_lin_berr	new
+sla_porcond	new
+sla_porpvgrw	new
+sla_syamv	new
+sla_syrcond	new
+sla_syrpvgrw	new
+sla_wwaddw	new
+slabad	old new
+slabrd	old new
+slacn2	old new
+slacon	old new
+slacpy	old new
+sladiv	old new
+sladiv1	new
+sladiv2	new
+slae2	old new
+slaebz	old new
+slaed0	old new
+slaed1	old new
+slaed2	old new
+slaed3	old new
+slaed4	old new
+slaed5	old new
+slaed6	old new
+slaed7	old new
+slaed8	old new
+slaed9	old new
+slaeda	old new
+slaein	old new
+slaev2	old new
+slaexc	old new
+slag2	old new
+slag2d	old new
+slags2	old new
+slagtf	old new
+slagtm	old new
+slagts	old new
+slagv2	old new
+slahqr	old new
+slahr2	old new
+slahrd	old new
+slaic1	old new
+slaisnan	old new
+slaln2	old new
+slals0	old new
+slalsa	old new
+slalsd	old new
+slamc1	old new
+slamc2	old new
+slamc3	old new
+slamc4	old new
+slamc5	old new
+slamch	old new
+slamrg	old new
+slamswlq	new
+slamtsqr	new
+slaneg	old new
+slangb	old new
+slange	old new
+slangt	old new
+slanhs	old new
+slansb	old new
+slansf	old new
+slansp	old new
+slanst	old new
+slansy	old new
+slantb	old new
+slantp	old new
+slantr	old new
+slanv2	old new
+slaorhr_col_getrfnp	new
+slaorhr_col_getrfnp2	new
+slapll	old new
+slapmr	new
+slapmt	old new
+slapy2	old new
+slapy3	old new
+slaqgb	old new
+slaqge	old new
+slaqp2	old new
+slaqp2rk	new
+slaqp3rk	new
+slaqps	old new
+slaqr0	old new
+slaqr1	old new
+slaqr2	old new
+slaqr3	old new
+slaqr4	old new
+slaqr5	old new
+slaqsb	old new
+slaqsp	old new
+slaqsy	old new
+slaqtr	old new
+slaqz0	new
+slaqz1	new
+slaqz2	new
+slaqz3	new
+slaqz4	new
+slar1v	old new
+slar2v	old new
+slarf	old new
+slarfb	old new
+slarfb_gett	new
+slarfg	old new
+slarfgp	new
+slarfp	old new
+slarft	old new
+slarfx	old new
+slarfy	new
+slargv	old new
+slarmm	new
+slarnv	old new
+slarra	old new
+slarrb	old new
+slarrc	old new
+slarrd	old new
+slarre	old new
+slarrf	old new
+slarrj	old new
+slarrk	old new
+slarrr	old new
+slarrv	old new
+slarscl2	old new
+slartg	old new
+slartgp	new
+slartgs	new
+slartv	old new
+slaruv	old new
+slarz	old new
+slarzb	old new
+slarzt	old new
+slas2	old new
+slascl	old new
+slascl2	old new
+slasd0	old new
+slasd1	old new
+slasd2	old new
+slasd3	old new
+slasd4	old new
+slasd5	old new
+slasd6	old new
+slasd7	old new
+slasd8	old new
+slasda	old new
+slasdq	old new
+slasdt	old new
+slaset	old new
+slasq1	old new
+slasq2	old new
+slasq3	old new
+slasq4	old new
+slasq5	old new
+slasq6	old new
+slasr	old new
+slasrt	old new
+slassq	old new
+slasv2	old new
+slaswlq	new
+slaswp	old new
+slasy2	old new
+slasyf	old new
+slasyf_aa	new
+slasyf_rk	new
+slasyf_rook	new
+slatbs	old new
+slatdf	old new
+slatps	old new
+slatrd	old new
+slatrs	old new
+slatrs3	new
+slatrz	old new
+slatsqr	new
+slatzm	old new
+slauu2	old new
+slauum	old new
+sopgtr	old new
+sopmtr	old new
+sorbdb	new
+sorbdb1	new
+sorbdb2	new
+sorbdb3	new
+sorbdb4	new
+sorbdb5	new
+sorbdb6	new
+sorcsd	new
+sorcsd2by1	new
+sorg2l	old new
+sorg2r	old new
+sorgbr	old new
+sorghr	old new
+sorgl2	old new
+sorglq	old new
+sorgql	old new
+sorgqr	old new
+sorgr2	old new
+sorgrq	old new
+sorgtr	old new
+sorgtsqr	new
+sorgtsqr_row	new
+sorhr_col	new
+sorm22	new
+sorm2l	old new
+sorm2r	old new
+sormbr	old new
+sormhr	old new
+sorml2	old new
+sormlq	old new
+sormql	old new
+sormqr	old new
+sormr2	old new
+sormr3	old new
+sormrq	old new
+sormrz	old new
+sormtr	old new
+spbcon	old new
+spbequ	old new
+spbrfs	old new
+spbstf	old new
+spbsv	old new
+spbsvx	old new
+spbtf2	old new
+spbtrf	old new
+spbtrs	old new
+spftrf	old new
+spftri	old new
+spftrs	old new
+spocon	old new
+spoequ	old new
+spoequb	old new
+sporfs	old new
+sposv	old new
+sposvx	old new
+spotf2	old new
+spotrf	old new
+spotrf2	new
+spotri	old new
+spotrs	old new
+sppcon	old new
+sppequ	old new
+spprfs	old new
+sppsv	old new
+sppsvx	old new
+spptrf	old new
+spptri	old new
+spptrs	old new
+spstf2	old new
+spstrf	old new
+sptcon	old new
+spteqr	old new
+sptrfs	old new
+sptsv	old new
+sptsvx	old new
+spttrf	old new
+spttrs	old new
+sptts2	old new
+srscl	old new
+ssb2st_kernels	new
+ssbev	old new
+ssbev_2stage	new
+ssbevd	old new
+ssbevd_2stage	new
+ssbevx	old new
+ssbevx_2stage	new
+ssbgst	old new
+ssbgv	old new
+ssbgvd	old new
+ssbgvx	old new
+ssbtrd	old new
+ssfrk	old new
+sspcon	old new
+sspev	old new
+sspevd	old new
+sspevx	old new
+sspgst	old new
+sspgv	old new
+sspgvd	old new
+sspgvx	old new
+ssprfs	old new
+sspsv	old new
+sspsvx	old new
+ssptrd	old new
+ssptrf	old new
+ssptri	old new
+ssptrs	old new
+sstebz	old new
+sstedc	old new
+sstegr	old new
+sstein	old new
+sstemr	old new
+ssteqr	old new
+ssterf	old new
+sstev	old new
+sstevd	old new
+sstevr	old new
+sstevx	old new
+ssycon	old new
+ssycon_3	new
+ssycon_rook	new
+ssyconv	new
+ssyconvf	new
+ssyconvf_rook	new
+ssyequb	old new
+ssyev	old new
+ssyev_2stage	new
+ssyevd	old new
+ssyevd_2stage	new
+ssyevr	old new
+ssyevr_2stage	new
+ssyevx	old new
+ssyevx_2stage	new
+ssygs2	old new
+ssygst	old new
+ssygv	old new
+ssygv_2stage	new
+ssygvd	old new
+ssygvx	old new
+ssyrfs	old new
+ssysv	old new
+ssysv_aa	new
+ssysv_aa_2stage	new
+ssysv_rk	new
+ssysv_rook	new
+ssysvx	old new
+ssyswapr	new
+ssytd2	old new
+ssytf2	old new
+ssytf2_rk	new
+ssytf2_rook	new
+ssytrd	old new
+ssytrd_2stage	new
+ssytrd_sb2st	new
+ssytrd_sy2sb	new
+ssytrf	old new
+ssytrf_aa	new
+ssytrf_aa_2stage	new
+ssytrf_rk	new
+ssytrf_rook	new
+ssytri	old new
+ssytri2	new
+ssytri2x	new
+ssytri_3	new
+ssytri_3x	new
+ssytri_rook	new
+ssytrs	old new
+ssytrs2	new
+ssytrs_3	new
+ssytrs_aa	new
+ssytrs_aa_2stage	new
+ssytrs_rook	new
+stbcon	old new
+stbrfs	old new
+stbtrs	old new
+stfsm	old new
+stftri	old new
+stfttp	old new
+stfttr	old new
+stgevc	old new
+stgex2	old new
+stgexc	old new
+stgsen	old new
+stgsja	old new
+stgsna	old new
+stgsy2	old new
+stgsyl	old new
+stpcon	old new
+stplqt	new
+stplqt2	new
+stpmlqt	new
+stpmqrt	new
+stpqrt	new
+stpqrt2	new
+stprfb	new
+stprfs	old new
+stptri	old new
+stptrs	old new
+stpttf	old new
+stpttr	old new
+strcon	old new
+strevc	old new
+strevc3	new
+strexc	old new
+strrfs	old new
+strsen	old new
+strsna	old new
+strsyl	old new
+strsyl3	new
+strti2	old new
+strtri	old new
+strtrs	old new
+strttf	old new
+strttp	old new
+stzrqf	old new
+stzrzf	old new
+zbbcsd	new
+zbdsqr	old new
+zcgesv	old new
+zcposv	old new
+zdrscl	old new
+zgbbrd	old new
+zgbcon	old new
+zgbequ	old new
+zgbequb	old new
+zgbrfs	old new
+zgbsv	old new
+zgbsvx	old new
+zgbtf2	old new
+zgbtrf	old new
+zgbtrs	old new
+zgebak	old new
+zgebal	old new
+zgebd2	old new
+zgebrd	old new
+zgecon	old new
+zgedmd	new
+zgedmdq	new
+zgeequ	old new
+zgeequb	old new
+zgees	old new
+zgeesx	old new
+zgeev	old new
+zgeevx	old new
+zgegs	old new
+zgegv	old new
+zgehd2	old new
+zgehrd	old new
+zgejsv	new
+zgelq	new
+zgelq2	old new
+zgelqf	old new
+zgelqt	new
+zgelqt3	new
+zgels	old new
+zgelsd	old new
+zgelss	old new
+zgelst	new
+zgelsx	old new
+zgelsy	old new
+zgemlq	new
+zgemlqt	new
+zgemqr	new
+zgemqrt	new
+zgeql2	old new
+zgeqlf	old new
+zgeqp3	old new
+zgeqp3rk	new
+zgeqpf	old new
+zgeqr	new
+zgeqr2	old new
+zgeqr2p	new
+zgeqrf	old new
+zgeqrfp	new
+zgeqrt	new
+zgeqrt2	new
+zgeqrt3	new
+zgerfs	old new
+zgerq2	old new
+zgerqf	old new
+zgesc2	old new
+zgesdd	old new
+zgesv	old new
+zgesvd	old new
+zgesvdq	new
+zgesvdx	new
+zgesvj	new
+zgesvx	old new
+zgetc2	old new
+zgetf2	old new
+zgetrf	old new
+zgetrf2	new
+zgetri	old new
+zgetrs	old new
+zgetsls	new
+zgetsqrhrt	new
+zggbak	old new
+zggbal	old new
+zgges	old new
+zgges3	new
+zggesx	old new
+zggev	old new
+zggev3	new
+zggevx	old new
+zggglm	old new
+zgghd3	new
+zgghrd	old new
+zgglse	old new
+zggqrf	old new
+zggrqf	old new
+zggsvd	old new
+zggsvd3	new
+zggsvp	old new
+zggsvp3	new
+zgsvj0	new
+zgsvj1	new
+zgtcon	old new
+zgtrfs	old new
+zgtsv	old new
+zgtsvx	old new
+zgttrf	old new
+zgttrs	old new
+zgtts2	old new
+zhb2st_kernels	new
+zhbev	old new
+zhbev_2stage	new
+zhbevd	old new
+zhbevd_2stage	new
+zhbevx	old new
+zhbevx_2stage	new
+zhbgst	old new
+zhbgv	old new
+zhbgvd	old new
+zhbgvx	old new
+zhbtrd	old new
+zhecon	old new
+zhecon_3	new
+zhecon_rook	new
+zheequb	old new
+zheev	old new
+zheev_2stage	new
+zheevd	old new
+zheevd_2stage	new
+zheevr	old new
+zheevr_2stage	new
+zheevx	old new
+zheevx_2stage	new
+zhegs2	old new
+zhegst	old new
+zhegv	old new
+zhegv_2stage	new
+zhegvd	old new
+zhegvx	old new
+zherfs	old new
+zhesv	old new
+zhesv_aa	new
+zhesv_aa_2stage	new
+zhesv_rk	new
+zhesv_rook	new
+zhesvx	old new
+zheswapr	new
+zhetd2	old new
+zhetf2	old new
+zhetf2_rk	new
+zhetf2_rook	new
+zhetrd	old new
+zhetrd_2stage	new
+zhetrd_hb2st	new
+zhetrd_he2hb	new
+zhetrf	old new
+zhetrf_aa	new
+zhetrf_aa_2stage	new
+zhetrf_rk	new
+zhetrf_rook	new
+zhetri	old new
+zhetri2	new
+zhetri2x	new
+zhetri_3	new
+zhetri_3x	new
+zhetri_rook	new
+zhetrs	old new
+zhetrs2	new
+zhetrs_3	new
+zhetrs_aa	new
+zhetrs_aa_2stage	new
+zhetrs_rook	new
+zhfrk	old new
+zhgeqz	old new
+zhpcon	old new
+zhpev	old new
+zhpevd	old new
+zhpevx	old new
+zhpgst	old new
+zhpgv	old new
+zhpgvd	old new
+zhpgvx	old new
+zhprfs	old new
+zhpsv	old new
+zhpsvx	old new
+zhptrd	old new
+zhptrf	old new
+zhptri	old new
+zhptrs	old new
+zhsein	old new
+zhseqr	old new
+zla_gbamv	new
+zla_gbrcond_c	new
+zla_gbrcond_x	new
+zla_gbrpvgrw	new
+zla_geamv	new
+zla_gercond_c	new
+zla_gercond_x	new
+zla_gerpvgrw	new
+zla_heamv	new
+zla_hercond_c	new
+zla_hercond_x	new
+zla_herpvgrw	new
+zla_lin_berr	new
+zla_porcond_c	new
+zla_porcond_x	new
+zla_porpvgrw	new
+zla_syamv	new
+zla_syrcond_c	new
+zla_syrcond_x	new
+zla_syrpvgrw	new
+zla_wwaddw	new
+zlabrd	old new
+zlacgv	old new
+zlacn2	old new
+zlacon	old new
+zlacp2	old new
+zlacpy	old new
+zlacrm	old new
+zlacrt	old new
+zladiv	old new
+zlaed0	old new
+zlaed7	old new
+zlaed8	old new
+zlaein	old new
+zlaesy	old new
+zlaev2	old new
+zlag2c	old new
+zlags2	old new
+zlagtm	old new
+zlahef	old new
+zlahef_aa	new
+zlahef_rk	new
+zlahef_rook	new
+zlahqr	old new
+zlahr2	old new
+zlahrd	old new
+zlaic1	old new
+zlals0	old new
+zlalsa	old new
+zlalsd	old new
+zlamswlq	new
+zlamtsqr	new
+zlangb	old new
+zlange	old new
+zlangt	old new
+zlanhb	old new
+zlanhe	old new
+zlanhf	old new
+zlanhp	old new
+zlanhs	old new
+zlanht	old new
+zlansb	old new
+zlansp	old new
+zlansy	old new
+zlantb	old new
+zlantp	old new
+zlantr	old new
+zlapll	old new
+zlapmr	new
+zlapmt	old new
+zlaqgb	old new
+zlaqge	old new
+zlaqhb	old new
+zlaqhe	old new
+zlaqhp	old new
+zlaqp2	old new
+zlaqp2rk	new
+zlaqp3rk	new
+zlaqps	old new
+zlaqr0	old new
+zlaqr1	old new
+zlaqr2	old new
+zlaqr3	old new
+zlaqr4	old new
+zlaqr5	old new
+zlaqsb	old new
+zlaqsp	old new
+zlaqsy	old new
+zlaqz0	new
+zlaqz1	new
+zlaqz2	new
+zlaqz3	new
+zlar1v	old new
+zlar2v	old new
+zlarcm	old new
+zlarf	old new
+zlarfb	old new
+zlarfb_gett	new
+zlarfg	old new
+zlarfgp	new
+zlarfp	old new
+zlarft	old new
+zlarfx	old new
+zlarfy	new
+zlargv	old new
+zlarnv	old new
+zlarrv	old new
+zlarscl2	old new
+zlartg	old new
+zlartv	old new
+zlarz	old new
+zlarzb	old new
+zlarzt	old new
+zlascl	old new
+zlascl2	old new
+zlaset	old new
+zlasr	old new
+zlassq	old new
+zlaswlq	new
+zlaswp	old new
+zlasyf	old new
+zlasyf_aa	new
+zlasyf_rk	new
+zlasyf_rook	new
+zlat2c	old new
+zlatbs	old new
+zlatdf	old new
+zlatps	old new
+zlatrd	old new
+zlatrs	old new
+zlatrs3	new
+zlatrz	old new
+zlatsqr	new
+zlatzm	old new
+zlaunhr_col_getrfnp	new
+zlaunhr_col_getrfnp2	new
+zlauu2	old new
+zlauum	old new
+zpbcon	old new
+zpbequ	old new
+zpbrfs	old new
+zpbstf	old new
+zpbsv	old new
+zpbsvx	old new
+zpbtf2	old new
+zpbtrf	old new
+zpbtrs	old new
+zpftrf	old new
+zpftri	old new
+zpftrs	old new
+zpocon	old new
+zpoequ	old new
+zpoequb	old new
+zporfs	old new
+zposv	old new
+zposvx	old new
+zpotf2	old new
+zpotrf	old new
+zpotrf2	new
+zpotri	old new
+zpotrs	old new
+zppcon	old new
+zppequ	old new
+zpprfs	old new
+zppsv	old new
+zppsvx	old new
+zpptrf	old new
+zpptri	old new
+zpptrs	old new
+zpstf2	old new
+zpstrf	old new
+zptcon	old new
+zpteqr	old new
+zptrfs	old new
+zptsv	old new
+zptsvx	old new
+zpttrf	old new
+zpttrs	old new
+zptts2	old new
+zrot	old new
+zrscl	new
+zspcon	old new
+zspmv	old new
+zspr	old new
+zsprfs	old new
+zspsv	old new
+zspsvx	old new
+zsptrf	old new
+zsptri	old new
+zsptrs	old new
+zstedc	old new
+zstegr	old new
+zstein	old new
+zstemr	old new
+zsteqr	old new
+zsycon	old new
+zsycon_3	new
+zsycon_rook	new
+zsyconv	new
+zsyconvf	new
+zsyconvf_rook	new
+zsyequb	old new
+zsymv	old new
+zsyr	old new
+zsyrfs	old new
+zsysv	old new
+zsysv_aa	new
+zsysv_aa_2stage	new
+zsysv_rk	new
+zsysv_rook	new
+zsysvx	old new
+zsyswapr	new
+zsytf2	old new
+zsytf2_rk	new
+zsytf2_rook	new
+zsytrf	old new
+zsytrf_aa	new
+zsytrf_aa_2stage	new
+zsytrf_rk	new
+zsytrf_rook	new
+zsytri	old new
+zsytri2	new
+zsytri2x	new
+zsytri_3	new
+zsytri_3x	new
+zsytri_rook	new
+zsytrs	old new
+zsytrs2	new
+zsytrs_3	new
+zsytrs_aa	new
+zsytrs_aa_2stage	new
+zsytrs_rook	new
+ztbcon	old new
+ztbrfs	old new
+ztbtrs	old new
+ztfsm	old new
+ztftri	old new
+ztfttp	old new
+ztfttr	old new
+ztgevc	old new
+ztgex2	old new
+ztgexc	old new
+ztgsen	old new
+ztgsja	old new
+ztgsna	old new
+ztgsy2	old new
+ztgsyl	old new
+ztpcon	old new
+ztplqt	new
+ztplqt2	new
+ztpmlqt	new
+ztpmqrt	new
+ztpqrt	new
+ztpqrt2	new
+ztprfb	new
+ztprfs	old new
+ztptri	old new
+ztptrs	old new
+ztpttf	old new
+ztpttr	old new
+ztrcon	old new
+ztrevc	old new
+ztrevc3	new
+ztrexc	old new
+ztrrfs	old new
+ztrsen	old new
+ztrsna	old new
+ztrsyl	old new
+ztrsyl3	new
+ztrti2	old new
+ztrtri	old new
+ztrtrs	old new
+ztrttf	old new
+ztrttp	old new
+ztzrqf	old new
+ztzrzf	old new
+zunbdb	new
+zunbdb1	new
+zunbdb2	new
+zunbdb3	new
+zunbdb4	new
+zunbdb5	new
+zunbdb6	new
+zuncsd	new
+zuncsd2by1	new
+zung2l	old new
+zung2r	old new
+zungbr	old new
+zunghr	old new
+zungl2	old new
+zunglq	old new
+zungql	old new
+zungqr	old new
+zungr2	old new
+zungrq	old new
+zungtr	old new
+zungtsqr	new
+zungtsqr_row	new
+zunhr_col	new
+zunm22	new
+zunm2l	old new
+zunm2r	old new
+zunmbr	old new
+zunmhr	old new
+zunml2	old new
+zunmlq	old new
+zunmql	old new
+zunmqr	old new
+zunmr2	old new
+zunmr3	old new
+zunmrq	old new
+zunmrz	old new
+zunmtr	old new
+zupgtr	old new
+zupmtr	old new

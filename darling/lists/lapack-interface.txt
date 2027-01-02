@@ -1,0 +1,2041 @@
+# Written by darling/tools/import-upstream.py
+cbbcsd	subroutine	29	new
+cbdsqr	subroutine	15	old new
+cgbbrd	subroutine	19	old new
+cgbcon	subroutine	12	old new
+cgbequ	subroutine	12	old new
+cgbequb	subroutine	12	old new
+cgbrfs	subroutine	19	old new
+cgbsv	subroutine	10	old new
+cgbsvx	subroutine	24	old new
+cgbtf2	subroutine	8	old new
+cgbtrf	subroutine	8	old new
+cgbtrs	subroutine	11	old new
+cgebak	subroutine	10	old new
+cgebal	subroutine	8	old new
+cgebd2	subroutine	10	old new
+cgebrd	subroutine	11	old new
+cgecon	subroutine	9	old new
+cgedmd	subroutine	31	new
+cgedmdq	subroutine	35	new
+cgeequ	subroutine	10	old new
+cgeequb	subroutine	10	old new
+cgees	subroutine	15	old new
+cgeesx	subroutine	18	old new
+cgeev	subroutine	14	old new
+cgeevx	subroutine	22	old new
+cgegs	subroutine	17	old new
+cgegv	subroutine	17	old new
+cgehd2	subroutine	8	old new
+cgehrd	subroutine	9	old new
+cgejsv	subroutine	21	new
+cgelq	subroutine	9	new
+cgelq2	subroutine	7	old new
+cgelqf	subroutine	8	old new
+cgelqt	subroutine	9	new
+cgelqt3	subroutine	7	new
+cgels	subroutine	11	old new
+cgelsd	subroutine	15	old new
+cgelss	subroutine	14	old new
+cgelst	subroutine	11	new
+cgelsx	subroutine	13	old new
+cgelsy	subroutine	14	old new
+cgemlq	subroutine	14	new
+cgemlqt	subroutine	14	new
+cgemqr	subroutine	14	new
+cgemqrt	subroutine	14	new
+cgeql2	subroutine	7	old new
+cgeqlf	subroutine	8	old new
+cgeqp3	subroutine	10	old new
+cgeqp3rk	subroutine	18	new
+cgeqpf	subroutine	9	old new
+cgeqr	subroutine	9	new
+cgeqr2	subroutine	7	old new
+cgeqr2p	subroutine	7	new
+cgeqrf	subroutine	8	old new
+cgeqrfp	subroutine	8	new
+cgeqrt	subroutine	9	new
+cgeqrt2	subroutine	7	new
+cgeqrt3	subroutine	7	new
+cgerfs	subroutine	17	old new
+cgerq2	subroutine	7	old new
+cgerqf	subroutine	8	old new
+cgesc2	subroutine	7	old new
+cgesdd	subroutine	15	old new
+cgesv	subroutine	8	old new
+cgesvd	subroutine	15	old new
+cgesvdq	subroutine	22	new
+cgesvdx	subroutine	22	new
+cgesvj	subroutine	16	new
+cgesvx	subroutine	22	old new
+cgetc2	subroutine	6	old new
+cgetf2	subroutine	6	old new
+cgetrf	subroutine	6	old new
+cgetrf2	subroutine	6	new
+cgetri	subroutine	7	old new
+cgetrs	subroutine	9	old new
+cgetsls	subroutine	11	new
+cgetsqrhrt	subroutine	12	new
+cggbak	subroutine	11	old new
+cggbal	subroutine	12	old new
+cgges	subroutine	21	old new
+cgges3	subroutine	21	new
+cggesx	subroutine	26	old new
+cggev	subroutine	17	old new
+cggev3	subroutine	17	new
+cggevx	subroutine	29	old new
+cggglm	subroutine	13	old new
+cgghd3	subroutine	16	new
+cgghrd	subroutine	14	old new
+cgglse	subroutine	13	old new
+cggqrf	subroutine	12	old new
+cggrqf	subroutine	12	old new
+cggsvd	subroutine	24	old new
+cggsvd3	subroutine	25	new
+cggsvp	subroutine	25	old new
+cggsvp3	subroutine	26	new
+cgsvj0	subroutine	17	new
+cgsvj1	subroutine	18	new
+cgtcon	subroutine	11	old new
+cgtrfs	subroutine	20	old new
+cgtsv	subroutine	8	old new
+cgtsvx	subroutine	22	old new
+cgttrf	subroutine	7	old new
+cgttrs	subroutine	11	old new
+cgtts2	subroutine	10	old new
+chb2st_kernels	subroutine	15	new
+chbev	subroutine	12	old new
+chbev_2stage	subroutine	13	new
+chbevd	subroutine	16	old new
+chbevd_2stage	subroutine	16	new
+chbevx	subroutine	23	old new
+chbevx_2stage	subroutine	24	new
+chbgst	subroutine	14	old new
+chbgv	subroutine	15	old new
+chbgvd	subroutine	19	old new
+chbgvx	subroutine	26	old new
+chbtrd	subroutine	12	old new
+checon	subroutine	9	old new
+checon_3	subroutine	10	new
+checon_rook	subroutine	9	new
+cheequb	subroutine	9	old new
+cheev	subroutine	10	old new
+cheev_2stage	subroutine	10	new
+cheevd	subroutine	13	old new
+cheevd_2stage	subroutine	13	new
+cheevr	subroutine	23	old new
+cheevr_2stage	subroutine	23	new
+cheevx	subroutine	21	old new
+cheevx_2stage	subroutine	21	new
+chegs2	subroutine	8	old new
+chegst	subroutine	8	old new
+chegv	subroutine	13	old new
+chegv_2stage	subroutine	13	new
+chegvd	subroutine	16	old new
+chegvx	subroutine	24	old new
+cherfs	subroutine	17	old new
+chesv	subroutine	11	old new
+chesv_aa	subroutine	11	new
+chesv_aa_2stage	subroutine	14	new
+chesv_rk	subroutine	12	new
+chesv_rook	subroutine	11	new
+chesvx	subroutine	20	old new
+cheswapr	subroutine	6	new
+chetd2	subroutine	8	old new
+chetf2	subroutine	6	old new
+chetf2_rk	subroutine	7	new
+chetf2_rook	subroutine	6	new
+chetrd	subroutine	10	old new
+chetrd_2stage	subroutine	13	new
+chetrd_hb2st	subroutine	14	new
+chetrd_he2hb	subroutine	11	new
+chetrf	subroutine	8	old new
+chetrf_aa	subroutine	8	new
+chetrf_aa_2stage	subroutine	11	new
+chetrf_rk	subroutine	9	new
+chetrf_rook	subroutine	8	new
+chetri	subroutine	7	old new
+chetri2	subroutine	8	new
+chetri2x	subroutine	8	new
+chetri_3	subroutine	9	new
+chetri_3x	subroutine	9	new
+chetri_rook	subroutine	7	new
+chetrs	subroutine	9	old new
+chetrs2	subroutine	10	new
+chetrs_3	subroutine	10	new
+chetrs_aa	subroutine	11	new
+chetrs_aa_2stage	subroutine	12	new
+chetrs_rook	subroutine	9	new
+chfrk	subroutine	10	old new
+chgeqz	subroutine	20	old new
+chla_transtype	subroutine	3	old new
+chpcon	subroutine	8	old new
+chpev	subroutine	10	old new
+chpevd	subroutine	14	old new
+chpevx	subroutine	19	old new
+chpgst	subroutine	6	old new
+chpgv	subroutine	12	old new
+chpgvd	subroutine	16	old new
+chpgvx	subroutine	21	old new
+chprfs	subroutine	15	old new
+chpsv	subroutine	8	old new
+chpsvx	subroutine	17	old new
+chptrd	subroutine	7	old new
+chptrf	subroutine	5	old new
+chptri	subroutine	6	old new
+chptrs	subroutine	8	old new
+chsein	subroutine	19	old new
+chseqr	subroutine	13	old new
+cla_gbamv	subroutine	13	new
+cla_gbrcond_c	real	14	new
+cla_gbrcond_x	real	13	new
+cla_gbrpvgrw	real	8	new
+cla_geamv	subroutine	11	new
+cla_gercond_c	real	12	new
+cla_gercond_x	real	11	new
+cla_gerpvgrw	real	6	new
+cla_heamv	subroutine	10	new
+cla_hercond_c	real	12	new
+cla_hercond_x	real	11	new
+cla_herpvgrw	real	9	new
+cla_lin_berr	subroutine	6	new
+cla_porcond_c	real	11	new
+cla_porcond_x	real	10	new
+cla_porpvgrw	real	7	new
+cla_syamv	subroutine	10	new
+cla_syrcond_c	real	12	new
+cla_syrcond_x	real	11	new
+cla_syrpvgrw	real	9	new
+cla_wwaddw	subroutine	4	new
+clabrd	subroutine	13	old new
+clacgv	subroutine	3	old new
+clacn2	subroutine	6	old new
+clacon	subroutine	5	old new
+clacp2	subroutine	7	old new
+clacpy	subroutine	7	old new
+clacrm	subroutine	9	old new
+clacrt	subroutine	7	old new
+cladiv	complex	3	old new
+claed0	subroutine	11	old new
+claed7	subroutine	22	old new
+claed8	subroutine	21	old new
+claein	subroutine	13	old new
+claesy	subroutine	8	old new
+claev2	subroutine	7	old new
+clag2z	subroutine	7	old new
+clags2	subroutine	13	old new
+clagtm	subroutine	12	old new
+clahef	subroutine	10	old new
+clahef_aa	subroutine	10	new
+clahef_rk	subroutine	11	new
+clahef_rook	subroutine	10	new
+clahqr	subroutine	13	old new
+clahr2	subroutine	10	old new
+clahrd	subroutine	10	old new
+claic1	subroutine	9	old new
+clals0	subroutine	24	old new
+clalsa	subroutine	26	old new
+clalsd	subroutine	14	old new
+clamswlq	subroutine	16	new
+clamtsqr	subroutine	16	new
+clangb	real	7	old new
+clange	real	6	old new
+clangt	real	5	old new
+clanhb	real	7	old new
+clanhe	real	6	old new
+clanhf	real	6	old new
+clanhp	real	5	old new
+clanhs	real	5	old new
+clanht	real	4	old new
+clansb	real	7	old new
+clansp	real	5	old new
+clansy	real	6	old new
+clantb	real	8	old new
+clantp	real	6	old new
+clantr	real	8	old new
+clapll	subroutine	6	old new
+clapmr	subroutine	6	new
+clapmt	subroutine	6	old new
+claqgb	subroutine	12	old new
+claqge	subroutine	10	old new
+claqhb	subroutine	9	old new
+claqhe	subroutine	8	old new
+claqhp	subroutine	7	old new
+claqp2	subroutine	10	old new
+claqp2rk	subroutine	20	new
+claqp3rk	subroutine	24	new
+claqps	subroutine	14	old new
+claqr0	subroutine	15	old new
+claqr1	subroutine	6	old new
+claqr2	subroutine	25	old new
+claqr3	subroutine	25	old new
+claqr4	subroutine	15	old new
+claqr5	subroutine	24	old new
+claqsb	subroutine	9	old new
+claqsp	subroutine	7	old new
+claqsy	subroutine	8	old new
+clar1v	subroutine	21	old new
+clar2v	subroutine	8	old new
+clarcm	subroutine	9	old new
+clarf	subroutine	9	old new
+clarfb	subroutine	15	old new
+clarfb_gett	subroutine	12	new
+clarfg	subroutine	5	old new
+clarfgp	subroutine	5	new
+clarfp	subroutine	5	old new
+clarft	subroutine	9	old new
+clarft_lvl2_	subroutine	9	-
+clarfx	subroutine	8	old new
+clarfy	subroutine	8	new
+clargv	subroutine	7	old new
+clarnv	subroutine	4	old new
+clarrv	subroutine	25	old new
+clarscl2	subroutine	5	old new
+clartg	subroutine	5	old new
+clartv	subroutine	8	old new
+clarz	subroutine	10	old new
+clarzb	subroutine	16	old new
+clarzt	subroutine	9	old new
+clascl	subroutine	10	old new
+clascl2	subroutine	5	old new
+claset	subroutine	7	old new
+clasr	subroutine	9	old new
+classq	subroutine	5	old new
+claswlq	subroutine	11	new
+claswp	subroutine	7	old new
+clasyf	subroutine	10	old new
+clasyf_aa	subroutine	10	new
+clasyf_rk	subroutine	11	new
+clasyf_rook	subroutine	10	new
+clatbs	subroutine	12	old new
+clatdf	subroutine	9	old new
+clatps	subroutine	10	old new
+clatrd	subroutine	9	old new
+clatrs	subroutine	11	old new
+clatrs3	subroutine	15	new
+clatrz	subroutine	7	old new
+clatsqr	subroutine	11	new
+clatzm	subroutine	10	old new
+claunhr_col_getrfnp	subroutine	6	new
+claunhr_col_getrfnp2	subroutine	6	new
+clauu2	subroutine	5	old new
+clauum	subroutine	5	old new
+cpbcon	subroutine	10	old new
+cpbequ	subroutine	9	old new
+cpbrfs	subroutine	17	old new
+cpbstf	subroutine	6	old new
+cpbsv	subroutine	9	old new
+cpbsvx	subroutine	21	old new
+cpbtf2	subroutine	6	old new
+cpbtrf	subroutine	6	old new
+cpbtrs	subroutine	9	old new
+cpftrf	subroutine	5	old new
+cpftri	subroutine	5	old new
+cpftrs	subroutine	8	old new
+cpocon	subroutine	9	old new
+cpoequ	subroutine	7	old new
+cpoequb	subroutine	7	old new
+cporfs	subroutine	16	old new
+cposv	subroutine	8	old new
+cposvx	subroutine	20	old new
+cpotf2	subroutine	5	old new
+cpotrf	subroutine	5	old new
+cpotrf2	subroutine	5	new
+cpotri	subroutine	5	old new
+cpotrs	subroutine	8	old new
+cppcon	subroutine	8	old new
+cppequ	subroutine	7	old new
+cpprfs	subroutine	14	old new
+cppsv	subroutine	7	old new
+cppsvx	subroutine	18	old new
+cpptrf	subroutine	4	old new
+cpptri	subroutine	4	old new
+cpptrs	subroutine	7	old new
+cpstf2	subroutine	9	old new
+cpstrf	subroutine	9	old new
+cptcon	subroutine	7	old new
+cpteqr	subroutine	8	old new
+cptrfs	subroutine	16	old new
+cptsv	subroutine	7	old new
+cptsvx	subroutine	17	old new
+cpttrf	subroutine	4	old new
+cpttrs	subroutine	8	old new
+cptts2	subroutine	7	old new
+crot	subroutine	7	old new
+crscl	subroutine	4	new
+cspcon	subroutine	8	old new
+cspmv	subroutine	9	old new
+cspr	subroutine	6	old new
+csprfs	subroutine	15	old new
+cspsv	subroutine	8	old new
+cspsvx	subroutine	17	old new
+csptrf	subroutine	5	old new
+csptri	subroutine	6	old new
+csptrs	subroutine	8	old new
+csrscl	subroutine	4	old new
+cstedc	subroutine	13	old new
+cstegr	subroutine	20	old new
+cstein	subroutine	13	old new
+cstemr	subroutine	21	old new
+csteqr	subroutine	8	old new
+csycon	subroutine	9	old new
+csycon_3	subroutine	10	new
+csycon_rook	subroutine	9	new
+csyconv	subroutine	8	new
+csyconvf	subroutine	8	new
+csyconvf_rook	subroutine	8	new
+csyequb	subroutine	9	old new
+csymv	subroutine	10	old new
+csyr	subroutine	7	old new
+csyrfs	subroutine	17	old new
+csysv	subroutine	11	old new
+csysv_aa	subroutine	11	new
+csysv_aa_2stage	subroutine	14	new
+csysv_rk	subroutine	12	new
+csysv_rook	subroutine	11	new
+csysvx	subroutine	20	old new
+csyswapr	subroutine	6	new
+csytf2	subroutine	6	old new
+csytf2_rk	subroutine	7	new
+csytf2_rook	subroutine	6	new
+csytrf	subroutine	8	old new
+csytrf_aa	subroutine	8	new
+csytrf_aa_2stage	subroutine	11	new
+csytrf_rk	subroutine	9	new
+csytrf_rook	subroutine	8	new
+csytri	subroutine	7	old new
+csytri2	subroutine	8	new
+csytri2x	subroutine	8	new
+csytri_3	subroutine	9	new
+csytri_3x	subroutine	9	new
+csytri_rook	subroutine	7	new
+csytrs	subroutine	9	old new
+csytrs2	subroutine	10	new
+csytrs_3	subroutine	10	new
+csytrs_aa	subroutine	11	new
+csytrs_aa_2stage	subroutine	12	new
+csytrs_rook	subroutine	9	new
+ctbcon	subroutine	11	old new
+ctbrfs	subroutine	17	old new
+ctbtrs	subroutine	11	old new
+ctfsm	subroutine	11	old new
+ctftri	subroutine	6	old new
+ctfttp	subroutine	6	old new
+ctfttr	subroutine	7	old new
+ctgevc	subroutine	17	old new
+ctgex2	subroutine	13	old new
+ctgexc	subroutine	14	old new
+ctgsen	subroutine	24	old new
+ctgsja	subroutine	25	old new
+ctgsna	subroutine	20	old new
+ctgsy2	subroutine	20	old new
+ctgsyl	subroutine	22	old new
+ctpcon	subroutine	9	old new
+ctplqt	subroutine	12	new
+ctplqt2	subroutine	10	new
+ctpmlqt	subroutine	17	new
+ctpmqrt	subroutine	17	new
+ctpqrt	subroutine	12	new
+ctpqrt2	subroutine	10	new
+ctprfb	subroutine	18	new
+ctprfs	subroutine	15	old new
+ctptri	subroutine	5	old new
+ctptrs	subroutine	9	old new
+ctpttf	subroutine	6	old new
+ctpttr	subroutine	6	old new
+ctrcon	subroutine	10	old new
+ctrevc	subroutine	15	old new
+ctrevc3	subroutine	17	new
+ctrexc	subroutine	9	old new
+ctrrfs	subroutine	16	old new
+ctrsen	subroutine	15	old new
+ctrsna	subroutine	18	old new
+ctrsyl	subroutine	13	old new
+ctrsyl3	subroutine	15	new
+ctrti2	subroutine	6	old new
+ctrtri	subroutine	6	old new
+ctrtrs	subroutine	10	old new
+ctrttf	subroutine	7	old new
+ctrttp	subroutine	6	old new
+ctzrqf	subroutine	6	old new
+ctzrzf	subroutine	8	old new
+cunbdb	subroutine	22	new
+cunbdb1	subroutine	15	new
+cunbdb2	subroutine	15	new
+cunbdb3	subroutine	15	new
+cunbdb4	subroutine	16	new
+cunbdb5	subroutine	14	new
+cunbdb6	subroutine	14	new
+cuncsd	subroutine	32	new
+cuncsd2by1	subroutine	23	new
+cung2l	subroutine	8	old new
+cung2r	subroutine	8	old new
+cungbr	subroutine	10	old new
+cunghr	subroutine	9	old new
+cungl2	subroutine	8	old new
+cunglq	subroutine	9	old new
+cungql	subroutine	9	old new
+cungqr	subroutine	9	old new
+cungr2	subroutine	8	old new
+cungrq	subroutine	9	old new
+cungtr	subroutine	8	old new
+cungtsqr	subroutine	11	new
+cungtsqr_row	subroutine	11	new
+cunhr_col	subroutine	9	new
+cunm22	subroutine	13	new
+cunm2l	subroutine	12	old new
+cunm2r	subroutine	12	old new
+cunmbr	subroutine	14	old new
+cunmhr	subroutine	14	old new
+cunml2	subroutine	12	old new
+cunmlq	subroutine	13	old new
+cunmql	subroutine	13	old new
+cunmqr	subroutine	13	old new
+cunmr2	subroutine	12	old new
+cunmr3	subroutine	13	old new
+cunmrq	subroutine	13	old new
+cunmrz	subroutine	14	old new
+cunmtr	subroutine	13	old new
+cupgtr	subroutine	8	old new
+cupmtr	subroutine	11	old new
+dbbcsd	subroutine	29	new
+dbdsdc	subroutine	14	old new
+dbdsqr	subroutine	15	old new
+dbdsvdx	subroutine	17	new
+dcombssq	subroutine	2	new
+ddisna	subroutine	6	old new
+dgbbrd	subroutine	18	old new
+dgbcon	subroutine	12	old new
+dgbequ	subroutine	12	old new
+dgbequb	subroutine	12	old new
+dgbrfs	subroutine	19	old new
+dgbsv	subroutine	10	old new
+dgbsvx	subroutine	24	old new
+dgbtf2	subroutine	8	old new
+dgbtrf	subroutine	8	old new
+dgbtrs	subroutine	11	old new
+dgebak	subroutine	10	old new
+dgebal	subroutine	8	old new
+dgebd2	subroutine	10	old new
+dgebrd	subroutine	11	old new
+dgecon	subroutine	9	old new
+dgedmd	subroutine	30	new
+dgedmdq	subroutine	34	new
+dgeequ	subroutine	10	old new
+dgeequb	subroutine	10	old new
+dgees	subroutine	15	old new
+dgeesx	subroutine	20	old new
+dgeev	subroutine	14	old new
+dgeevx	subroutine	23	old new
+dgegs	subroutine	17	old new
+dgegv	subroutine	17	old new
+dgehd2	subroutine	8	old new
+dgehrd	subroutine	9	old new
+dgejsv	subroutine	19	old new
+dgelq	subroutine	9	new
+dgelq2	subroutine	7	old new
+dgelqf	subroutine	8	old new
+dgelqt	subroutine	9	new
+dgelqt3	subroutine	7	new
+dgels	subroutine	11	old new
+dgelsd	subroutine	14	old new
+dgelss	subroutine	13	old new
+dgelst	subroutine	11	new
+dgelsx	subroutine	12	old new
+dgelsy	subroutine	13	old new
+dgemlq	subroutine	14	new
+dgemlqt	subroutine	14	new
+dgemqr	subroutine	14	new
+dgemqrt	subroutine	14	new
+dgeql2	subroutine	7	old new
+dgeqlf	subroutine	8	old new
+dgeqp3	subroutine	9	old new
+dgeqp3rk	subroutine	17	new
+dgeqpf	subroutine	8	old new
+dgeqr	subroutine	9	new
+dgeqr2	subroutine	7	old new
+dgeqr2p	subroutine	7	new
+dgeqrf	subroutine	8	old new
+dgeqrfp	subroutine	8	new
+dgeqrt	subroutine	9	new
+dgeqrt2	subroutine	7	new
+dgeqrt3	subroutine	7	new
+dgerfs	subroutine	17	old new
+dgerq2	subroutine	7	old new
+dgerqf	subroutine	8	old new
+dgesc2	subroutine	7	old new
+dgesdd	subroutine	14	old new
+dgesv	subroutine	8	old new
+dgesvd	subroutine	14	old new
+dgesvdq	subroutine	22	new
+dgesvdx	subroutine	21	new
+dgesvj	subroutine	14	old new
+dgesvx	subroutine	22	old new
+dgetc2	subroutine	6	old new
+dgetf2	subroutine	6	old new
+dgetrf	subroutine	6	old new
+dgetrf2	subroutine	6	new
+dgetri	subroutine	7	old new
+dgetrs	subroutine	9	old new
+dgetsls	subroutine	11	new
+dgetsqrhrt	subroutine	12	new
+dggbak	subroutine	11	old new
+dggbal	subroutine	12	old new
+dgges	subroutine	21	old new
+dgges3	subroutine	21	new
+dggesx	subroutine	26	old new
+dggev	subroutine	17	old new
+dggev3	subroutine	17	new
+dggevx	subroutine	29	old new
+dggglm	subroutine	13	old new
+dgghd3	subroutine	16	new
+dgghrd	subroutine	14	old new
+dgglse	subroutine	13	old new
+dggqrf	subroutine	12	old new
+dggrqf	subroutine	12	old new
+dggsvd	subroutine	23	old new
+dggsvd3	subroutine	24	new
+dggsvp	subroutine	24	old new
+dggsvp3	subroutine	25	new
+dgsvj0	subroutine	17	old new
+dgsvj1	subroutine	18	old new
+dgtcon	subroutine	12	old new
+dgtrfs	subroutine	20	old new
+dgtsv	subroutine	8	old new
+dgtsvx	subroutine	22	old new
+dgttrf	subroutine	7	old new
+dgttrs	subroutine	11	old new
+dgtts2	subroutine	10	old new
+dhgeqz	subroutine	20	old new
+dhsein	subroutine	19	old new
+dhseqr	subroutine	14	old new
+disnan	integer	1	old new
+dla_gbamv	subroutine	13	new
+dla_gbrcond	double	14	new
+dla_gbrpvgrw	double	8	new
+dla_geamv	subroutine	11	new
+dla_gercond	double	12	new
+dla_gerpvgrw	double	6	new
+dla_lin_berr	subroutine	6	new
+dla_porcond	double	11	new
+dla_porpvgrw	double	7	new
+dla_syamv	subroutine	10	new
+dla_syrcond	double	12	new
+dla_syrpvgrw	double	9	new
+dla_wwaddw	subroutine	4	new
+dlabad	subroutine	2	old new
+dlabrd	subroutine	13	old new
+dlacn2	subroutine	7	old new
+dlacon	subroutine	6	old new
+dlacpy	subroutine	7	old new
+dladiv	subroutine	6	old new
+dladiv1	subroutine	6	new
+dladiv2	double	6	new
+dlae2	subroutine	5	old new
+dlaebz	subroutine	20	old new
+dlaed0	subroutine	12	old new
+dlaed1	subroutine	10	old new
+dlaed2	subroutine	17	old new
+dlaed3	subroutine	14	old new
+dlaed4	subroutine	8	old new
+dlaed5	subroutine	6	old new
+dlaed6	subroutine	8	old new
+dlaed7	subroutine	22	old new
+dlaed8	subroutine	22	old new
+dlaed9	subroutine	13	old new
+dlaeda	subroutine	14	old new
+dlaein	subroutine	16	old new
+dlaev2	subroutine	7	old new
+dlaexc	subroutine	11	old new
+dlag2	subroutine	10	old new
+dlag2s	subroutine	7	old new
+dlags2	subroutine	13	old new
+dlagtf	subroutine	9	old new
+dlagtm	subroutine	12	old new
+dlagts	subroutine	10	old new
+dlagv2	subroutine	11	old new
+dlahqr	subroutine	14	old new
+dlahr2	subroutine	10	old new
+dlahrd	subroutine	10	old new
+dlaic1	subroutine	9	old new
+dlaisnan	integer	2	old new
+dlaln2	subroutine	18	old new
+dlals0	subroutine	24	old new
+dlalsa	subroutine	26	old new
+dlalsd	subroutine	13	old new
+dlamc1	subroutine	4	old new
+dlamc2	subroutine	8	old new
+dlamc3	double	2	old new
+dlamc4	subroutine	3	old new
+dlamc5	subroutine	6	old new
+dlamch	double	1	old new
+dlamrg	subroutine	6	old new
+dlamswlq	subroutine	16	new
+dlamtsqr	subroutine	16	new
+dlaneg	integer	6	old new
+dlangb	double	7	old new
+dlange	double	6	old new
+dlangt	double	5	old new
+dlanhs	double	5	old new
+dlansb	double	7	old new
+dlansf	double	6	old new
+dlansp	double	5	old new
+dlanst	double	4	old new
+dlansy	double	6	old new
+dlantb	double	8	old new
+dlantp	double	6	old new
+dlantr	double	8	old new
+dlanv2	subroutine	10	old new
+dlaorhr_col_getrfnp	subroutine	6	new
+dlaorhr_col_getrfnp2	subroutine	6	new
+dlapll	subroutine	6	old new
+dlapmr	subroutine	6	new
+dlapmt	subroutine	6	old new
+dlapy2	double	2	old new
+dlapy3	double	3	old new
+dlaqgb	subroutine	12	old new
+dlaqge	subroutine	10	old new
+dlaqp2	subroutine	10	old new
+dlaqp2rk	subroutine	20	new
+dlaqp3rk	subroutine	24	new
+dlaqps	subroutine	14	old new
+dlaqr0	subroutine	16	old new
+dlaqr1	subroutine	8	old new
+dlaqr2	subroutine	26	old new
+dlaqr3	subroutine	26	old new
+dlaqr4	subroutine	16	old new
+dlaqr5	subroutine	25	old new
+dlaqsb	subroutine	9	old new
+dlaqsp	subroutine	7	old new
+dlaqsy	subroutine	8	old new
+dlaqtr	subroutine	11	old new
+dlar1v	subroutine	21	old new
+dlar2v	subroutine	8	old new
+dlarf	subroutine	9	old new
+dlarfb	subroutine	15	old new
+dlarfb_gett	subroutine	12	new
+dlarfg	subroutine	5	old new
+dlarfgp	subroutine	5	new
+dlarfp	subroutine	5	old new
+dlarft	subroutine	9	old new
+dlarft_lvl2_	subroutine	9	-
+dlarfx	subroutine	8	old new
+dlarfy	subroutine	8	new
+dlargv	subroutine	7	old new
+dlarmm	double	3	new
+dlarnv	subroutine	4	old new
+dlarra	subroutine	9	old new
+dlarrb	subroutine	17	old new
+dlarrc	subroutine	11	old new
+dlarrd	subroutine	25	old new
+dlarre	subroutine	25	old new
+dlarrf	subroutine	18	old new
+dlarrj	subroutine	14	old new
+dlarrk	subroutine	11	old new
+dlarrr	subroutine	4	old new
+dlarrv	subroutine	25	old new
+dlarscl2	subroutine	5	old new
+dlartg	subroutine	5	old new
+dlartgp	subroutine	5	new
+dlartgs	subroutine	5	new
+dlartv	subroutine	8	old new
+dlaruv	subroutine	3	old new
+dlarz	subroutine	10	old new
+dlarzb	subroutine	16	old new
+dlarzt	subroutine	9	old new
+dlas2	subroutine	5	old new
+dlascl	subroutine	10	old new
+dlascl2	subroutine	5	old new
+dlasd0	subroutine	12	old new
+dlasd1	subroutine	14	old new
+dlasd2	subroutine	23	old new
+dlasd3	subroutine	20	old new
+dlasd4	subroutine	9	old new
+dlasd5	subroutine	7	old new
+dlasd6	subroutine	26	old new
+dlasd7	subroutine	27	old new
+dlasd8	subroutine	12	old new
+dlasda	subroutine	24	old new
+dlasdq	subroutine	16	old new
+dlasdt	subroutine	7	old new
+dlaset	subroutine	7	old new
+dlasq1	subroutine	5	old new
+dlasq2	subroutine	3	old new
+dlasq3	subroutine	20	old new
+dlasq4	subroutine	14	old new
+dlasq5	subroutine	14	old new
+dlasq6	subroutine	10	old new
+dlasr	subroutine	9	old new
+dlasrt	subroutine	4	old new
+dlassq	subroutine	5	old new
+dlasv2	subroutine	9	old new
+dlaswlq	subroutine	11	new
+dlaswp	subroutine	7	old new
+dlasy2	subroutine	16	old new
+dlasyf	subroutine	10	old new
+dlasyf_aa	subroutine	10	new
+dlasyf_rk	subroutine	11	new
+dlasyf_rook	subroutine	10	new
+dlat2s	subroutine	7	old new
+dlatbs	subroutine	12	old new
+dlatdf	subroutine	9	old new
+dlatps	subroutine	10	old new
+dlatrd	subroutine	9	old new
+dlatrs	subroutine	11	old new
+dlatrs3	subroutine	15	new
+dlatrz	subroutine	7	old new
+dlatsqr	subroutine	11	new
+dlatzm	subroutine	10	old new
+dlauu2	subroutine	5	old new
+dlauum	subroutine	5	old new
+dopgtr	subroutine	8	old new
+dopmtr	subroutine	11	old new
+dorbdb	subroutine	22	new
+dorbdb1	subroutine	15	new
+dorbdb2	subroutine	15	new
+dorbdb3	subroutine	15	new
+dorbdb4	subroutine	16	new
+dorbdb5	subroutine	14	new
+dorbdb6	subroutine	14	new
+dorcsd	subroutine	30	new
+dorcsd2by1	subroutine	21	new
+dorg2l	subroutine	8	old new
+dorg2r	subroutine	8	old new
+dorgbr	subroutine	10	old new
+dorghr	subroutine	9	old new
+dorgl2	subroutine	8	old new
+dorglq	subroutine	9	old new
+dorgql	subroutine	9	old new
+dorgqr	subroutine	9	old new
+dorgr2	subroutine	8	old new
+dorgrq	subroutine	9	old new
+dorgtr	subroutine	8	old new
+dorgtsqr	subroutine	11	new
+dorgtsqr_row	subroutine	11	new
+dorhr_col	subroutine	9	new
+dorm22	subroutine	13	new
+dorm2l	subroutine	12	old new
+dorm2r	subroutine	12	old new
+dormbr	subroutine	14	old new
+dormhr	subroutine	14	old new
+dorml2	subroutine	12	old new
+dormlq	subroutine	13	old new
+dormql	subroutine	13	old new
+dormqr	subroutine	13	old new
+dormr2	subroutine	12	old new
+dormr3	subroutine	13	old new
+dormrq	subroutine	13	old new
+dormrz	subroutine	14	old new
+dormtr	subroutine	13	old new
+dpbcon	subroutine	10	old new
+dpbequ	subroutine	9	old new
+dpbrfs	subroutine	17	old new
+dpbstf	subroutine	6	old new
+dpbsv	subroutine	9	old new
+dpbsvx	subroutine	21	old new
+dpbtf2	subroutine	6	old new
+dpbtrf	subroutine	6	old new
+dpbtrs	subroutine	9	old new
+dpftrf	subroutine	5	old new
+dpftri	subroutine	5	old new
+dpftrs	subroutine	8	old new
+dpocon	subroutine	9	old new
+dpoequ	subroutine	7	old new
+dpoequb	subroutine	7	old new
+dporfs	subroutine	16	old new
+dposv	subroutine	8	old new
+dposvx	subroutine	20	old new
+dpotf2	subroutine	5	old new
+dpotrf	subroutine	5	old new
+dpotrf2	subroutine	5	new
+dpotri	subroutine	5	old new
+dpotrs	subroutine	8	old new
+dppcon	subroutine	8	old new
+dppequ	subroutine	7	old new
+dpprfs	subroutine	14	old new
+dppsv	subroutine	7	old new
+dppsvx	subroutine	18	old new
+dpptrf	subroutine	4	old new
+dpptri	subroutine	4	old new
+dpptrs	subroutine	7	old new
+dpstf2	subroutine	9	old new
+dpstrf	subroutine	9	old new
+dptcon	subroutine	7	old new
+dpteqr	subroutine	8	old new
+dptrfs	subroutine	14	old new
+dptsv	subroutine	7	old new
+dptsvx	subroutine	16	old new
+dpttrf	subroutine	4	old new
+dpttrs	subroutine	7	old new
+dptts2	subroutine	6	old new
+drscl	subroutine	4	old new
+dsb2st_kernels	subroutine	15	new
+dsbev	subroutine	11	old new
+dsbev_2stage	subroutine	12	new
+dsbevd	subroutine	14	old new
+dsbevd_2stage	subroutine	14	new
+dsbevx	subroutine	22	old new
+dsbevx_2stage	subroutine	23	new
+dsbgst	subroutine	13	old new
+dsbgv	subroutine	14	old new
+dsbgvd	subroutine	17	old new
+dsbgvx	subroutine	25	old new
+dsbtrd	subroutine	12	old new
+dsfrk	subroutine	10	old new
+dsgesv	subroutine	13	old new
+dspcon	subroutine	9	old new
+dspev	subroutine	9	old new
+dspevd	subroutine	12	old new
+dspevx	subroutine	18	old new
+dspgst	subroutine	6	old new
+dspgv	subroutine	11	old new
+dspgvd	subroutine	14	old new
+dspgvx	subroutine	20	old new
+dsposv	subroutine	13	old new
+dsprfs	subroutine	15	old new
+dspsv	subroutine	8	old new
+dspsvx	subroutine	17	old new
+dsptrd	subroutine	7	old new
+dsptrf	subroutine	5	old new
+dsptri	subroutine	6	old new
+dsptrs	subroutine	8	old new
+dstebz	subroutine	18	old new
+dstedc	subroutine	11	old new
+dstegr	subroutine	20	old new
+dstein	subroutine	13	old new
+dstemr	subroutine	21	old new
+dsteqr	subroutine	8	old new
+dsterf	subroutine	4	old new
+dstev	subroutine	8	old new
+dstevd	subroutine	11	old new
+dstevr	subroutine	20	old new
+dstevx	subroutine	18	old new
+dsycon	subroutine	10	old new
+dsycon_3	subroutine	11	new
+dsycon_rook	subroutine	10	new
+dsyconv	subroutine	8	new
+dsyconvf	subroutine	8	new
+dsyconvf_rook	subroutine	8	new
+dsyequb	subroutine	9	old new
+dsyev	subroutine	9	old new
+dsyev_2stage	subroutine	9	new
+dsyevd	subroutine	11	old new
+dsyevd_2stage	subroutine	11	new
+dsyevr	subroutine	21	old new
+dsyevr_2stage	subroutine	21	new
+dsyevx	subroutine	20	old new
+dsyevx_2stage	subroutine	20	new
+dsygs2	subroutine	8	old new
+dsygst	subroutine	8	old new
+dsygv	subroutine	12	old new
+dsygv_2stage	subroutine	12	new
+dsygvd	subroutine	14	old new
+dsygvx	subroutine	23	old new
+dsyrfs	subroutine	17	old new
+dsysv	subroutine	11	old new
+dsysv_aa	subroutine	11	new
+dsysv_aa_2stage	subroutine	14	new
+dsysv_rk	subroutine	12	new
+dsysv_rook	subroutine	11	new
+dsysvx	subroutine	20	old new
+dsyswapr	subroutine	6	new
+dsytd2	subroutine	8	old new
+dsytf2	subroutine	6	old new
+dsytf2_rk	subroutine	7	new
+dsytf2_rook	subroutine	6	new
+dsytrd	subroutine	10	old new
+dsytrd_2stage	subroutine	13	new
+dsytrd_sb2st	subroutine	14	new
+dsytrd_sy2sb	subroutine	11	new
+dsytrf	subroutine	8	old new
+dsytrf_aa	subroutine	8	new
+dsytrf_aa_2stage	subroutine	11	new
+dsytrf_rk	subroutine	9	new
+dsytrf_rook	subroutine	8	new
+dsytri	subroutine	7	old new
+dsytri2	subroutine	8	new
+dsytri2x	subroutine	8	new
+dsytri_3	subroutine	9	new
+dsytri_3x	subroutine	9	new
+dsytri_rook	subroutine	7	new
+dsytrs	subroutine	9	old new
+dsytrs2	subroutine	10	new
+dsytrs_3	subroutine	10	new
+dsytrs_aa	subroutine	11	new
+dsytrs_aa_2stage	subroutine	12	new
+dsytrs_rook	subroutine	9	new
+dtbcon	subroutine	11	old new
+dtbrfs	subroutine	17	old new
+dtbtrs	subroutine	11	old new
+dtfsm	subroutine	11	old new
+dtftri	subroutine	6	old new
+dtfttp	subroutine	6	old new
+dtfttr	subroutine	7	old new
+dtgevc	subroutine	16	old new
+dtgex2	subroutine	17	old new
+dtgexc	subroutine	16	old new
+dtgsen	subroutine	25	old new
+dtgsja	subroutine	25	old new
+dtgsna	subroutine	20	old new
+dtgsy2	subroutine	22	old new
+dtgsyl	subroutine	22	old new
+dtpcon	subroutine	9	old new
+dtplqt	subroutine	12	new
+dtplqt2	subroutine	10	new
+dtpmlqt	subroutine	17	new
+dtpmqrt	subroutine	17	new
+dtpqrt	subroutine	12	new
+dtpqrt2	subroutine	10	new
+dtprfb	subroutine	18	new
+dtprfs	subroutine	15	old new
+dtptri	subroutine	5	old new
+dtptrs	subroutine	9	old new
+dtpttf	subroutine	6	old new
+dtpttr	subroutine	6	old new
+dtrcon	subroutine	10	old new
+dtrevc	subroutine	14	old new
+dtrevc3	subroutine	15	new
+dtrexc	subroutine	10	old new
+dtrrfs	subroutine	16	old new
+dtrsen	subroutine	18	old new
+dtrsna	subroutine	18	old new
+dtrsyl	subroutine	13	old new
+dtrsyl3	subroutine	17	new
+dtrti2	subroutine	6	old new
+dtrtri	subroutine	6	old new
+dtrtrs	subroutine	10	old new
+dtrttf	subroutine	7	old new
+dtrttp	subroutine	6	old new
+dtzrqf	subroutine	6	old new
+dtzrzf	subroutine	8	old new
+dzsum1	double	3	old new
+icmax1	integer	3	old new
+ieeeck	integer	3	old new
+ilaclc	integer	4	old new
+ilaclr	integer	4	old new
+iladiag	integer	1	old new
+iladlc	integer	4	old new
+iladlr	integer	4	old new
+ilaenv	integer	9	old new
+ilaenv2stage	integer	7	new
+ilaprec	integer	1	old new
+ilaslc	integer	4	old new
+ilaslr	integer	4	old new
+ilatrans	integer	1	old new
+ilauplo	integer	1	old new
+ilaver	subroutine	3	old new
+ilazlc	integer	4	old new
+ilazlr	integer	4	old new
+iparam2stage	integer	7	new
+iparmq	integer	7	old new
+izmax1	integer	3	old new
+lsamen	integer	3	old new
+sbbcsd	subroutine	29	new
+sbdsdc	subroutine	14	old new
+sbdsqr	subroutine	15	old new
+sbdsvdx	subroutine	17	new
+scombssq	subroutine	2	new
+scsum1	real	3	old new
+sdisna	subroutine	6	old new
+sgbbrd	subroutine	18	old new
+sgbcon	subroutine	12	old new
+sgbequ	subroutine	12	old new
+sgbequb	subroutine	12	old new
+sgbrfs	subroutine	19	old new
+sgbsv	subroutine	10	old new
+sgbsvx	subroutine	24	old new
+sgbtf2	subroutine	8	old new
+sgbtrf	subroutine	8	old new
+sgbtrs	subroutine	11	old new
+sgebak	subroutine	10	old new
+sgebal	subroutine	8	old new
+sgebd2	subroutine	10	old new
+sgebrd	subroutine	11	old new
+sgecon	subroutine	9	old new
+sgedmd	subroutine	30	new
+sgedmdq	subroutine	34	new
+sgeequ	subroutine	10	old new
+sgeequb	subroutine	10	old new
+sgees	subroutine	15	old new
+sgeesx	subroutine	20	old new
+sgeev	subroutine	14	old new
+sgeevx	subroutine	23	old new
+sgegs	subroutine	17	old new
+sgegv	subroutine	17	old new
+sgehd2	subroutine	8	old new
+sgehrd	subroutine	9	old new
+sgejsv	subroutine	19	old new
+sgelq	subroutine	9	new
+sgelq2	subroutine	7	old new
+sgelqf	subroutine	8	old new
+sgelqt	subroutine	9	new
+sgelqt3	subroutine	7	new
+sgels	subroutine	11	old new
+sgelsd	subroutine	14	old new
+sgelss	subroutine	13	old new
+sgelst	subroutine	11	new
+sgelsx	subroutine	12	old new
+sgelsy	subroutine	13	old new
+sgemlq	subroutine	14	new
+sgemlqt	subroutine	14	new
+sgemqr	subroutine	14	new
+sgemqrt	subroutine	14	new
+sgeql2	subroutine	7	old new
+sgeqlf	subroutine	8	old new
+sgeqp3	subroutine	9	old new
+sgeqp3rk	subroutine	17	new
+sgeqpf	subroutine	8	old new
+sgeqr	subroutine	9	new
+sgeqr2	subroutine	7	old new
+sgeqr2p	subroutine	7	new
+sgeqrf	subroutine	8	old new
+sgeqrfp	subroutine	8	new
+sgeqrt	subroutine	9	new
+sgeqrt2	subroutine	7	new
+sgeqrt3	subroutine	7	new
+sgerfs	subroutine	17	old new
+sgerq2	subroutine	7	old new
+sgerqf	subroutine	8	old new
+sgesc2	subroutine	7	old new
+sgesdd	subroutine	14	old new
+sgesv	subroutine	8	old new
+sgesvd	subroutine	14	old new
+sgesvdq	subroutine	22	new
+sgesvdx	subroutine	21	new
+sgesvj	subroutine	14	old new
+sgesvx	subroutine	22	old new
+sgetc2	subroutine	6	old new
+sgetf2	subroutine	6	old new
+sgetrf	subroutine	6	old new
+sgetrf2	subroutine	6	new
+sgetri	subroutine	7	old new
+sgetrs	subroutine	9	old new
+sgetsls	subroutine	11	new
+sgetsqrhrt	subroutine	12	new
+sggbak	subroutine	11	old new
+sggbal	subroutine	12	old new
+sgges	subroutine	21	old new
+sgges3	subroutine	21	new
+sggesx	subroutine	26	old new
+sggev	subroutine	17	old new
+sggev3	subroutine	17	new
+sggevx	subroutine	29	old new
+sggglm	subroutine	13	old new
+sgghd3	subroutine	16	new
+sgghrd	subroutine	14	old new
+sgglse	subroutine	13	old new
+sggqrf	subroutine	12	old new
+sggrqf	subroutine	12	old new
+sggsvd	subroutine	23	old new
+sggsvd3	subroutine	24	new
+sggsvp	subroutine	24	old new
+sggsvp3	subroutine	25	new
+sgsvj0	subroutine	17	old new
+sgsvj1	subroutine	18	old new
+sgtcon	subroutine	12	old new
+sgtrfs	subroutine	20	old new
+sgtsv	subroutine	8	old new
+sgtsvx	subroutine	22	old new
+sgttrf	subroutine	7	old new
+sgttrs	subroutine	11	old new
+sgtts2	subroutine	10	old new
+shgeqz	subroutine	20	old new
+shsein	subroutine	19	old new
+shseqr	subroutine	14	old new
+sisnan	integer	1	old new
+sla_gbamv	subroutine	13	new
+sla_gbrcond	real	14	new
+sla_gbrpvgrw	real	8	new
+sla_geamv	subroutine	11	new
+sla_gercond	real	12	new
+sla_gerpvgrw	real	6	new
+sla_lin_berr	subroutine	6	new
+sla_porcond	real	11	new
+sla_porpvgrw	real	7	new
+sla_syamv	subroutine	10	new
+sla_syrcond	real	12	new
+sla_syrpvgrw	real	9	new
+sla_wwaddw	subroutine	4	new
+slabad	subroutine	2	old new
+slabrd	subroutine	13	old new
+slacn2	subroutine	7	old new
+slacon	subroutine	6	old new
+slacpy	subroutine	7	old new
+sladiv	subroutine	6	old new
+sladiv1	subroutine	6	new
+sladiv2	real	6	new
+slae2	subroutine	5	old new
+slaebz	subroutine	20	old new
+slaed0	subroutine	12	old new
+slaed1	subroutine	10	old new
+slaed2	subroutine	17	old new
+slaed3	subroutine	14	old new
+slaed4	subroutine	8	old new
+slaed5	subroutine	6	old new
+slaed6	subroutine	8	old new
+slaed7	subroutine	22	old new
+slaed8	subroutine	22	old new
+slaed9	subroutine	13	old new
+slaeda	subroutine	14	old new
+slaein	subroutine	16	old new
+slaev2	subroutine	7	old new
+slaexc	subroutine	11	old new
+slag2	subroutine	10	old new
+slag2d	subroutine	7	old new
+slags2	subroutine	13	old new
+slagtf	subroutine	9	old new
+slagtm	subroutine	12	old new
+slagts	subroutine	10	old new
+slagv2	subroutine	11	old new
+slahqr	subroutine	14	old new
+slahr2	subroutine	10	old new
+slahrd	subroutine	10	old new
+slaic1	subroutine	9	old new
+slaisnan	integer	2	old new
+slaln2	subroutine	18	old new
+slals0	subroutine	24	old new
+slalsa	subroutine	26	old new
+slalsd	subroutine	13	old new
+slamc1	subroutine	4	old new
+slamc2	subroutine	8	old new
+slamc3	real	2	old new
+slamc4	subroutine	3	old new
+slamc5	subroutine	6	old new
+slamch	real	1	old new
+slamrg	subroutine	6	old new
+slamswlq	subroutine	16	new
+slamtsqr	subroutine	16	new
+slaneg	integer	6	old new
+slangb	real	7	old new
+slange	real	6	old new
+slangt	real	5	old new
+slanhs	real	5	old new
+slansb	real	7	old new
+slansf	real	6	old new
+slansp	real	5	old new
+slanst	real	4	old new
+slansy	real	6	old new
+slantb	real	8	old new
+slantp	real	6	old new
+slantr	real	8	old new
+slanv2	subroutine	10	old new
+slaorhr_col_getrfnp	subroutine	6	new
+slaorhr_col_getrfnp2	subroutine	6	new
+slapll	subroutine	6	old new
+slapmr	subroutine	6	new
+slapmt	subroutine	6	old new
+slapy2	real	2	old new
+slapy3	real	3	old new
+slaqgb	subroutine	12	old new
+slaqge	subroutine	10	old new
+slaqp2	subroutine	10	old new
+slaqp2rk	subroutine	20	new
+slaqp3rk	subroutine	24	new
+slaqps	subroutine	14	old new
+slaqr0	subroutine	16	old new
+slaqr1	subroutine	8	old new
+slaqr2	subroutine	26	old new
+slaqr3	subroutine	26	old new
+slaqr4	subroutine	16	old new
+slaqr5	subroutine	25	old new
+slaqsb	subroutine	9	old new
+slaqsp	subroutine	7	old new
+slaqsy	subroutine	8	old new
+slaqtr	subroutine	11	old new
+slar1v	subroutine	21	old new
+slar2v	subroutine	8	old new
+slarf	subroutine	9	old new
+slarfb	subroutine	15	old new
+slarfb_gett	subroutine	12	new
+slarfg	subroutine	5	old new
+slarfgp	subroutine	5	new
+slarfp	subroutine	5	old new
+slarft	subroutine	9	old new
+slarft_lvl2_	subroutine	9	-
+slarfx	subroutine	8	old new
+slarfy	subroutine	8	new
+slargv	subroutine	7	old new
+slarmm	real	3	new
+slarnv	subroutine	4	old new
+slarra	subroutine	9	old new
+slarrb	subroutine	17	old new
+slarrc	subroutine	11	old new
+slarrd	subroutine	25	old new
+slarre	subroutine	25	old new
+slarrf	subroutine	18	old new
+slarrj	subroutine	14	old new
+slarrk	subroutine	11	old new
+slarrr	subroutine	4	old new
+slarrv	subroutine	25	old new
+slarscl2	subroutine	5	old new
+slartg	subroutine	5	old new
+slartgp	subroutine	5	new
+slartgs	subroutine	5	new
+slartv	subroutine	8	old new
+slaruv	subroutine	3	old new
+slarz	subroutine	10	old new
+slarzb	subroutine	16	old new
+slarzt	subroutine	9	old new
+slas2	subroutine	5	old new
+slascl	subroutine	10	old new
+slascl2	subroutine	5	old new
+slasd0	subroutine	12	old new
+slasd1	subroutine	14	old new
+slasd2	subroutine	23	old new
+slasd3	subroutine	20	old new
+slasd4	subroutine	9	old new
+slasd5	subroutine	7	old new
+slasd6	subroutine	26	old new
+slasd7	subroutine	27	old new
+slasd8	subroutine	12	old new
+slasda	subroutine	24	old new
+slasdq	subroutine	16	old new
+slasdt	subroutine	7	old new
+slaset	subroutine	7	old new
+slasq1	subroutine	5	old new
+slasq2	subroutine	3	old new
+slasq3	subroutine	20	old new
+slasq4	subroutine	14	old new
+slasq5	subroutine	14	old new
+slasq6	subroutine	10	old new
+slasr	subroutine	9	old new
+slasrt	subroutine	4	old new
+slassq	subroutine	5	old new
+slasv2	subroutine	9	old new
+slaswlq	subroutine	11	new
+slaswp	subroutine	7	old new
+slasy2	subroutine	16	old new
+slasyf	subroutine	10	old new
+slasyf_aa	subroutine	10	new
+slasyf_rk	subroutine	11	new
+slasyf_rook	subroutine	10	new
+slatbs	subroutine	12	old new
+slatdf	subroutine	9	old new
+slatps	subroutine	10	old new
+slatrd	subroutine	9	old new
+slatrs	subroutine	11	old new
+slatrs3	subroutine	15	new
+slatrz	subroutine	7	old new
+slatsqr	subroutine	11	new
+slatzm	subroutine	10	old new
+slauu2	subroutine	5	old new
+slauum	subroutine	5	old new
+sopgtr	subroutine	8	old new
+sopmtr	subroutine	11	old new
+sorbdb	subroutine	22	new
+sorbdb1	subroutine	15	new
+sorbdb2	subroutine	15	new
+sorbdb3	subroutine	15	new
+sorbdb4	subroutine	16	new
+sorbdb5	subroutine	14	new
+sorbdb6	subroutine	14	new
+sorcsd	subroutine	30	new
+sorcsd2by1	subroutine	21	new
+sorg2l	subroutine	8	old new
+sorg2r	subroutine	8	old new
+sorgbr	subroutine	10	old new
+sorghr	subroutine	9	old new
+sorgl2	subroutine	8	old new
+sorglq	subroutine	9	old new
+sorgql	subroutine	9	old new
+sorgqr	subroutine	9	old new
+sorgr2	subroutine	8	old new
+sorgrq	subroutine	9	old new
+sorgtr	subroutine	8	old new
+sorgtsqr	subroutine	11	new
+sorgtsqr_row	subroutine	11	new
+sorhr_col	subroutine	9	new
+sorm22	subroutine	13	new
+sorm2l	subroutine	12	old new
+sorm2r	subroutine	12	old new
+sormbr	subroutine	14	old new
+sormhr	subroutine	14	old new
+sorml2	subroutine	12	old new
+sormlq	subroutine	13	old new
+sormql	subroutine	13	old new
+sormqr	subroutine	13	old new
+sormr2	subroutine	12	old new
+sormr3	subroutine	13	old new
+sormrq	subroutine	13	old new
+sormrz	subroutine	14	old new
+sormtr	subroutine	13	old new
+spbcon	subroutine	10	old new
+spbequ	subroutine	9	old new
+spbrfs	subroutine	17	old new
+spbstf	subroutine	6	old new
+spbsv	subroutine	9	old new
+spbsvx	subroutine	21	old new
+spbtf2	subroutine	6	old new
+spbtrf	subroutine	6	old new
+spbtrs	subroutine	9	old new
+spftrf	subroutine	5	old new
+spftri	subroutine	5	old new
+spftrs	subroutine	8	old new
+spocon	subroutine	9	old new
+spoequ	subroutine	7	old new
+spoequb	subroutine	7	old new
+sporfs	subroutine	16	old new
+sposv	subroutine	8	old new
+sposvx	subroutine	20	old new
+spotf2	subroutine	5	old new
+spotrf	subroutine	5	old new
+spotrf2	subroutine	5	new
+spotri	subroutine	5	old new
+spotrs	subroutine	8	old new
+sppcon	subroutine	8	old new
+sppequ	subroutine	7	old new
+spprfs	subroutine	14	old new
+sppsv	subroutine	7	old new
+sppsvx	subroutine	18	old new
+spptrf	subroutine	4	old new
+spptri	subroutine	4	old new
+spptrs	subroutine	7	old new
+spstf2	subroutine	9	old new
+spstrf	subroutine	9	old new
+sptcon	subroutine	7	old new
+spteqr	subroutine	8	old new
+sptrfs	subroutine	14	old new
+sptsv	subroutine	7	old new
+sptsvx	subroutine	16	old new
+spttrf	subroutine	4	old new
+spttrs	subroutine	7	old new
+sptts2	subroutine	6	old new
+srscl	subroutine	4	old new
+ssb2st_kernels	subroutine	15	new
+ssbev	subroutine	11	old new
+ssbev_2stage	subroutine	12	new
+ssbevd	subroutine	14	old new
+ssbevd_2stage	subroutine	14	new
+ssbevx	subroutine	22	old new
+ssbevx_2stage	subroutine	23	new
+ssbgst	subroutine	13	old new
+ssbgv	subroutine	14	old new
+ssbgvd	subroutine	17	old new
+ssbgvx	subroutine	25	old new
+ssbtrd	subroutine	12	old new
+ssfrk	subroutine	10	old new
+sspcon	subroutine	9	old new
+sspev	subroutine	9	old new
+sspevd	subroutine	12	old new
+sspevx	subroutine	18	old new
+sspgst	subroutine	6	old new
+sspgv	subroutine	11	old new
+sspgvd	subroutine	14	old new
+sspgvx	subroutine	20	old new
+ssprfs	subroutine	15	old new
+sspsv	subroutine	8	old new
+sspsvx	subroutine	17	old new
+ssptrd	subroutine	7	old new
+ssptrf	subroutine	5	old new
+ssptri	subroutine	6	old new
+ssptrs	subroutine	8	old new
+sstebz	subroutine	18	old new
+sstedc	subroutine	11	old new
+sstegr	subroutine	20	old new
+sstein	subroutine	13	old new
+sstemr	subroutine	21	old new
+ssteqr	subroutine	8	old new
+ssterf	subroutine	4	old new
+sstev	subroutine	8	old new
+sstevd	subroutine	11	old new
+sstevr	subroutine	20	old new
+sstevx	subroutine	18	old new
+ssycon	subroutine	10	old new
+ssycon_3	subroutine	11	new
+ssycon_rook	subroutine	10	new
+ssyconv	subroutine	8	new
+ssyconvf	subroutine	8	new
+ssyconvf_rook	subroutine	8	new
+ssyequb	subroutine	9	old new
+ssyev	subroutine	9	old new
+ssyev_2stage	subroutine	9	new
+ssyevd	subroutine	11	old new
+ssyevd_2stage	subroutine	11	new
+ssyevr	subroutine	21	old new
+ssyevr_2stage	subroutine	21	new
+ssyevx	subroutine	20	old new
+ssyevx_2stage	subroutine	20	new
+ssygs2	subroutine	8	old new
+ssygst	subroutine	8	old new
+ssygv	subroutine	12	old new
+ssygv_2stage	subroutine	12	new
+ssygvd	subroutine	14	old new
+ssygvx	subroutine	23	old new
+ssyrfs	subroutine	17	old new
+ssysv	subroutine	11	old new
+ssysv_aa	subroutine	11	new
+ssysv_aa_2stage	subroutine	14	new
+ssysv_rk	subroutine	12	new
+ssysv_rook	subroutine	11	new
+ssysvx	subroutine	20	old new
+ssyswapr	subroutine	6	new
+ssytd2	subroutine	8	old new
+ssytf2	subroutine	6	old new
+ssytf2_rk	subroutine	7	new
+ssytf2_rook	subroutine	6	new
+ssytrd	subroutine	10	old new
+ssytrd_2stage	subroutine	13	new
+ssytrd_sb2st	subroutine	14	new
+ssytrd_sy2sb	subroutine	11	new
+ssytrf	subroutine	8	old new
+ssytrf_aa	subroutine	8	new
+ssytrf_aa_2stage	subroutine	11	new
+ssytrf_rk	subroutine	9	new
+ssytrf_rook	subroutine	8	new
+ssytri	subroutine	7	old new
+ssytri2	subroutine	8	new
+ssytri2x	subroutine	8	new
+ssytri_3	subroutine	9	new
+ssytri_3x	subroutine	9	new
+ssytri_rook	subroutine	7	new
+ssytrs	subroutine	9	old new
+ssytrs2	subroutine	10	new
+ssytrs_3	subroutine	10	new
+ssytrs_aa	subroutine	11	new
+ssytrs_aa_2stage	subroutine	12	new
+ssytrs_rook	subroutine	9	new
+stbcon	subroutine	11	old new
+stbrfs	subroutine	17	old new
+stbtrs	subroutine	11	old new
+stfsm	subroutine	11	old new
+stftri	subroutine	6	old new
+stfttp	subroutine	6	old new
+stfttr	subroutine	7	old new
+stgevc	subroutine	16	old new
+stgex2	subroutine	17	old new
+stgexc	subroutine	16	old new
+stgsen	subroutine	25	old new
+stgsja	subroutine	25	old new
+stgsna	subroutine	20	old new
+stgsy2	subroutine	22	old new
+stgsyl	subroutine	22	old new
+stpcon	subroutine	9	old new
+stplqt	subroutine	12	new
+stplqt2	subroutine	10	new
+stpmlqt	subroutine	17	new
+stpmqrt	subroutine	17	new
+stpqrt	subroutine	12	new
+stpqrt2	subroutine	10	new
+stprfb	subroutine	18	new
+stprfs	subroutine	15	old new
+stptri	subroutine	5	old new
+stptrs	subroutine	9	old new
+stpttf	subroutine	6	old new
+stpttr	subroutine	6	old new
+strcon	subroutine	10	old new
+strevc	subroutine	14	old new
+strevc3	subroutine	15	new
+strexc	subroutine	10	old new
+strrfs	subroutine	16	old new
+strsen	subroutine	18	old new
+strsna	subroutine	18	old new
+strsyl	subroutine	13	old new
+strsyl3	subroutine	17	new
+strti2	subroutine	6	old new
+strtri	subroutine	6	old new
+strtrs	subroutine	10	old new
+strttf	subroutine	7	old new
+strttp	subroutine	6	old new
+stzrqf	subroutine	6	old new
+stzrzf	subroutine	8	old new
+zbbcsd	subroutine	29	new
+zbdsqr	subroutine	15	old new
+zcgesv	subroutine	14	old new
+zcposv	subroutine	14	old new
+zdrscl	subroutine	4	old new
+zgbbrd	subroutine	19	old new
+zgbcon	subroutine	12	old new
+zgbequ	subroutine	12	old new
+zgbequb	subroutine	12	old new
+zgbrfs	subroutine	19	old new
+zgbsv	subroutine	10	old new
+zgbsvx	subroutine	24	old new
+zgbtf2	subroutine	8	old new
+zgbtrf	subroutine	8	old new
+zgbtrs	subroutine	11	old new
+zgebak	subroutine	10	old new
+zgebal	subroutine	8	old new
+zgebd2	subroutine	10	old new
+zgebrd	subroutine	11	old new
+zgecon	subroutine	9	old new
+zgedmd	subroutine	31	new
+zgedmdq	subroutine	35	new
+zgeequ	subroutine	10	old new
+zgeequb	subroutine	10	old new
+zgees	subroutine	15	old new
+zgeesx	subroutine	18	old new
+zgeev	subroutine	14	old new
+zgeevx	subroutine	22	old new
+zgegs	subroutine	17	old new
+zgegv	subroutine	17	old new
+zgehd2	subroutine	8	old new
+zgehrd	subroutine	9	old new
+zgejsv	subroutine	21	new
+zgelq	subroutine	9	new
+zgelq2	subroutine	7	old new
+zgelqf	subroutine	8	old new
+zgelqt	subroutine	9	new
+zgelqt3	subroutine	7	new
+zgels	subroutine	11	old new
+zgelsd	subroutine	15	old new
+zgelss	subroutine	14	old new
+zgelst	subroutine	11	new
+zgelsx	subroutine	13	old new
+zgelsy	subroutine	14	old new
+zgemlq	subroutine	14	new
+zgemlqt	subroutine	14	new
+zgemqr	subroutine	14	new
+zgemqrt	subroutine	14	new
+zgeql2	subroutine	7	old new
+zgeqlf	subroutine	8	old new
+zgeqp3	subroutine	10	old new
+zgeqp3rk	subroutine	18	new
+zgeqpf	subroutine	9	old new
+zgeqr	subroutine	9	new
+zgeqr2	subroutine	7	old new
+zgeqr2p	subroutine	7	new
+zgeqrf	subroutine	8	old new
+zgeqrfp	subroutine	8	new
+zgeqrt	subroutine	9	new
+zgeqrt2	subroutine	7	new
+zgeqrt3	subroutine	7	new
+zgerfs	subroutine	17	old new
+zgerq2	subroutine	7	old new
+zgerqf	subroutine	8	old new
+zgesc2	subroutine	7	old new
+zgesdd	subroutine	15	old new
+zgesv	subroutine	8	old new
+zgesvd	subroutine	15	old new
+zgesvdq	subroutine	22	new
+zgesvdx	subroutine	22	new
+zgesvj	subroutine	16	new
+zgesvx	subroutine	22	old new
+zgetc2	subroutine	6	old new
+zgetf2	subroutine	6	old new
+zgetrf	subroutine	6	old new
+zgetrf2	subroutine	6	new
+zgetri	subroutine	7	old new
+zgetrs	subroutine	9	old new
+zgetsls	subroutine	11	new
+zgetsqrhrt	subroutine	12	new
+zggbak	subroutine	11	old new
+zggbal	subroutine	12	old new
+zgges	subroutine	21	old new
+zgges3	subroutine	21	new
+zggesx	subroutine	26	old new
+zggev	subroutine	17	old new
+zggev3	subroutine	17	new
+zggevx	subroutine	29	old new
+zggglm	subroutine	13	old new
+zgghd3	subroutine	16	new
+zgghrd	subroutine	14	old new
+zgglse	subroutine	13	old new
+zggqrf	subroutine	12	old new
+zggrqf	subroutine	12	old new
+zggsvd	subroutine	24	old new
+zggsvd3	subroutine	25	new
+zggsvp	subroutine	25	old new
+zggsvp3	subroutine	26	new
+zgsvj0	subroutine	17	new
+zgsvj1	subroutine	18	new
+zgtcon	subroutine	11	old new
+zgtrfs	subroutine	20	old new
+zgtsv	subroutine	8	old new
+zgtsvx	subroutine	22	old new
+zgttrf	subroutine	7	old new
+zgttrs	subroutine	11	old new
+zgtts2	subroutine	10	old new
+zhb2st_kernels	subroutine	15	new
+zhbev	subroutine	12	old new
+zhbev_2stage	subroutine	13	new
+zhbevd	subroutine	16	old new
+zhbevd_2stage	subroutine	16	new
+zhbevx	subroutine	23	old new
+zhbevx_2stage	subroutine	24	new
+zhbgst	subroutine	14	old new
+zhbgv	subroutine	15	old new
+zhbgvd	subroutine	19	old new
+zhbgvx	subroutine	26	old new
+zhbtrd	subroutine	12	old new
+zhecon	subroutine	9	old new
+zhecon_3	subroutine	10	new
+zhecon_rook	subroutine	9	new
+zheequb	subroutine	9	old new
+zheev	subroutine	10	old new
+zheev_2stage	subroutine	10	new
+zheevd	subroutine	13	old new
+zheevd_2stage	subroutine	13	new
+zheevr	subroutine	23	old new
+zheevr_2stage	subroutine	23	new
+zheevx	subroutine	21	old new
+zheevx_2stage	subroutine	21	new
+zhegs2	subroutine	8	old new
+zhegst	subroutine	8	old new
+zhegv	subroutine	13	old new
+zhegv_2stage	subroutine	13	new
+zhegvd	subroutine	16	old new
+zhegvx	subroutine	24	old new
+zherfs	subroutine	17	old new
+zhesv	subroutine	11	old new
+zhesv_aa	subroutine	11	new
+zhesv_aa_2stage	subroutine	14	new
+zhesv_rk	subroutine	12	new
+zhesv_rook	subroutine	11	new
+zhesvx	subroutine	20	old new
+zheswapr	subroutine	6	new
+zhetd2	subroutine	8	old new
+zhetf2	subroutine	6	old new
+zhetf2_rk	subroutine	7	new
+zhetf2_rook	subroutine	6	new
+zhetrd	subroutine	10	old new
+zhetrd_2stage	subroutine	13	new
+zhetrd_hb2st	subroutine	14	new
+zhetrd_he2hb	subroutine	11	new
+zhetrf	subroutine	8	old new
+zhetrf_aa	subroutine	8	new
+zhetrf_aa_2stage	subroutine	11	new
+zhetrf_rk	subroutine	9	new
+zhetrf_rook	subroutine	8	new
+zhetri	subroutine	7	old new
+zhetri2	subroutine	8	new
+zhetri2x	subroutine	8	new
+zhetri_3	subroutine	9	new
+zhetri_3x	subroutine	9	new
+zhetri_rook	subroutine	7	new
+zhetrs	subroutine	9	old new
+zhetrs2	subroutine	10	new
+zhetrs_3	subroutine	10	new
+zhetrs_aa	subroutine	11	new
+zhetrs_aa_2stage	subroutine	12	new
+zhetrs_rook	subroutine	9	new
+zhfrk	subroutine	10	old new
+zhgeqz	subroutine	20	old new
+zhpcon	subroutine	8	old new
+zhpev	subroutine	10	old new
+zhpevd	subroutine	14	old new
+zhpevx	subroutine	19	old new
+zhpgst	subroutine	6	old new
+zhpgv	subroutine	12	old new
+zhpgvd	subroutine	16	old new
+zhpgvx	subroutine	21	old new
+zhprfs	subroutine	15	old new
+zhpsv	subroutine	8	old new
+zhpsvx	subroutine	17	old new
+zhptrd	subroutine	7	old new
+zhptrf	subroutine	5	old new
+zhptri	subroutine	6	old new
+zhptrs	subroutine	8	old new
+zhsein	subroutine	19	old new
+zhseqr	subroutine	13	old new
+zla_gbamv	subroutine	13	new
+zla_gbrcond_c	double	14	new
+zla_gbrcond_x	double	13	new
+zla_gbrpvgrw	double	8	new
+zla_geamv	subroutine	11	new
+zla_gercond_c	double	12	new
+zla_gercond_x	double	11	new
+zla_gerpvgrw	double	6	new
+zla_heamv	subroutine	10	new
+zla_hercond_c	double	12	new
+zla_hercond_x	double	11	new
+zla_herpvgrw	double	9	new
+zla_lin_berr	subroutine	6	new
+zla_porcond_c	double	11	new
+zla_porcond_x	double	10	new
+zla_porpvgrw	double	7	new
+zla_syamv	subroutine	10	new
+zla_syrcond_c	double	12	new
+zla_syrcond_x	double	11	new
+zla_syrpvgrw	double	9	new
+zla_wwaddw	subroutine	4	new
+zlabrd	subroutine	13	old new
+zlacgv	subroutine	3	old new
+zlacn2	subroutine	6	old new
+zlacon	subroutine	5	old new
+zlacp2	subroutine	7	old new
+zlacpy	subroutine	7	old new
+zlacrm	subroutine	9	old new
+zlacrt	subroutine	7	old new
+zladiv	complex	3	old new
+zlaed0	subroutine	11	old new
+zlaed7	subroutine	22	old new
+zlaed8	subroutine	21	old new
+zlaein	subroutine	13	old new
+zlaesy	subroutine	8	old new
+zlaev2	subroutine	7	old new
+zlag2c	subroutine	7	old new
+zlags2	subroutine	13	old new
+zlagtm	subroutine	12	old new
+zlahef	subroutine	10	old new
+zlahef_aa	subroutine	10	new
+zlahef_rk	subroutine	11	new
+zlahef_rook	subroutine	10	new
+zlahqr	subroutine	13	old new
+zlahr2	subroutine	10	old new
+zlahrd	subroutine	10	old new
+zlaic1	subroutine	9	old new
+zlals0	subroutine	24	old new
+zlalsa	subroutine	26	old new
+zlalsd	subroutine	14	old new
+zlamswlq	subroutine	16	new
+zlamtsqr	subroutine	16	new
+zlangb	double	7	old new
+zlange	double	6	old new
+zlangt	double	5	old new
+zlanhb	double	7	old new
+zlanhe	double	6	old new
+zlanhf	double	6	old new
+zlanhp	double	5	old new
+zlanhs	double	5	old new
+zlanht	double	4	old new
+zlansb	double	7	old new
+zlansp	double	5	old new
+zlansy	double	6	old new
+zlantb	double	8	old new
+zlantp	double	6	old new
+zlantr	double	8	old new
+zlapll	subroutine	6	old new
+zlapmr	subroutine	6	new
+zlapmt	subroutine	6	old new
+zlaqgb	subroutine	12	old new
+zlaqge	subroutine	10	old new
+zlaqhb	subroutine	9	old new
+zlaqhe	subroutine	8	old new
+zlaqhp	subroutine	7	old new
+zlaqp2	subroutine	10	old new
+zlaqp2rk	subroutine	20	new
+zlaqp3rk	subroutine	24	new
+zlaqps	subroutine	14	old new
+zlaqr0	subroutine	15	old new
+zlaqr1	subroutine	6	old new
+zlaqr2	subroutine	25	old new
+zlaqr3	subroutine	25	old new
+zlaqr4	subroutine	15	old new
+zlaqr5	subroutine	24	old new
+zlaqsb	subroutine	9	old new
+zlaqsp	subroutine	7	old new
+zlaqsy	subroutine	8	old new
+zlar1v	subroutine	21	old new
+zlar2v	subroutine	8	old new
+zlarcm	subroutine	9	old new
+zlarf	subroutine	9	old new
+zlarfb	subroutine	15	old new
+zlarfb_gett	subroutine	12	new
+zlarfg	subroutine	5	old new
+zlarfgp	subroutine	5	new
+zlarfp	subroutine	5	old new
+zlarft	subroutine	9	old new
+zlarft_lvl2_	subroutine	9	-
+zlarfx	subroutine	8	old new
+zlarfy	subroutine	8	new
+zlargv	subroutine	7	old new
+zlarnv	subroutine	4	old new
+zlarrv	subroutine	25	old new
+zlarscl2	subroutine	5	old new
+zlartg	subroutine	5	old new
+zlartv	subroutine	8	old new
+zlarz	subroutine	10	old new
+zlarzb	subroutine	16	old new
+zlarzt	subroutine	9	old new
+zlascl	subroutine	10	old new
+zlascl2	subroutine	5	old new
+zlaset	subroutine	7	old new
+zlasr	subroutine	9	old new
+zlassq	subroutine	5	old new
+zlaswlq	subroutine	11	new
+zlaswp	subroutine	7	old new
+zlasyf	subroutine	10	old new
+zlasyf_aa	subroutine	10	new
+zlasyf_rk	subroutine	11	new
+zlasyf_rook	subroutine	10	new
+zlat2c	subroutine	7	old new
+zlatbs	subroutine	12	old new
+zlatdf	subroutine	9	old new
+zlatps	subroutine	10	old new
+zlatrd	subroutine	9	old new
+zlatrs	subroutine	11	old new
+zlatrs3	subroutine	15	new
+zlatrz	subroutine	7	old new
+zlatsqr	subroutine	11	new
+zlatzm	subroutine	10	old new
+zlaunhr_col_getrfnp	subroutine	6	new
+zlaunhr_col_getrfnp2	subroutine	6	new
+zlauu2	subroutine	5	old new
+zlauum	subroutine	5	old new
+zpbcon	subroutine	10	old new
+zpbequ	subroutine	9	old new
+zpbrfs	subroutine	17	old new
+zpbstf	subroutine	6	old new
+zpbsv	subroutine	9	old new
+zpbsvx	subroutine	21	old new
+zpbtf2	subroutine	6	old new
+zpbtrf	subroutine	6	old new
+zpbtrs	subroutine	9	old new
+zpftrf	subroutine	5	old new
+zpftri	subroutine	5	old new
+zpftrs	subroutine	8	old new
+zpocon	subroutine	9	old new
+zpoequ	subroutine	7	old new
+zpoequb	subroutine	7	old new
+zporfs	subroutine	16	old new
+zposv	subroutine	8	old new
+zposvx	subroutine	20	old new
+zpotf2	subroutine	5	old new
+zpotrf	subroutine	5	old new
+zpotrf2	subroutine	5	new
+zpotri	subroutine	5	old new
+zpotrs	subroutine	8	old new
+zppcon	subroutine	8	old new
+zppequ	subroutine	7	old new
+zpprfs	subroutine	14	old new
+zppsv	subroutine	7	old new
+zppsvx	subroutine	18	old new
+zpptrf	subroutine	4	old new
+zpptri	subroutine	4	old new
+zpptrs	subroutine	7	old new
+zpstf2	subroutine	9	old new
+zpstrf	subroutine	9	old new
+zptcon	subroutine	7	old new
+zpteqr	subroutine	8	old new
+zptrfs	subroutine	16	old new
+zptsv	subroutine	7	old new
+zptsvx	subroutine	17	old new
+zpttrf	subroutine	4	old new
+zpttrs	subroutine	8	old new
+zptts2	subroutine	7	old new
+zrot	subroutine	7	old new
+zrscl	subroutine	4	new
+zspcon	subroutine	8	old new
+zspmv	subroutine	9	old new
+zspr	subroutine	6	old new
+zsprfs	subroutine	15	old new
+zspsv	subroutine	8	old new
+zspsvx	subroutine	17	old new
+zsptrf	subroutine	5	old new
+zsptri	subroutine	6	old new
+zsptrs	subroutine	8	old new
+zstedc	subroutine	13	old new
+zstegr	subroutine	20	old new
+zstein	subroutine	13	old new
+zstemr	subroutine	21	old new
+zsteqr	subroutine	8	old new
+zsycon	subroutine	9	old new
+zsycon_3	subroutine	10	new
+zsycon_rook	subroutine	9	new
+zsyconv	subroutine	8	new
+zsyconvf	subroutine	8	new
+zsyconvf_rook	subroutine	8	new
+zsyequb	subroutine	9	old new
+zsymv	subroutine	10	old new
+zsyr	subroutine	7	old new
+zsyrfs	subroutine	17	old new
+zsysv	subroutine	11	old new
+zsysv_aa	subroutine	11	new
+zsysv_aa_2stage	subroutine	14	new
+zsysv_rk	subroutine	12	new
+zsysv_rook	subroutine	11	new
+zsysvx	subroutine	20	old new
+zsyswapr	subroutine	6	new
+zsytf2	subroutine	6	old new
+zsytf2_rk	subroutine	7	new
+zsytf2_rook	subroutine	6	new
+zsytrf	subroutine	8	old new
+zsytrf_aa	subroutine	8	new
+zsytrf_aa_2stage	subroutine	11	new
+zsytrf_rk	subroutine	9	new
+zsytrf_rook	subroutine	8	new
+zsytri	subroutine	7	old new
+zsytri2	subroutine	8	new
+zsytri2x	subroutine	8	new
+zsytri_3	subroutine	9	new
+zsytri_3x	subroutine	9	new
+zsytri_rook	subroutine	7	new
+zsytrs	subroutine	9	old new
+zsytrs2	subroutine	10	new
+zsytrs_3	subroutine	10	new
+zsytrs_aa	subroutine	11	new
+zsytrs_aa_2stage	subroutine	12	new
+zsytrs_rook	subroutine	9	new
+ztbcon	subroutine	11	old new
+ztbrfs	subroutine	17	old new
+ztbtrs	subroutine	11	old new
+ztfsm	subroutine	11	old new
+ztftri	subroutine	6	old new
+ztfttp	subroutine	6	old new
+ztfttr	subroutine	7	old new
+ztgevc	subroutine	17	old new
+ztgex2	subroutine	13	old new
+ztgexc	subroutine	14	old new
+ztgsen	subroutine	24	old new
+ztgsja	subroutine	25	old new
+ztgsna	subroutine	20	old new
+ztgsy2	subroutine	20	old new
+ztgsyl	subroutine	22	old new
+ztpcon	subroutine	9	old new
+ztplqt	subroutine	12	new
+ztplqt2	subroutine	10	new
+ztpmlqt	subroutine	17	new
+ztpmqrt	subroutine	17	new
+ztpqrt	subroutine	12	new
+ztpqrt2	subroutine	10	new
+ztprfb	subroutine	18	new
+ztprfs	subroutine	15	old new
+ztptri	subroutine	5	old new
+ztptrs	subroutine	9	old new
+ztpttf	subroutine	6	old new
+ztpttr	subroutine	6	old new
+ztrcon	subroutine	10	old new
+ztrevc	subroutine	15	old new
+ztrevc3	subroutine	17	new
+ztrexc	subroutine	9	old new
+ztrrfs	subroutine	16	old new
+ztrsen	subroutine	15	old new
+ztrsna	subroutine	18	old new
+ztrsyl	subroutine	13	old new
+ztrsyl3	subroutine	15	new
+ztrti2	subroutine	6	old new
+ztrtri	subroutine	6	old new
+ztrtrs	subroutine	10	old new
+ztrttf	subroutine	7	old new
+ztrttp	subroutine	6	old new
+ztzrqf	subroutine	6	old new
+ztzrzf	subroutine	8	old new
+zunbdb	subroutine	22	new
+zunbdb1	subroutine	15	new
+zunbdb2	subroutine	15	new
+zunbdb3	subroutine	15	new
+zunbdb4	subroutine	16	new
+zunbdb5	subroutine	14	new
+zunbdb6	subroutine	14	new
+zuncsd	subroutine	32	new
+zuncsd2by1	subroutine	23	new
+zung2l	subroutine	8	old new
+zung2r	subroutine	8	old new
+zungbr	subroutine	10	old new
+zunghr	subroutine	9	old new
+zungl2	subroutine	8	old new
+zunglq	subroutine	9	old new
+zungql	subroutine	9	old new
+zungqr	subroutine	9	old new
+zungr2	subroutine	8	old new
+zungrq	subroutine	9	old new
+zungtr	subroutine	8	old new
+zungtsqr	subroutine	11	new
+zungtsqr_row	subroutine	11	new
+zunhr_col	subroutine	9	new
+zunm22	subroutine	13	new
+zunm2l	subroutine	12	old new
+zunm2r	subroutine	12	old new
+zunmbr	subroutine	14	old new
+zunmhr	subroutine	14	old new
+zunml2	subroutine	12	old new
+zunmlq	subroutine	13	old new
+zunmql	subroutine	13	old new
+zunmqr	subroutine	13	old new
+zunmr2	subroutine	12	old new
+zunmr3	subroutine	13	old new
+zunmrq	subroutine	13	old new
+zunmrz	subroutine	14	old new
+zunmtr	subroutine	13	old new
+zupgtr	subroutine	8	old new
+zupmtr	subroutine	11	old new

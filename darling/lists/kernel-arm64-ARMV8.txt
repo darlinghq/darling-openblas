@@ -1,0 +1,519 @@
+# Written by darling/tools/import-upstream.py
+# flags: 
+camax_k	kernel/arm64/zamax.S	USE_ABS COMPLEX
+camin_k	kernel/arm/zamin.c	USE_ABS USE_MIN COMPLEX
+casum_k	kernel/arm64/casum.S	COMPLEX
+caxpby_k	kernel/arm/zaxpby.c	COMPLEX
+caxpy_k	kernel/arm64/zaxpy.S	COMPLEX
+caxpyc_k	kernel/arm64/zaxpy.S	CONJ COMPLEX
+ccopy_k	kernel/arm64/copy.S	C_INTERFACE COMPLEX
+cdotc_k	kernel/arm64/zdot.S	CONJ COMPLEX
+cdotu_k	kernel/arm64/zdot.S	COMPLEX
+cgeadd_k	kernel/generic/zgeadd.c	COMPLEX
+cgemm_beta	kernel/generic/zgemm_beta.c	COMPLEX
+cgemm_incopy	kernel/generic/zgemm_ncopy_8.c	COMPLEX COMPLEX
+cgemm_itcopy	kernel/generic/zgemm_tcopy_8.c	COMPLEX COMPLEX
+cgemm_kernel_b	kernel/arm64/cgemm_kernel_8x4.S	CC COMPLEX
+cgemm_kernel_l	kernel/arm64/cgemm_kernel_8x4.S	CN COMPLEX
+cgemm_kernel_n	kernel/arm64/cgemm_kernel_8x4.S	NN COMPLEX
+cgemm_kernel_r	kernel/arm64/cgemm_kernel_8x4.S	NC COMPLEX
+cgemm_oncopy	kernel/generic/zgemm_ncopy_4.c	COMPLEX COMPLEX
+cgemm_otcopy	kernel/generic/zgemm_tcopy_4.c	COMPLEX COMPLEX
+cgemm_small_kernel_b0_cc	kernel/generic/zgemm_small_matrix_kernel_tt.c	CC B0 COMPLEX
+cgemm_small_kernel_b0_cn	kernel/generic/zgemm_small_matrix_kernel_tn.c	CN B0 COMPLEX
+cgemm_small_kernel_b0_cr	kernel/generic/zgemm_small_matrix_kernel_tn.c	B0 CR=CR COMPLEX
+cgemm_small_kernel_b0_ct	kernel/generic/zgemm_small_matrix_kernel_tt.c	CT B0 COMPLEX
+cgemm_small_kernel_b0_nc	kernel/generic/zgemm_small_matrix_kernel_nt.c	NC B0 COMPLEX
+cgemm_small_kernel_b0_nn	kernel/generic/zgemm_small_matrix_kernel_nn.c	NN B0 COMPLEX
+cgemm_small_kernel_b0_nr	kernel/generic/zgemm_small_matrix_kernel_nn.c	NR B0 COMPLEX
+cgemm_small_kernel_b0_nt	kernel/generic/zgemm_small_matrix_kernel_nt.c	NT B0 COMPLEX
+cgemm_small_kernel_b0_rc	kernel/generic/zgemm_small_matrix_kernel_nt.c	B0 RC=RC COMPLEX
+cgemm_small_kernel_b0_rn	kernel/generic/zgemm_small_matrix_kernel_nn.c	RN B0 COMPLEX
+cgemm_small_kernel_b0_rr	kernel/generic/zgemm_small_matrix_kernel_nn.c	RR B0 COMPLEX
+cgemm_small_kernel_b0_rt	kernel/generic/zgemm_small_matrix_kernel_nt.c	RT B0 COMPLEX
+cgemm_small_kernel_b0_tc	kernel/generic/zgemm_small_matrix_kernel_tt.c	TC B0 COMPLEX
+cgemm_small_kernel_b0_tn	kernel/generic/zgemm_small_matrix_kernel_tn.c	TN B0 COMPLEX
+cgemm_small_kernel_b0_tr	kernel/generic/zgemm_small_matrix_kernel_tn.c	TR B0 COMPLEX
+cgemm_small_kernel_b0_tt	kernel/generic/zgemm_small_matrix_kernel_tt.c	TT B0 COMPLEX
+cgemm_small_kernel_cc	kernel/generic/zgemm_small_matrix_kernel_tt.c	CC COMPLEX
+cgemm_small_kernel_cn	kernel/generic/zgemm_small_matrix_kernel_tn.c	CN COMPLEX
+cgemm_small_kernel_cr	kernel/generic/zgemm_small_matrix_kernel_tn.c	CR=CR COMPLEX
+cgemm_small_kernel_ct	kernel/generic/zgemm_small_matrix_kernel_tt.c	CT COMPLEX
+cgemm_small_kernel_nc	kernel/generic/zgemm_small_matrix_kernel_nt.c	NC COMPLEX
+cgemm_small_kernel_nn	kernel/generic/zgemm_small_matrix_kernel_nn.c	NN COMPLEX
+cgemm_small_kernel_nr	kernel/generic/zgemm_small_matrix_kernel_nn.c	NR COMPLEX
+cgemm_small_kernel_nt	kernel/generic/zgemm_small_matrix_kernel_nt.c	NT COMPLEX
+cgemm_small_kernel_rc	kernel/generic/zgemm_small_matrix_kernel_nt.c	RC=RC COMPLEX
+cgemm_small_kernel_rn	kernel/generic/zgemm_small_matrix_kernel_nn.c	RN COMPLEX
+cgemm_small_kernel_rr	kernel/generic/zgemm_small_matrix_kernel_nn.c	RR COMPLEX
+cgemm_small_kernel_rt	kernel/generic/zgemm_small_matrix_kernel_nt.c	RT COMPLEX
+cgemm_small_kernel_tc	kernel/generic/zgemm_small_matrix_kernel_tt.c	TC COMPLEX
+cgemm_small_kernel_tn	kernel/generic/zgemm_small_matrix_kernel_tn.c	TN COMPLEX
+cgemm_small_kernel_tr	kernel/generic/zgemm_small_matrix_kernel_tn.c	TR COMPLEX
+cgemm_small_kernel_tt	kernel/generic/zgemm_small_matrix_kernel_tt.c	TT COMPLEX
+cgemm_small_matrix_permit	kernel/generic/zgemm_small_matrix_permit.c	COMPLEX
+cgemv_c	kernel/arm64/zgemv_t.S	CONJ TRANSA COMPLEX
+cgemv_d	kernel/arm64/zgemv_t.S	XCONJ CONJ TRANSA COMPLEX
+cgemv_n	kernel/arm64/zgemv_n.S	COMPLEX
+cgemv_o	kernel/arm64/zgemv_n.S	XCONJ COMPLEX
+cgemv_r	kernel/arm64/zgemv_n.S	CONJ COMPLEX
+cgemv_s	kernel/arm64/zgemv_n.S	XCONJ CONJ COMPLEX
+cgemv_t	kernel/arm64/zgemv_t.S	TRANSA COMPLEX
+cgemv_u	kernel/arm64/zgemv_t.S	XCONJ TRANSA COMPLEX
+cger_k	kernel/generic/zger.c	COMPLEX
+cgerc_k	kernel/generic/zger.c	CONJ COMPLEX
+cgerd_k	kernel/generic/zger.c	CONJ XCONJ COMPLEX
+cgeru_k	kernel/generic/zger.c	COMPLEX
+cgerv_k	kernel/generic/zger.c	XCONJ COMPLEX
+chemm_iltcopy	kernel/generic/zhemm_ltcopy_8.c	LOWER COMPLEX
+chemm_iutcopy	kernel/generic/zhemm_utcopy_8.c	COMPLEX
+chemm_oltcopy	kernel/generic/zhemm_ltcopy_4.c	OUTER LOWER COMPLEX
+chemm_outcopy	kernel/generic/zhemm_utcopy_4.c	OUTER COMPLEX
+chemv_L	kernel/generic/zhemv_k.c	HEMV LOWER COMPLEX
+chemv_M	kernel/generic/zhemv_k.c	HEMV HEMVREV LOWER COMPLEX
+chemv_U	kernel/generic/zhemv_k.c	HEMV COMPLEX
+chemv_V	kernel/generic/zhemv_k.c	HEMV HEMVREV COMPLEX
+cimatcopy_k_cn	kernel/generic/zimatcopy_cn.c	COMPLEX
+cimatcopy_k_cnc	kernel/generic/zimatcopy_cnc.c	CONJ COMPLEX
+cimatcopy_k_ct	kernel/generic/zimatcopy_ct.c	COMPLEX
+cimatcopy_k_ctc	kernel/generic/zimatcopy_ctc.c	CONJ COMPLEX
+cimatcopy_k_rn	kernel/generic/zimatcopy_rn.c	ROWM COMPLEX
+cimatcopy_k_rnc	kernel/generic/zimatcopy_rnc.c	CONJ ROWM COMPLEX
+cimatcopy_k_rt	kernel/generic/zimatcopy_rt.c	ROWM COMPLEX
+cimatcopy_k_rtc	kernel/generic/zimatcopy_rtc.c	CONJ ROWM COMPLEX
+claswp_ncopy	kernel/generic/laswp_ncopy_4.c	COMPLEX
+cneg_tcopy	kernel/generic/neg_tcopy_8.c	COMPLEX
+cnrm2_k	kernel/arm64/znrm2.S	COMPLEX
+comatcopy_k_cn	kernel/arm/zomatcopy_cn.c	COMPLEX
+comatcopy_k_cnc	kernel/arm/zomatcopy_cnc.c	CONJ COMPLEX
+comatcopy_k_ct	kernel/arm/zomatcopy_ct.c	COMPLEX
+comatcopy_k_ctc	kernel/arm/zomatcopy_ctc.c	CONJ COMPLEX
+comatcopy_k_rn	kernel/arm/zomatcopy_rn.c	ROWM COMPLEX
+comatcopy_k_rnc	kernel/arm/zomatcopy_rnc.c	CONJ ROWM COMPLEX
+comatcopy_k_rt	kernel/arm/zomatcopy_rt.c	ROWM COMPLEX
+comatcopy_k_rtc	kernel/arm/zomatcopy_rtc.c	CONJ ROWM COMPLEX
+crot_k	kernel/arm64/zrot.S	COMPLEX
+cscal_k	kernel/arm64/zscal.S	COMPLEX
+csrot_k	kernel/arm64/zrot.S	COMPLEX
+csum_k	kernel/arm64/csum.S	COMPLEX
+cswap_k	kernel/arm64/swap.S	COMPLEX
+csymm_iltcopy	kernel/generic/zsymm_lcopy_8.c	LOWER COMPLEX
+csymm_iutcopy	kernel/generic/zsymm_ucopy_8.c	COMPLEX
+csymm_oltcopy	kernel/generic/zsymm_lcopy_4.c	LOWER OUTER COMPLEX
+csymm_outcopy	kernel/generic/zsymm_ucopy_4.c	OUTER COMPLEX
+csymv_L	kernel/generic/zsymv_k.c	LOWER COMPLEX
+csymv_U	kernel/generic/zsymv_k.c	COMPLEX
+ctrmm_ilnncopy	kernel/generic/ztrmm_lncopy_8.c	LOWER COMPLEX
+ctrmm_ilnucopy	kernel/generic/ztrmm_lncopy_8.c	LOWER UNIT COMPLEX
+ctrmm_iltncopy	kernel/generic/ztrmm_ltcopy_8.c	LOWER COMPLEX
+ctrmm_iltucopy	kernel/generic/ztrmm_ltcopy_8.c	LOWER UNIT COMPLEX
+ctrmm_iunncopy	kernel/generic/ztrmm_uncopy_8.c	COMPLEX
+ctrmm_iunucopy	kernel/generic/ztrmm_uncopy_8.c	UNIT COMPLEX
+ctrmm_iutncopy	kernel/generic/ztrmm_utcopy_8.c	COMPLEX
+ctrmm_iutucopy	kernel/generic/ztrmm_utcopy_8.c	UNIT COMPLEX
+ctrmm_kernel_LC	kernel/arm64/ctrmm_kernel_8x4.S	TRMMKERNEL LEFT TRANSA CONJ CN COMPLEX
+ctrmm_kernel_LN	kernel/arm64/ctrmm_kernel_8x4.S	TRMMKERNEL LEFT NN COMPLEX
+ctrmm_kernel_LR	kernel/arm64/ctrmm_kernel_8x4.S	TRMMKERNEL LEFT CONJ CN COMPLEX
+ctrmm_kernel_LT	kernel/arm64/ctrmm_kernel_8x4.S	TRMMKERNEL LEFT TRANSA NN COMPLEX
+ctrmm_kernel_RC	kernel/arm64/ctrmm_kernel_8x4.S	TRMMKERNEL TRANSA CONJ NC COMPLEX
+ctrmm_kernel_RN	kernel/arm64/ctrmm_kernel_8x4.S	TRMMKERNEL NN COMPLEX
+ctrmm_kernel_RR	kernel/arm64/ctrmm_kernel_8x4.S	TRMMKERNEL CONJ NC COMPLEX
+ctrmm_kernel_RT	kernel/arm64/ctrmm_kernel_8x4.S	TRMMKERNEL TRANSA NN COMPLEX
+ctrmm_olnncopy	kernel/generic/ztrmm_lncopy_4.c	OUTER LOWER COMPLEX
+ctrmm_olnucopy	kernel/generic/ztrmm_lncopy_4.c	OUTER LOWER UNIT COMPLEX
+ctrmm_oltncopy	kernel/generic/ztrmm_ltcopy_4.c	OUTER LOWER COMPLEX
+ctrmm_oltucopy	kernel/generic/ztrmm_ltcopy_4.c	OUTER LOWER UNIT COMPLEX
+ctrmm_ounncopy	kernel/generic/ztrmm_uncopy_4.c	OUTER COMPLEX
+ctrmm_ounucopy	kernel/generic/ztrmm_uncopy_4.c	OUTER UNIT COMPLEX
+ctrmm_outncopy	kernel/generic/ztrmm_utcopy_4.c	OUTER COMPLEX
+ctrmm_outucopy	kernel/generic/ztrmm_utcopy_4.c	OUTER UNIT COMPLEX
+ctrsm_ilnncopy	kernel/generic/ztrsm_lncopy_8.c	LOWER COMPLEX
+ctrsm_ilnucopy	kernel/generic/ztrsm_lncopy_8.c	LOWER UNIT COMPLEX
+ctrsm_iltncopy	kernel/generic/ztrsm_ltcopy_8.c	LOWER COMPLEX
+ctrsm_iltucopy	kernel/generic/ztrsm_ltcopy_8.c	LOWER UNIT COMPLEX
+ctrsm_iunncopy	kernel/generic/ztrsm_uncopy_8.c	COMPLEX
+ctrsm_iunucopy	kernel/generic/ztrsm_uncopy_8.c	UNIT COMPLEX
+ctrsm_iutncopy	kernel/generic/ztrsm_utcopy_8.c	COMPLEX
+ctrsm_iutucopy	kernel/generic/ztrsm_utcopy_8.c	UNIT COMPLEX
+ctrsm_kernel_LC	kernel/generic/trsm_kernel_LT.c	LT TRSMKERNEL CONJ COMPLEX
+ctrsm_kernel_LN	kernel/generic/trsm_kernel_LN.c	UPPER LN TRSMKERNEL COMPLEX
+ctrsm_kernel_LR	kernel/generic/trsm_kernel_LN.c	UPPER LN TRSMKERNEL CONJ COMPLEX
+ctrsm_kernel_LT	kernel/generic/trsm_kernel_LT.c	LT TRSMKERNEL COMPLEX
+ctrsm_kernel_RC	kernel/generic/trsm_kernel_RT.c	RT TRSMKERNEL CONJ COMPLEX
+ctrsm_kernel_RN	kernel/generic/trsm_kernel_RN.c	UPPER RN TRSMKERNEL COMPLEX
+ctrsm_kernel_RR	kernel/generic/trsm_kernel_RN.c	UPPER RN TRSMKERNEL CONJ COMPLEX
+ctrsm_kernel_RT	kernel/generic/trsm_kernel_RT.c	RT TRSMKERNEL COMPLEX
+ctrsm_olnncopy	kernel/generic/ztrsm_lncopy_4.c	OUTER LOWER COMPLEX
+ctrsm_olnucopy	kernel/generic/ztrsm_lncopy_4.c	OUTER LOWER UNIT COMPLEX
+ctrsm_oltncopy	kernel/generic/ztrsm_ltcopy_4.c	OUTER LOWER COMPLEX
+ctrsm_oltucopy	kernel/generic/ztrsm_ltcopy_4.c	OUTER LOWER UNIT COMPLEX
+ctrsm_ounncopy	kernel/generic/ztrsm_uncopy_4.c	OUTER COMPLEX
+ctrsm_ounucopy	kernel/generic/ztrsm_uncopy_4.c	OUTER UNIT COMPLEX
+ctrsm_outncopy	kernel/generic/ztrsm_utcopy_4.c	OUTER COMPLEX
+ctrsm_outucopy	kernel/generic/ztrsm_utcopy_4.c	OUTER UNIT COMPLEX
+damax_k	kernel/arm64/amax.S	USE_ABS DOUBLE
+damin_k	kernel/arm/amin.c	USE_ABS USE_MIN DOUBLE
+dasum_k	kernel/arm64/asum.S	DOUBLE
+daxpby_k	kernel/arm/axpby.c	DOUBLE
+daxpy_k	kernel/arm64/axpy.S	DOUBLE
+dcabs1	kernel/generic/cabs.c	DOUBLE COMPLEX F_INTERFACE
+dcopy_k	kernel/arm64/copy.S	C_INTERFACE DOUBLE
+ddot_k	kernel/arm64/dot.S	DOUBLE
+dgeadd_k	kernel/generic/geadd.c	DOUBLE
+dgemm_beta	kernel/arm64/dgemm_beta.S	DOUBLE
+dgemm_incopy	kernel/arm64/dgemm_ncopy_8.S	DOUBLE DOUBLE
+dgemm_itcopy	kernel/arm64/dgemm_tcopy_8.S	DOUBLE DOUBLE
+dgemm_kernel	kernel/arm64/dgemm_kernel_8x4.S	DOUBLE
+dgemm_oncopy	kernel/arm64/dgemm_ncopy_4.S	DOUBLE DOUBLE
+dgemm_otcopy	kernel/arm64/dgemm_tcopy_4.S	DOUBLE DOUBLE
+dgemm_small_kernel_b0_nn	kernel/generic/gemm_small_matrix_kernel_nn.c	B0 DOUBLE
+dgemm_small_kernel_b0_nt	kernel/generic/gemm_small_matrix_kernel_nt.c	B0 DOUBLE
+dgemm_small_kernel_b0_tn	kernel/generic/gemm_small_matrix_kernel_tn.c	B0 DOUBLE
+dgemm_small_kernel_b0_tt	kernel/generic/gemm_small_matrix_kernel_tt.c	B0 DOUBLE
+dgemm_small_kernel_nn	kernel/generic/gemm_small_matrix_kernel_nn.c	DOUBLE
+dgemm_small_kernel_nt	kernel/generic/gemm_small_matrix_kernel_nt.c	DOUBLE
+dgemm_small_kernel_tn	kernel/generic/gemm_small_matrix_kernel_tn.c	DOUBLE
+dgemm_small_kernel_tt	kernel/generic/gemm_small_matrix_kernel_tt.c	DOUBLE
+dgemm_small_matrix_permit	kernel/generic/gemm_small_matrix_permit.c	DOUBLE
+dgemv_n	kernel/arm64/gemv_n.S	DOUBLE
+dgemv_t	kernel/arm64/gemv_t.S	TRANS DOUBLE
+dger_k	kernel/generic/ger.c	DOUBLE
+dimatcopy_k_cn	kernel/generic/imatcopy_cn.c	DOUBLE
+dimatcopy_k_ct	kernel/generic/imatcopy_ct.c	DOUBLE
+dimatcopy_k_rn	kernel/generic/imatcopy_rn.c	ROWM DOUBLE
+dimatcopy_k_rt	kernel/generic/imatcopy_rt.c	ROWM DOUBLE
+dlaswp_ncopy	kernel/generic/laswp_ncopy_4.c	DOUBLE
+dmax_k	kernel/arm/max.c	DOUBLE
+dmin_k	kernel/arm/min.c	USE_MIN DOUBLE
+dneg_tcopy	kernel/generic/neg_tcopy_8.c	DOUBLE
+dnrm2_k	kernel/arm64/nrm2.S	DOUBLE
+domatcopy_k_cn	kernel/arm/omatcopy_cn.c	DOUBLE
+domatcopy_k_ct	kernel/arm64/omatcopy_ct_neon.c	DOUBLE
+domatcopy_k_rn	kernel/arm/omatcopy_rn.c	ROWM DOUBLE
+domatcopy_k_rt	kernel/arm64/omatcopy_rt_neon.c	ROWM DOUBLE
+drot_k	kernel/arm64/rot.S	DOUBLE
+drotm_k	kernel/generic/rotm.c	DOUBLE
+dscal_k	kernel/arm64/scal.S	DOUBLE
+dsdot_k	kernel/arm64/dot.S	DSDOT
+dsum_k	kernel/arm64/sum.S	DOUBLE
+dswap_k	kernel/arm64/swap.S	DOUBLE
+dsymm_iltcopy	kernel/generic/symm_lcopy_8.c	LOWER DOUBLE
+dsymm_iutcopy	kernel/generic/symm_ucopy_8.c	DOUBLE
+dsymm_oltcopy	kernel/generic/symm_lcopy_4.c	LOWER OUTER DOUBLE
+dsymm_outcopy	kernel/generic/symm_ucopy_4.c	OUTER DOUBLE
+dsymv_L	kernel/generic/symv_k.c	LOWER DOUBLE
+dsymv_U	kernel/generic/symv_k.c	DOUBLE
+dtrmm_ilnncopy	kernel/generic/trmm_lncopy_8.c	LOWER DOUBLE
+dtrmm_ilnucopy	kernel/generic/trmm_lncopy_8.c	LOWER UNIT DOUBLE
+dtrmm_iltncopy	kernel/generic/trmm_ltcopy_8.c	LOWER DOUBLE
+dtrmm_iltucopy	kernel/generic/trmm_ltcopy_8.c	LOWER UNIT DOUBLE
+dtrmm_iunncopy	kernel/generic/trmm_uncopy_8.c	DOUBLE
+dtrmm_iunucopy	kernel/generic/trmm_uncopy_8.c	UNIT DOUBLE
+dtrmm_iutncopy	kernel/generic/trmm_utcopy_8.c	DOUBLE
+dtrmm_iutucopy	kernel/generic/trmm_utcopy_8.c	UNIT DOUBLE
+dtrmm_kernel_LN	kernel/arm64/dtrmm_kernel_8x4.S	LEFT TRMMKERNEL DOUBLE
+dtrmm_kernel_LT	kernel/arm64/dtrmm_kernel_8x4.S	LEFT TRANSA TRMMKERNEL DOUBLE
+dtrmm_kernel_RN	kernel/arm64/dtrmm_kernel_8x4.S	TRMMKERNEL DOUBLE
+dtrmm_kernel_RT	kernel/arm64/dtrmm_kernel_8x4.S	TRANSA TRMMKERNEL DOUBLE
+dtrmm_olnncopy	kernel/generic/trmm_lncopy_4.c	OUTER LOWER DOUBLE
+dtrmm_olnucopy	kernel/generic/trmm_lncopy_4.c	OUTER LOWER UNIT DOUBLE
+dtrmm_oltncopy	kernel/generic/trmm_ltcopy_4.c	OUTER LOWER DOUBLE
+dtrmm_oltucopy	kernel/generic/trmm_ltcopy_4.c	OUTER LOWER UNIT DOUBLE
+dtrmm_ounncopy	kernel/generic/trmm_uncopy_4.c	OUTER DOUBLE
+dtrmm_ounucopy	kernel/generic/trmm_uncopy_4.c	OUTER UNIT DOUBLE
+dtrmm_outncopy	kernel/generic/trmm_utcopy_4.c	OUTER DOUBLE
+dtrmm_outucopy	kernel/generic/trmm_utcopy_4.c	OUTER UNIT DOUBLE
+dtrsm_ilnncopy	kernel/generic/trsm_lncopy_8.c	LOWER DOUBLE
+dtrsm_ilnucopy	kernel/generic/trsm_lncopy_8.c	LOWER UNIT DOUBLE
+dtrsm_iltncopy	kernel/generic/trsm_ltcopy_8.c	LOWER DOUBLE
+dtrsm_iltucopy	kernel/generic/trsm_ltcopy_8.c	LOWER UNIT DOUBLE
+dtrsm_iunncopy	kernel/generic/trsm_uncopy_8.c	DOUBLE
+dtrsm_iunucopy	kernel/generic/trsm_uncopy_8.c	UNIT DOUBLE
+dtrsm_iutncopy	kernel/generic/trsm_utcopy_8.c	DOUBLE
+dtrsm_iutucopy	kernel/generic/trsm_utcopy_8.c	UNIT DOUBLE
+dtrsm_kernel_LN	kernel/generic/trsm_kernel_LN.c	UPPER LN TRSMKERNEL DOUBLE
+dtrsm_kernel_LT	kernel/generic/trsm_kernel_LT.c	LT TRSMKERNEL DOUBLE
+dtrsm_kernel_RN	kernel/generic/trsm_kernel_RN.c	UPPER RN TRSMKERNEL DOUBLE
+dtrsm_kernel_RT	kernel/generic/trsm_kernel_RT.c	RT TRSMKERNEL DOUBLE
+dtrsm_olnncopy	kernel/generic/trsm_lncopy_4.c	OUTER LOWER DOUBLE
+dtrsm_olnucopy	kernel/generic/trsm_lncopy_4.c	OUTER LOWER UNIT DOUBLE
+dtrsm_oltncopy	kernel/generic/trsm_ltcopy_4.c	OUTER LOWER DOUBLE
+dtrsm_oltucopy	kernel/generic/trsm_ltcopy_4.c	OUTER LOWER UNIT DOUBLE
+dtrsm_ounncopy	kernel/generic/trsm_uncopy_4.c	OUTER DOUBLE
+dtrsm_ounucopy	kernel/generic/trsm_uncopy_4.c	OUTER UNIT DOUBLE
+dtrsm_outncopy	kernel/generic/trsm_utcopy_4.c	OUTER DOUBLE
+dtrsm_outucopy	kernel/generic/trsm_utcopy_4.c	OUTER UNIT DOUBLE
+icamax_k	kernel/arm64/izamax.S	USE_ABS COMPLEX
+icamin_k	kernel/arm/izamin.c	USE_ABS USE_MIN COMPLEX
+idamax_k	kernel/arm64/iamax.S	USE_ABS DOUBLE
+idamin_k	kernel/arm/iamin.c	USE_ABS USE_MIN DOUBLE
+idmax_k	kernel/arm/imax.c	DOUBLE
+idmin_k	kernel/arm/imin.c	USE_MIN DOUBLE
+isamax_k	kernel/arm64/iamax.S	USE_ABS
+isamin_k	kernel/arm/iamin.c	USE_ABS USE_MIN
+ismax_k	kernel/arm/imax.c	
+ismin_k	kernel/arm/imin.c	USE_MIN
+izamax_k	kernel/arm64/izamax.S	USE_ABS DOUBLE COMPLEX
+izamin_k	kernel/arm/izamin.c	USE_ABS USE_MIN DOUBLE COMPLEX
+lsame	kernel/generic/lsame.c	F_INTERFACE
+samax_k	kernel/arm64/amax.S	USE_ABS
+samin_k	kernel/arm/amin.c	USE_ABS USE_MIN
+sasum_k	kernel/arm64/asum.S	
+saxpby_k	kernel/arm/axpby.c	
+saxpy_k	kernel/arm64/axpy.S	
+scabs1	kernel/generic/cabs.c	COMPLEX F_INTERFACE
+scopy_k	kernel/arm64/copy.S	C_INTERFACE
+sdot_k	kernel/generic/dot.c	
+sdsdot_k	kernel/arm64/dot.S	DSDOT
+setparam	kernel/setparam-ref.c	
+sgeadd_k	kernel/generic/geadd.c	
+sgemm_beta	kernel/arm64/sgemm_beta.S	
+sgemm_direct	kernel/arm64/sgemm_direct_arm64_sme1.c	
+sgemm_direct_alpha_beta	kernel/arm64/sgemm_direct_alpha_beta_arm64_sme1.c	
+sgemm_direct_performant	kernel/arm64/sgemm_direct_performant.c	
+sgemm_incopy	kernel/generic/gemm_ncopy_16.c	SINGLE
+sgemm_itcopy	kernel/arm64/sgemm_tcopy_16.S	SINGLE
+sgemm_kernel	kernel/arm64/sgemm_kernel_16x4.S	
+sgemm_oncopy	kernel/arm64/sgemm_ncopy_4.S	SINGLE
+sgemm_otcopy	kernel/generic/gemm_tcopy_4.c	SINGLE
+sgemm_small_kernel_b0_nn	kernel/generic/gemm_small_matrix_kernel_nn.c	B0
+sgemm_small_kernel_b0_nt	kernel/generic/gemm_small_matrix_kernel_nt.c	B0
+sgemm_small_kernel_b0_tn	kernel/generic/gemm_small_matrix_kernel_tn.c	B0
+sgemm_small_kernel_b0_tt	kernel/generic/gemm_small_matrix_kernel_tt.c	B0
+sgemm_small_kernel_nn	kernel/generic/gemm_small_matrix_kernel_nn.c	
+sgemm_small_kernel_nt	kernel/generic/gemm_small_matrix_kernel_nt.c	
+sgemm_small_kernel_tn	kernel/generic/gemm_small_matrix_kernel_tn.c	
+sgemm_small_kernel_tt	kernel/generic/gemm_small_matrix_kernel_tt.c	
+sgemm_small_matrix_permit	kernel/generic/gemm_small_matrix_permit.c	
+sgemv_n	kernel/arm64/gemv_n.S	
+sgemv_t	kernel/arm64/gemv_t.S	TRANS
+sger_k	kernel/generic/ger.c	
+simatcopy_k_cn	kernel/generic/imatcopy_cn.c	
+simatcopy_k_ct	kernel/generic/imatcopy_ct.c	
+simatcopy_k_rn	kernel/generic/imatcopy_rn.c	ROWM
+simatcopy_k_rt	kernel/generic/imatcopy_rt.c	ROWM
+slaswp_ncopy	kernel/generic/laswp_ncopy_4.c	
+smax_k	kernel/arm/max.c	
+smin_k	kernel/arm/min.c	USE_MIN
+sneg_tcopy	kernel/generic/neg_tcopy_16.c	
+snrm2_k	kernel/arm64/nrm2.S	
+somatcopy_k_cn	kernel/arm/omatcopy_cn.c	
+somatcopy_k_ct	kernel/arm64/omatcopy_ct_neon.c	
+somatcopy_k_rn	kernel/arm/omatcopy_rn.c	ROWM
+somatcopy_k_rt	kernel/arm64/omatcopy_rt_neon.c	ROWM
+srot_k	kernel/arm64/rot.S	
+srotm_k	kernel/generic/rotm.c	
+sscal_k	kernel/arm64/scal.S	
+ssum_k	kernel/arm64/sum.S	
+sswap_k	kernel/arm64/swap.S	
+ssymm_direct_alpha_betaLL	kernel/arm64/ssymm_direct_alpha_beta_arm64_sme1.c	LEFT LOWER
+ssymm_direct_alpha_betaLU	kernel/arm64/ssymm_direct_alpha_beta_arm64_sme1.c	LEFT UPPER
+ssymm_iltcopy	kernel/generic/symm_lcopy_16.c	LOWER
+ssymm_iutcopy	kernel/generic/symm_ucopy_16.c	
+ssymm_oltcopy	kernel/generic/symm_lcopy_4.c	LOWER OUTER
+ssymm_outcopy	kernel/generic/symm_ucopy_4.c	OUTER
+ssymv_L	kernel/generic/symv_k.c	LOWER
+ssymv_U	kernel/generic/symv_k.c	
+ssyr2k_direct_alpha_betaLN	kernel/arm64/ssyr2k_direct_alpha_beta_arm64_sme1.c	
+ssyr2k_direct_alpha_betaLT	kernel/arm64/ssyr2k_direct_alpha_beta_arm64_sme1.c	TRANSA
+ssyr2k_direct_alpha_betaUN	kernel/arm64/ssyr2k_direct_alpha_beta_arm64_sme1.c	UPPER
+ssyr2k_direct_alpha_betaUT	kernel/arm64/ssyr2k_direct_alpha_beta_arm64_sme1.c	TRANSA UPPER
+ssyrk_direct_alpha_betaLN	kernel/arm64/ssyrk_direct_alpha_beta_arm64_sme1.c	
+ssyrk_direct_alpha_betaLT	kernel/arm64/ssyrk_direct_alpha_beta_arm64_sme1.c	TRANSA
+ssyrk_direct_alpha_betaUN	kernel/arm64/ssyrk_direct_alpha_beta_arm64_sme1.c	UPPER
+ssyrk_direct_alpha_betaUT	kernel/arm64/ssyrk_direct_alpha_beta_arm64_sme1.c	TRANSA UPPER
+strmm_direct_LNLN	kernel/arm64/strmm_direct_arm64_sme1.c	
+strmm_direct_LNUN	kernel/arm64/strmm_direct_arm64_sme1.c	UPPER
+strmm_direct_LTLN	kernel/arm64/strmm_direct_arm64_sme1.c	TRANSA
+strmm_direct_LTUN	kernel/arm64/strmm_direct_arm64_sme1.c	TRANSA UPPER
+strmm_ilnncopy	kernel/generic/trmm_lncopy_16.c	LOWER
+strmm_ilnucopy	kernel/generic/trmm_lncopy_16.c	LOWER UNIT
+strmm_iltncopy	kernel/generic/trmm_ltcopy_16.c	LOWER
+strmm_iltucopy	kernel/generic/trmm_ltcopy_16.c	LOWER UNIT
+strmm_iunncopy	kernel/generic/trmm_uncopy_16.c	
+strmm_iunucopy	kernel/generic/trmm_uncopy_16.c	UNIT
+strmm_iutncopy	kernel/generic/trmm_utcopy_16.c	
+strmm_iutucopy	kernel/generic/trmm_utcopy_16.c	UNIT
+strmm_kernel_LN	kernel/arm64/strmm_kernel_16x4.S	LEFT TRMMKERNEL
+strmm_kernel_LT	kernel/arm64/strmm_kernel_16x4.S	LEFT TRANSA TRMMKERNEL
+strmm_kernel_RN	kernel/arm64/strmm_kernel_16x4.S	TRMMKERNEL
+strmm_kernel_RT	kernel/arm64/strmm_kernel_16x4.S	TRANSA TRMMKERNEL
+strmm_olnncopy	kernel/generic/trmm_lncopy_4.c	OUTER LOWER
+strmm_olnucopy	kernel/generic/trmm_lncopy_4.c	OUTER LOWER UNIT
+strmm_oltncopy	kernel/generic/trmm_ltcopy_4.c	OUTER LOWER
+strmm_oltucopy	kernel/generic/trmm_ltcopy_4.c	OUTER LOWER UNIT
+strmm_ounncopy	kernel/generic/trmm_uncopy_4.c	OUTER
+strmm_ounucopy	kernel/generic/trmm_uncopy_4.c	OUTER UNIT
+strmm_outncopy	kernel/generic/trmm_utcopy_4.c	OUTER
+strmm_outucopy	kernel/generic/trmm_utcopy_4.c	OUTER UNIT
+strsm_ilnncopy	kernel/generic/trsm_lncopy_16.c	LOWER
+strsm_ilnucopy	kernel/generic/trsm_lncopy_16.c	LOWER UNIT
+strsm_iltncopy	kernel/generic/trsm_ltcopy_16.c	LOWER
+strsm_iltucopy	kernel/generic/trsm_ltcopy_16.c	LOWER UNIT
+strsm_iunncopy	kernel/generic/trsm_uncopy_16.c	
+strsm_iunucopy	kernel/generic/trsm_uncopy_16.c	UNIT
+strsm_iutncopy	kernel/generic/trsm_utcopy_16.c	
+strsm_iutucopy	kernel/generic/trsm_utcopy_16.c	UNIT
+strsm_kernel_LN	kernel/generic/trsm_kernel_LN.c	UPPER LN TRSMKERNEL
+strsm_kernel_LT	kernel/generic/trsm_kernel_LT.c	LT TRSMKERNEL
+strsm_kernel_RN	kernel/generic/trsm_kernel_RN.c	UPPER RN TRSMKERNEL
+strsm_kernel_RT	kernel/generic/trsm_kernel_RT.c	RT TRSMKERNEL
+strsm_olnncopy	kernel/generic/trsm_lncopy_4.c	OUTER LOWER
+strsm_olnucopy	kernel/generic/trsm_lncopy_4.c	OUTER LOWER UNIT
+strsm_oltncopy	kernel/generic/trsm_ltcopy_4.c	OUTER LOWER
+strsm_oltucopy	kernel/generic/trsm_ltcopy_4.c	OUTER LOWER UNIT
+strsm_ounncopy	kernel/generic/trsm_uncopy_4.c	OUTER
+strsm_ounucopy	kernel/generic/trsm_uncopy_4.c	OUTER UNIT
+strsm_outncopy	kernel/generic/trsm_utcopy_4.c	OUTER
+strsm_outucopy	kernel/generic/trsm_utcopy_4.c	OUTER UNIT
+zamax_k	kernel/arm64/zamax.S	USE_ABS DOUBLE COMPLEX
+zamin_k	kernel/arm/zamin.c	USE_ABS USE_MIN DOUBLE COMPLEX
+zasum_k	kernel/arm64/zasum.S	DOUBLE COMPLEX
+zaxpby_k	kernel/arm/zaxpby.c	DOUBLE COMPLEX
+zaxpy_k	kernel/arm64/zaxpy.S	DOUBLE COMPLEX
+zaxpyc_k	kernel/arm64/zaxpy.S	CONJ DOUBLE COMPLEX
+zcopy_k	kernel/arm64/copy.S	C_INTERFACE DOUBLE COMPLEX
+zdotc_k	kernel/arm64/zdot.S	CONJ DOUBLE COMPLEX
+zdotu_k	kernel/arm64/zdot.S	DOUBLE COMPLEX
+zdrot_k	kernel/arm64/zrot.S	DOUBLE COMPLEX
+zgeadd_k	kernel/generic/zgeadd.c	DOUBLE COMPLEX
+zgemm_beta	kernel/generic/zgemm_beta.c	DOUBLE COMPLEX
+zgemm_incopy	kernel/generic/zgemm_ncopy_4.c	ZCOMPLEX DOUBLE COMPLEX
+zgemm_itcopy	kernel/generic/zgemm_tcopy_4.c	ZCOMPLEX DOUBLE COMPLEX
+zgemm_kernel_b	kernel/arm64/zgemm_kernel_4x4.S	CC DOUBLE COMPLEX
+zgemm_kernel_l	kernel/arm64/zgemm_kernel_4x4.S	CN DOUBLE COMPLEX
+zgemm_kernel_n	kernel/arm64/zgemm_kernel_4x4.S	NN DOUBLE COMPLEX
+zgemm_kernel_r	kernel/arm64/zgemm_kernel_4x4.S	NC DOUBLE COMPLEX
+zgemm_oncopy	kernel/generic/zgemm_ncopy_4.c	ZCOMPLEX DOUBLE COMPLEX
+zgemm_otcopy	kernel/generic/zgemm_tcopy_4.c	ZCOMPLEX DOUBLE COMPLEX
+zgemm_small_kernel_b0_cc	kernel/generic/zgemm_small_matrix_kernel_tt.c	CC B0 DOUBLE COMPLEX
+zgemm_small_kernel_b0_cn	kernel/generic/zgemm_small_matrix_kernel_tn.c	CN B0 DOUBLE COMPLEX
+zgemm_small_kernel_b0_cr	kernel/generic/zgemm_small_matrix_kernel_tn.c	B0 CR=CR DOUBLE COMPLEX
+zgemm_small_kernel_b0_ct	kernel/generic/zgemm_small_matrix_kernel_tt.c	CT B0 DOUBLE COMPLEX
+zgemm_small_kernel_b0_nc	kernel/generic/zgemm_small_matrix_kernel_nt.c	NC B0 DOUBLE COMPLEX
+zgemm_small_kernel_b0_nn	kernel/generic/zgemm_small_matrix_kernel_nn.c	NN B0 DOUBLE COMPLEX
+zgemm_small_kernel_b0_nr	kernel/generic/zgemm_small_matrix_kernel_nn.c	NR B0 DOUBLE COMPLEX
+zgemm_small_kernel_b0_nt	kernel/generic/zgemm_small_matrix_kernel_nt.c	NT B0 DOUBLE COMPLEX
+zgemm_small_kernel_b0_rc	kernel/generic/zgemm_small_matrix_kernel_nt.c	B0 RC=RC DOUBLE COMPLEX
+zgemm_small_kernel_b0_rn	kernel/generic/zgemm_small_matrix_kernel_nn.c	RN B0 DOUBLE COMPLEX
+zgemm_small_kernel_b0_rr	kernel/generic/zgemm_small_matrix_kernel_nn.c	RR B0 DOUBLE COMPLEX
+zgemm_small_kernel_b0_rt	kernel/generic/zgemm_small_matrix_kernel_nt.c	RT B0 DOUBLE COMPLEX
+zgemm_small_kernel_b0_tc	kernel/generic/zgemm_small_matrix_kernel_tt.c	TC B0 DOUBLE COMPLEX
+zgemm_small_kernel_b0_tn	kernel/generic/zgemm_small_matrix_kernel_tn.c	TN B0 DOUBLE COMPLEX
+zgemm_small_kernel_b0_tr	kernel/generic/zgemm_small_matrix_kernel_tn.c	TR B0 DOUBLE COMPLEX
+zgemm_small_kernel_b0_tt	kernel/generic/zgemm_small_matrix_kernel_tt.c	TT B0 DOUBLE COMPLEX
+zgemm_small_kernel_cc	kernel/generic/zgemm_small_matrix_kernel_tt.c	CC DOUBLE COMPLEX
+zgemm_small_kernel_cn	kernel/generic/zgemm_small_matrix_kernel_tn.c	CN DOUBLE COMPLEX
+zgemm_small_kernel_cr	kernel/generic/zgemm_small_matrix_kernel_tn.c	CR=CR DOUBLE COMPLEX
+zgemm_small_kernel_ct	kernel/generic/zgemm_small_matrix_kernel_tt.c	CT DOUBLE COMPLEX
+zgemm_small_kernel_nc	kernel/generic/zgemm_small_matrix_kernel_nt.c	NC DOUBLE COMPLEX
+zgemm_small_kernel_nn	kernel/generic/zgemm_small_matrix_kernel_nn.c	NN DOUBLE COMPLEX
+zgemm_small_kernel_nr	kernel/generic/zgemm_small_matrix_kernel_nn.c	NR DOUBLE COMPLEX
+zgemm_small_kernel_nt	kernel/generic/zgemm_small_matrix_kernel_nt.c	NT DOUBLE COMPLEX
+zgemm_small_kernel_rc	kernel/generic/zgemm_small_matrix_kernel_nt.c	RC=RC DOUBLE COMPLEX
+zgemm_small_kernel_rn	kernel/generic/zgemm_small_matrix_kernel_nn.c	RN DOUBLE COMPLEX
+zgemm_small_kernel_rr	kernel/generic/zgemm_small_matrix_kernel_nn.c	RR DOUBLE COMPLEX
+zgemm_small_kernel_rt	kernel/generic/zgemm_small_matrix_kernel_nt.c	RT DOUBLE COMPLEX
+zgemm_small_kernel_tc	kernel/generic/zgemm_small_matrix_kernel_tt.c	TC DOUBLE COMPLEX
+zgemm_small_kernel_tn	kernel/generic/zgemm_small_matrix_kernel_tn.c	TN DOUBLE COMPLEX
+zgemm_small_kernel_tr	kernel/generic/zgemm_small_matrix_kernel_tn.c	TR DOUBLE COMPLEX
+zgemm_small_kernel_tt	kernel/generic/zgemm_small_matrix_kernel_tt.c	TT DOUBLE COMPLEX
+zgemm_small_matrix_permit	kernel/generic/zgemm_small_matrix_permit.c	DOUBLE COMPLEX
+zgemv_c	kernel/arm64/zgemv_t.S	CONJ TRANSA DOUBLE COMPLEX
+zgemv_d	kernel/arm64/zgemv_t.S	XCONJ CONJ TRANSA DOUBLE COMPLEX
+zgemv_n	kernel/arm64/zgemv_n.S	DOUBLE COMPLEX
+zgemv_o	kernel/arm64/zgemv_n.S	XCONJ DOUBLE COMPLEX
+zgemv_r	kernel/arm64/zgemv_n.S	CONJ DOUBLE COMPLEX
+zgemv_s	kernel/arm64/zgemv_n.S	XCONJ CONJ DOUBLE COMPLEX
+zgemv_t	kernel/arm64/zgemv_t.S	TRANSA DOUBLE COMPLEX
+zgemv_u	kernel/arm64/zgemv_t.S	XCONJ TRANSA DOUBLE COMPLEX
+zger_k	kernel/generic/zger.c	DOUBLE COMPLEX
+zgerc_k	kernel/generic/zger.c	CONJ DOUBLE COMPLEX
+zgerd_k	kernel/generic/zger.c	CONJ XCONJ DOUBLE COMPLEX
+zgeru_k	kernel/generic/zger.c	DOUBLE COMPLEX
+zgerv_k	kernel/generic/zger.c	XCONJ DOUBLE COMPLEX
+zhemm_iltcopy	kernel/generic/zhemm_ltcopy_4.c	LOWER DOUBLE COMPLEX
+zhemm_iutcopy	kernel/generic/zhemm_utcopy_4.c	DOUBLE COMPLEX
+zhemm_oltcopy	kernel/generic/zhemm_ltcopy_4.c	OUTER LOWER DOUBLE COMPLEX
+zhemm_outcopy	kernel/generic/zhemm_utcopy_4.c	OUTER DOUBLE COMPLEX
+zhemv_L	kernel/generic/zhemv_k.c	HEMV LOWER DOUBLE COMPLEX
+zhemv_M	kernel/generic/zhemv_k.c	HEMV HEMVREV LOWER DOUBLE COMPLEX
+zhemv_U	kernel/generic/zhemv_k.c	HEMV DOUBLE COMPLEX
+zhemv_V	kernel/generic/zhemv_k.c	HEMV HEMVREV DOUBLE COMPLEX
+zimatcopy_k_cn	kernel/generic/zimatcopy_cn.c	DOUBLE COMPLEX
+zimatcopy_k_cnc	kernel/generic/zimatcopy_cnc.c	CONJ DOUBLE COMPLEX
+zimatcopy_k_ct	kernel/generic/zimatcopy_ct.c	DOUBLE COMPLEX
+zimatcopy_k_ctc	kernel/generic/zimatcopy_ctc.c	CONJ DOUBLE COMPLEX
+zimatcopy_k_rn	kernel/generic/zimatcopy_rn.c	ROWM DOUBLE COMPLEX
+zimatcopy_k_rnc	kernel/generic/zimatcopy_rnc.c	CONJ ROWM DOUBLE COMPLEX
+zimatcopy_k_rt	kernel/generic/zimatcopy_rt.c	ROWM DOUBLE COMPLEX
+zimatcopy_k_rtc	kernel/generic/zimatcopy_rtc.c	CONJ ROWM DOUBLE COMPLEX
+zlaswp_ncopy	kernel/generic/laswp_ncopy_4.c	DOUBLE COMPLEX
+zneg_tcopy	kernel/generic/neg_tcopy_4.c	DOUBLE COMPLEX
+znrm2_k	kernel/arm64/znrm2.S	DOUBLE COMPLEX
+zomatcopy_k_cn	kernel/arm/zomatcopy_cn.c	DOUBLE COMPLEX
+zomatcopy_k_cnc	kernel/arm/zomatcopy_cnc.c	CONJ DOUBLE COMPLEX
+zomatcopy_k_ct	kernel/arm/zomatcopy_ct.c	DOUBLE COMPLEX
+zomatcopy_k_ctc	kernel/arm/zomatcopy_ctc.c	CONJ DOUBLE COMPLEX
+zomatcopy_k_rn	kernel/arm/zomatcopy_rn.c	ROWM DOUBLE COMPLEX
+zomatcopy_k_rnc	kernel/arm/zomatcopy_rnc.c	CONJ ROWM DOUBLE COMPLEX
+zomatcopy_k_rt	kernel/arm/zomatcopy_rt.c	ROWM DOUBLE COMPLEX
+zomatcopy_k_rtc	kernel/arm/zomatcopy_rtc.c	CONJ ROWM DOUBLE COMPLEX
+zrot_k	kernel/arm64/zrot.S	DOUBLE COMPLEX
+zscal_k	kernel/arm64/zscal.S	DOUBLE COMPLEX
+zsum_k	kernel/arm64/zsum.S	DOUBLE COMPLEX
+zswap_k	kernel/arm64/swap.S	DOUBLE COMPLEX
+zsymm_iltcopy	kernel/generic/zsymm_lcopy_4.c	LOWER DOUBLE COMPLEX
+zsymm_iutcopy	kernel/generic/zsymm_ucopy_4.c	DOUBLE COMPLEX
+zsymm_oltcopy	kernel/generic/zsymm_lcopy_4.c	LOWER OUTER DOUBLE COMPLEX
+zsymm_outcopy	kernel/generic/zsymm_ucopy_4.c	OUTER DOUBLE COMPLEX
+zsymv_L	kernel/generic/zsymv_k.c	LOWER DOUBLE COMPLEX
+zsymv_U	kernel/generic/zsymv_k.c	DOUBLE COMPLEX
+ztrmm_ilnncopy	kernel/generic/ztrmm_lncopy_4.c	LOWER DOUBLE COMPLEX
+ztrmm_ilnucopy	kernel/generic/ztrmm_lncopy_4.c	LOWER UNIT DOUBLE COMPLEX
+ztrmm_iltncopy	kernel/generic/ztrmm_ltcopy_4.c	LOWER DOUBLE COMPLEX
+ztrmm_iltucopy	kernel/generic/ztrmm_ltcopy_4.c	LOWER UNIT DOUBLE COMPLEX
+ztrmm_iunncopy	kernel/generic/ztrmm_uncopy_4.c	DOUBLE COMPLEX
+ztrmm_iunucopy	kernel/generic/ztrmm_uncopy_4.c	UNIT DOUBLE COMPLEX
+ztrmm_iutncopy	kernel/generic/ztrmm_utcopy_4.c	DOUBLE COMPLEX
+ztrmm_iutucopy	kernel/generic/ztrmm_utcopy_4.c	UNIT DOUBLE COMPLEX
+ztrmm_kernel_LC	kernel/arm64/ztrmm_kernel_4x4.S	TRMMKERNEL LEFT TRANSA CONJ CN DOUBLE COMPLEX
+ztrmm_kernel_LN	kernel/arm64/ztrmm_kernel_4x4.S	TRMMKERNEL LEFT NN DOUBLE COMPLEX
+ztrmm_kernel_LR	kernel/arm64/ztrmm_kernel_4x4.S	TRMMKERNEL LEFT CONJ CN DOUBLE COMPLEX
+ztrmm_kernel_LT	kernel/arm64/ztrmm_kernel_4x4.S	TRMMKERNEL LEFT TRANSA NN DOUBLE COMPLEX
+ztrmm_kernel_RC	kernel/arm64/ztrmm_kernel_4x4.S	TRMMKERNEL TRANSA CONJ NC DOUBLE COMPLEX
+ztrmm_kernel_RN	kernel/arm64/ztrmm_kernel_4x4.S	TRMMKERNEL NN DOUBLE COMPLEX
+ztrmm_kernel_RR	kernel/arm64/ztrmm_kernel_4x4.S	TRMMKERNEL CONJ NC DOUBLE COMPLEX
+ztrmm_kernel_RT	kernel/arm64/ztrmm_kernel_4x4.S	TRMMKERNEL TRANSA NN DOUBLE COMPLEX
+ztrmm_olnncopy	kernel/generic/ztrmm_lncopy_4.c	OUTER LOWER DOUBLE COMPLEX
+ztrmm_olnucopy	kernel/generic/ztrmm_lncopy_4.c	OUTER LOWER UNIT DOUBLE COMPLEX
+ztrmm_oltncopy	kernel/generic/ztrmm_ltcopy_4.c	OUTER LOWER DOUBLE COMPLEX
+ztrmm_oltucopy	kernel/generic/ztrmm_ltcopy_4.c	OUTER LOWER UNIT DOUBLE COMPLEX
+ztrmm_ounncopy	kernel/generic/ztrmm_uncopy_4.c	OUTER DOUBLE COMPLEX
+ztrmm_ounucopy	kernel/generic/ztrmm_uncopy_4.c	OUTER UNIT DOUBLE COMPLEX
+ztrmm_outncopy	kernel/generic/ztrmm_utcopy_4.c	OUTER DOUBLE COMPLEX
+ztrmm_outucopy	kernel/generic/ztrmm_utcopy_4.c	OUTER UNIT DOUBLE COMPLEX
+ztrsm_ilnncopy	kernel/generic/ztrsm_lncopy_4.c	LOWER DOUBLE COMPLEX
+ztrsm_ilnucopy	kernel/generic/ztrsm_lncopy_4.c	LOWER UNIT DOUBLE COMPLEX
+ztrsm_iltncopy	kernel/generic/ztrsm_ltcopy_4.c	LOWER DOUBLE COMPLEX
+ztrsm_iltucopy	kernel/generic/ztrsm_ltcopy_4.c	LOWER UNIT DOUBLE COMPLEX
+ztrsm_iunncopy	kernel/generic/ztrsm_uncopy_4.c	DOUBLE COMPLEX
+ztrsm_iunucopy	kernel/generic/ztrsm_uncopy_4.c	UNIT DOUBLE COMPLEX
+ztrsm_iutncopy	kernel/generic/ztrsm_utcopy_4.c	DOUBLE COMPLEX
+ztrsm_iutucopy	kernel/generic/ztrsm_utcopy_4.c	UNIT DOUBLE COMPLEX
+ztrsm_kernel_LC	kernel/generic/trsm_kernel_LT.c	LT TRSMKERNEL CONJ DOUBLE COMPLEX
+ztrsm_kernel_LN	kernel/generic/trsm_kernel_LN.c	UPPER LN TRSMKERNEL DOUBLE COMPLEX
+ztrsm_kernel_LR	kernel/generic/trsm_kernel_LN.c	UPPER LN TRSMKERNEL CONJ DOUBLE COMPLEX
+ztrsm_kernel_LT	kernel/generic/trsm_kernel_LT.c	LT TRSMKERNEL DOUBLE COMPLEX
+ztrsm_kernel_RC	kernel/generic/trsm_kernel_RT.c	RT TRSMKERNEL CONJ DOUBLE COMPLEX
+ztrsm_kernel_RN	kernel/generic/trsm_kernel_RN.c	UPPER RN TRSMKERNEL DOUBLE COMPLEX
+ztrsm_kernel_RR	kernel/generic/trsm_kernel_RN.c	UPPER RN TRSMKERNEL CONJ DOUBLE COMPLEX
+ztrsm_kernel_RT	kernel/generic/trsm_kernel_RT.c	RT TRSMKERNEL DOUBLE COMPLEX
+ztrsm_olnncopy	kernel/generic/ztrsm_lncopy_4.c	OUTER LOWER DOUBLE COMPLEX
+ztrsm_olnucopy	kernel/generic/ztrsm_lncopy_4.c	OUTER LOWER UNIT DOUBLE COMPLEX
+ztrsm_oltncopy	kernel/generic/ztrsm_ltcopy_4.c	OUTER LOWER DOUBLE COMPLEX
+ztrsm_oltucopy	kernel/generic/ztrsm_ltcopy_4.c	OUTER LOWER UNIT DOUBLE COMPLEX
+ztrsm_ounncopy	kernel/generic/ztrsm_uncopy_4.c	OUTER DOUBLE COMPLEX
+ztrsm_ounucopy	kernel/generic/ztrsm_uncopy_4.c	OUTER UNIT DOUBLE COMPLEX
+ztrsm_outncopy	kernel/generic/ztrsm_utcopy_4.c	OUTER DOUBLE COMPLEX
+ztrsm_outucopy	kernel/generic/ztrsm_utcopy_4.c	OUTER UNIT DOUBLE COMPLEX

@@ -1,0 +1,21 @@
+/* Written by darling/tools/import-upstream.py */
+#define __32BIT__	1
+#define PRESCOTT
+#define CORE_PRESCOTT
+#define CHAR_CORENAME "PRESCOTT"
+#define L1_DATA_SIZE	16384
+#define L1_DATA_LINESIZE	64
+#define L2_SIZE	1048576
+#define L2_LINESIZE	64
+#define DTB_DEFAULT_ENTRIES	64
+#define DTB_SIZE	4096
+#define HAVE_CMOV
+#define HAVE_MMX
+#define HAVE_SSE
+#define HAVE_SSE2
+#define HAVE_SSE3
+#define SLOCAL_BUFFER_SIZE	8192
+#define DLOCAL_BUFFER_SIZE	8192
+#define CLOCAL_BUFFER_SIZE	8192
+#define ZLOCAL_BUFFER_SIZE	8192
+#define GEMM_MULTITHREAD_THRESHOLD	4

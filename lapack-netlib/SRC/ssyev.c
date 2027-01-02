@@ -730,9 +730,9 @@ ices</b> */
 	lwkopt = f2cmax(i__1,i__2);
 	work[1] = (real) lwkopt;
 
-/* Computing MAX */
-	i__1 = 1, i__2 = *n * 3 - 1;
-	if (*lwork < f2cmax(i__1,i__2) && ! lquery) {
+/* LWORK >= MAX(1,3*N-1). Darling: 3*N-1 is calculated in 64 bits, it does not fit */
+/* in an integer for a large N and the check would pass then */
+	if ((*lwork < 1 || *lwork < (long long) *n * 3 - 1) && ! lquery) {
 	    *info = -8;
 	}
     }
